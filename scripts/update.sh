@@ -15,6 +15,9 @@ python3 "$DATA/pull-serenity.py" 2>&1 | tail -5
 cp "$DATA/sive-posts.md" "$DATA/sive-posts.json" "$REPO/"
 cp "$DATA/raw-timeline.json" "$REPO/data/raw-timeline.json"
 
+# regenerate the per-month files from the fresh sive-posts.md
+python3 "$REPO/scripts/split_by_month.py" "$REPO"
+
 cd "$REPO"
 git add -A
 if git diff --cached --quiet; then

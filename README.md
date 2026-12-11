@@ -7,6 +7,7 @@ Serenity is an independent semiconductor supply-chain researcher on X. Her SIVE 
 ## Contents
 
 - `sive-posts.md` — all SIVE-related posts, newest first, with date, link, and engagement counts (likes / reposts / replies / views). The header states the current count and date range.
+- `posts/` — the same posts split by month (`2026-03.md` … `2026-12.md`), newest first within each month. Regenerated on every update from `sive-posts.md` (`scripts/split_by_month.py`).
 - `sive-posts.json` — the same posts as structured data.
 - `data/raw-timeline.json` — the full pulled timeline (1,272 posts) the SIVE posts were filtered from.
 - `scripts/pull-serenity.py` — the pull + filter script (FxEmbed API, 10 posts per page, cursor pagination, resumable).
