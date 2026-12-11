@@ -18,6 +18,9 @@ cp "$DATA/raw-timeline.json" "$REPO/data/raw-timeline.json"
 # regenerate the per-month files from the fresh sive-posts.md
 python3 "$REPO/scripts/split_by_month.py" "$REPO"
 
+# regenerate the README coverage table from the fresh sive-posts.json
+python3 "$REPO/scripts/update_readme.py" "$REPO"
+
 cd "$REPO"
 git add -A
 if git diff --cached --quiet; then

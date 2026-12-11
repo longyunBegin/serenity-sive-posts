@@ -14,7 +14,25 @@ Serenity is an independent semiconductor supply-chain researcher on X. Her SIVE 
 
 ## Coverage
 
-202 posts, 2026-03-18 → 2026-12-11 at first publish, growing daily. The timeline API only reaches back to 2026-08-13; earlier posts were recovered individually via search cross-checks. One exception: the 2026-05-19 X Article "SIVE - The CPO Laser Chokepoint for Hyperscalers" — only its title and opening could be recovered; the full article body is not available through public mirrors.
+<!-- COVERAGE:START -->
+202 posts, 2026-03-18 → 2026-12-09 (UTC). Last updated 2026-12-11.
+
+| Month | Posts |
+|-------|------:|
+| [2026-03](posts/2026-03.md) | 2 |
+| [2026-04](posts/2026-04.md) | 4 |
+| [2026-05](posts/2026-05.md) | 7 |
+| [2026-06](posts/2026-06.md) | 2 |
+| [2026-07](posts/2026-07.md) | 2 |
+| [2026-08](posts/2026-08.md) | 68 |
+| [2026-09](posts/2026-09.md) | 42 |
+| [2026-10](posts/2026-10.md) | 28 |
+| [2026-11](posts/2026-11.md) | 39 |
+| [2026-12](posts/2026-12.md) | 8 |
+| **Total** | **202** |
+<!-- COVERAGE:END -->
+
+The timeline API only reaches back to 2026-08-13; earlier posts were recovered individually via search cross-checks. One exception: the 2026-05-19 X Article "SIVE - The CPO Laser Chokepoint for Hyperscalers" — only its title and opening could be recovered; the full article body is not available through public mirrors.
 
 ## Attribution & disclaimer
 
@@ -24,7 +42,7 @@ Filtering: a post is included if it mentions $SIVE / SIVE / Sivers / SIVEF as a 
 
 ## How it updates
 
-Daily (Asia/Shanghai): the pull script resumes from the last cursor, fetches new posts, re-filters, commits, and pushes. See `scripts/update.sh`. Pushes go through the GitHub Git Database API (`scripts/gh_push.py`, same pattern as the BotMemory sync), because git-protocol pushes are blocked in this environment.
+Daily (Asia/Shanghai): the pull script resumes from the last cursor, fetches new posts, re-filters, commits, and pushes. See `scripts/update.sh`. Each run also regenerates the per-month files (`scripts/split_by_month.py`) and the coverage table in this README (`scripts/update_readme.py`, between the `COVERAGE` markers), so the README never goes stale. Pushes go through the GitHub Git Database API (`scripts/gh_push.py`, same pattern as the BotMemory sync), because git-protocol pushes are blocked in this environment.
 
 ## License
 
