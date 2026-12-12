@@ -15,7 +15,7 @@ Serenity is an independent semiconductor supply-chain researcher on X. Her SIVE 
 ## Coverage
 
 <!-- COVERAGE:START -->
-202 posts, 2026-03-18 → 2026-12-09 (UTC). Last updated 2026-12-11.
+268 posts, 2026-03-18 → 2026-12-09 (UTC). Last updated 2026-12-12.
 
 | Month | Posts |
 |-------|------:|
@@ -23,13 +23,13 @@ Serenity is an independent semiconductor supply-chain researcher on X. Her SIVE 
 | [2026-04](posts/2026-04.md) | 4 |
 | [2026-05](posts/2026-05.md) | 7 |
 | [2026-06](posts/2026-06.md) | 2 |
-| [2026-07](posts/2026-07.md) | 2 |
-| [2026-08](posts/2026-08.md) | 68 |
+| [2026-07](posts/2026-07.md) | 35 |
+| [2026-08](posts/2026-08.md) | 101 |
 | [2026-09](posts/2026-09.md) | 42 |
 | [2026-10](posts/2026-10.md) | 28 |
 | [2026-11](posts/2026-11.md) | 39 |
 | [2026-12](posts/2026-12.md) | 8 |
-| **Total** | **202** |
+| **Total** | **268** |
 <!-- COVERAGE:END -->
 
 The timeline API only reaches back to 2026-08-13; earlier posts were recovered individually via search cross-checks. One exception: the 2026-05-19 X Article "SIVE - The CPO Laser Chokepoint for Hyperscalers" — only its title and opening could be recovered; the full article body is not available through public mirrors.

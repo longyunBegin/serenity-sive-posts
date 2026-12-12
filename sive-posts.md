@@ -1,6 +1,6 @@
 # Serenity (@aleabitoreddit) 关于 SIVE 的帖子
 
-共 202 条（从拉取的 1272 条时间线帖子中筛出），最新在前。
+共 268 条（从拉取的 1593 条时间线帖子中筛出），最新在前。
 
 ## Wed Dec 09 09:36:30 +0000 2026 · 原创/转发
 链接：https://x.com/aleabitoreddit/status/2130597445302366566
@@ -4117,6 +4117,1473 @@ Seemed weird to me at first given product overlap, since SemiNex is a much small
 But then I got reminded of a less explicit version of $SPCX + Cursor relationship (derisking by working together first). 
 
 There's probably something interesting Sivers found in this company.
+
+---
+
+## Wed Aug 12 23:08:56 +0000 2026 · 回复 @stockprodigyman
+链接：https://x.com/aleabitoreddit/status/2087677744280977660
+点赞 199 · 转发 7 · 回复 12 · 浏览 24328
+
+@stockprodigyman My takeaway was that $SIVE / Win, Sumitomo, Furukawa, and other qualified CW merchant laser suppliers... 
+
+Are going to become a lot more important in the near future.
+
+---
+
+## Wed Aug 12 23:01:48 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/stockprodigyman/status/2087675951958102208
+点赞 8 · 转发 0 · 回复 8 · 浏览 11238
+
+@aleabitoreddit What does this mean for $sive
+
+---
+
+## Wed Aug 12 08:34:17 +0000 2026 · 回复 @tontonborland
+链接：https://x.com/aleabitoreddit/status/2087457633175507424
+点赞 150 · 转发 3 · 回复 7 · 浏览 19352
+
+Pretty sure $SIVE had Lightmatter, Celestial, Lightelligence, and Ayar as customers way early on before. 
+
+And they all ended up ~4B+ companies after starting off small. So I'm sure they know what to do with promising private company acquisitions. 
+
+There's not really much distressed public companies that offer optical transceiver designs other than maybe OE Solutions I think around ~$200m, but not sure how their progress is going with 800g/1.6T pluggables.
+
+---
+
+## Wed Aug 12 08:13:22 +0000 2026 · 回复 @Malinrec
+链接：https://x.com/aleabitoreddit/status/2087452367902159041
+点赞 289 · 转发 7 · 回复 7 · 浏览 27143
+
+- Because newer 1.6T optical transceivers and CPO volumes haven't ramped yet. $SIVE is targeting all the next generation optical shifts.
+
+This comes from a misunderstanding of architectural shifts, you won't get 9 figure revenue in 2024 if customer CPO scale up deployments start in 2028. 
+
+- $SIVE has 130+ employees and if I remember correctly, 1/4th to 1/3d were PHDs. 
+
+Lot of what they do is IP and they use Win Semi, external foundries for volume ramp. If they did assembly like $FN or $COHR, you would see employee count balloon. 
+
+Not quite sure why you say a customer supplying to $JBL, $GFS, Ayar, $POET, and many other hyperscaler suppliers is a hopeless case. 
+
+Probably one of the most unique ones I've seen.
+
+---
+
+## Wed Aug 12 08:07:17 +0000 2026 · 回复 @Berlinergy
+链接：https://x.com/aleabitoreddit/status/2087450836616298968
+点赞 224 · 转发 6 · 回复 18 · 浏览 35254
+
+I said $LITE went from $3b to $60B+ over a 2-3 year timeframe, especially due from Cloud Light acquisition in late 2023, that multiplied TAM by 5x+.  
+
+Since they started off in the EML laser / optical component chokepoint originally before M&A. 
+
+$SIVE has the potential to do the same starting off in the CW laser chokepoint. 
+
+But it does require something like a successful M&A down pluggables or optical engines/ELS. 
+
+To capture more revenue off things like completed transceivers $AAOI, if they want to get to a similar scale. And my take was NASDAQ listing is necessary to unlock more funding to do so.
+
+---
+
+## Wed Aug 12 08:02:12 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/Malinrec/status/2087449559685288010
+点赞 14 · 转发 0 · 回复 12 · 浏览 23972
+
+@aleabitoreddit Why aren’t any orders coming in for $SIVE? Why has the company had no earnings for so many years? Why does this tiny firm have 30 employees? Why do you still hold this hopeless case?”
+
+---
+
+## Wed Aug 12 07:57:09 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/Berlinergy/status/2087448286873501736
+点赞 13 · 转发 0 · 回复 2 · 浏览 11896
+
+@aleabitoreddit Serenity, so your „next $LITE“ thesis for SIVE (40B+ over next 2-3y) is honestly still intact I assume ? Thx 🙏
+
+---
+
+## Wed Aug 12 07:54:08 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2087447527595692180
+点赞 1375 · 转发 94 · 回复 89 · 浏览 355637
+
+So this is just what I'm seeing with $SIVE and the CW DFB laser chokepoint right now. 
+
+From optical earnings: 
+
+1. $LITE: unexpected demand and imbalance for UHP CW lasers. 
+
+- Had ability to price up ASP for lasers. 
+- Scale up CPO on track for H2 2027 shipments, called out any CPO scale up delay rumors as noise. 
+
+Lumentum confirmed timelines (that CPO players like Sivers sold off of misleading reports from), high margins, and extreme demand for qualified CW lasers. 
+
+2. $AAOI: doesn’t have enough CW laser capacity because of too much optical transceiver demand.
+
+-  Not meaningfully participating in first-gen CPO deployments, with $MTSI not looking like they're in it either but focusing on NPO. Haven't seen much with $SMTC after their HieFo acqusition. 
+- Called lasers as the bottleneck within a 20-40% demand imbalance for transceivers. 
+- Says customers approaching them every week asking them for supply + to move faster.
+
+AOI confirmed demand imbalances  + bottlenecks for lasers. And we got an even smaller pool for first-gen CPO players. 
+
+3. Both $AAOI and $LITE claimed Chinese players were years behind for CPO lasers and far behind stated claims in qualified capacity. 
+
+- $AAOI said 2-3 years+ behind with CPO lasers. 
+- $LITE said they haven't seen anything like Chinese claims in terms of outputs (and no recourse if it's false). 
+
+Reaffirms moat for CPO related lasers, and no flooding from some shortseller claims on the optical sector.  
+
+4. $MTSI said that many customers are approaching them with urgency due to the general supply shortage of indium phosphide DFB lasers. 
+
+Again, puts Sivers in the that bottleneck, giving them likely more customer demand .
+
+Among $COHR ($72.54B), $LITE ($66.57B), $AVGO ($2.13T): 
+
+It's very special you get one of the public 4 Western CPO leaders at a ~$1.5B MC with $SIVE.  
+
+Feels like my thesis with both:
+
+- The CW bottleneck that I predicted
+- CW laser chokepoint (where there's only a few CPO players, at least for gen-1)
+
+Got validated from earnings, now it's just waiting for the inflection points of next optical architecture shifts.
+
+---
+
+## Wed Aug 12 06:29:39 +0000 2026 · 回复 @MaxChua16
+链接：https://x.com/aleabitoreddit/status/2087426268841361497
+点赞 233 · 转发 10 · 回复 18 · 浏览 30971
+
+@MaxChua16 The Serenity Awarness Fund would have bought 1/6th of $SIVE and $AAOI
+
+---
+
+## Wed Aug 12 00:06:12 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2087329770879197549
+点赞 889 · 转发 71 · 回复 57 · 浏览 332453
+
+引用 @aleabitoreddit：$LITE earnings are out, very strong earnings:
+
+Revenue: $1.01B, +24.5% Q/Q, +109.3% Y/Y growth
+vs. ~$984.6M
+Adj. EPS: $3.23 vs. ~$2.95
+Gross Margin (non-gaap): 50.4% / Operating margin (non-gaap) 36.6%
+
+Q1 FY2027 guidance is probably more important:
+
+Revenue: $1.225–1.275B vs. ~$1.16B
+Adj. EPS: $4.05–4.35 vs. ~$3.63
+Operating margin (non-gaap) of 39.5% - 40.5%
+
+In terms of notes: 
+
+Sees: "Increasing demand for ultra-high-power CPO lasers, an initial order for ELS modules" 
+
+- Great read through on other CPO players like $SIVEF, $COHR, and others. (maybe not AAOI since they're missing out on first-gen deployments)
+
+- "Breath of NPO engagements are the first signs that optics are starting  to penetrate in-rack connectivity, significantly upping our optical TAM"
+ 
+- Revenue projections "reaching our target model more than a quarter ahead of schedule."
+
+Extremely strong earnings as expected, you have revenue going from:
+
+$808M -> $1.01B -> $1.25B while operating margin keeps increasing... Just my first impressions. 
+
+Most important thing is the earnings call coming up soon.
+
+$LITE earnings transcript TLDRs:
+
+- "Our visibility into the timing of CPO scale-up deployments has also sharpened. We remain confident in a demand ramp for our ultra-high-power  laser chips in the second half of calendar 2027"
+
+H2 2027 start of CPO scale up ramp confirmed from Lumentum for their lead customer. 
+
+- "We were recently given our first external light source, or ELS, module purchase for delivery by the second half of calendar 2027" 
+
+ELS industry ramp timelines
+
+- "The NPO opportunity is completely additive for us, significantly increasing the optical TAM."
+
+More TAM for laser chokepoint club
+
+- "we expect the 1.6T transceiver uptake to intensify starting in fiscal Q1 and sustain through calendar 2027."
+
+- "Even in CW, we’ve been surprised at our ability to price up"
+
+Positive pricing power for $SIVE and the other CW laser players. 
+
+- "As a result, we are able to command a nice price premium that we expect  to sustain, as these Chinese if these Chinese guys come online. 
+
+I caution people also, I think people are some of these Chinese laser suppliers are not delivering in the market today, so they have there is no recourse when they throw out these big numbers. We have not seen anything like that to date in terms of their output."
+
+Chinese players are more behind than markets expect, corroborated by $AAOI and $LITE. 
+
+- "We are way behind in our shipments, unfortunately, on high-powered lasers"
+
+"The demand signal has increased, and we are very much further behind relative to our ability to supply."
+
+Extreme demand imbalance for UHP CW laser capacity, continued demand imbalance for EML. Shipping roughly +$50M year end -> $100m+ ("triple digit quarter") into much larger H2 2027 and 2028 scale up demand,.
+
+- "So what we are trying to do, I think, really in the last three months is secure even more substrate supply" (because of demand imbalance), "we found additional substrate help from $AXTI They are a great partner."
+
+Hello InP substrate bottleneck. 
+
+TLDR:
+
+- Lumentum CPO scale up H2 2027 shipments got confirmed, dismissed any "delay" news as market "noise". (one delay report caused so much damage, and it took Nvidia, Lumentum, and all these companies weeks to do damage control). 
+- CW lasers demand ramp second half of 2027
+- Extreme demand imbalance for UHP CW laser capacity surprised Lumentum
+- UHP lasers commands very high margins and is able to price up CW laser capacity. 
+- China further behind in the laser/capacity angle. 
+
+Basically just validated timelines + demand/pricing for Western CW laser players. 
+
+CW laser scarcity is already happening before the main volume ramp even begins...
+
+---
+
+## Tue Aug 11 20:16:01 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2087271842696593764
+点赞 1425 · 转发 89 · 回复 80 · 浏览 568532
+
+$LITE earnings are out, very strong earnings:
+
+Revenue: $1.01B, +24.5% Q/Q, +109.3% Y/Y growth
+vs. ~$984.6M
+Adj. EPS: $3.23 vs. ~$2.95
+Gross Margin (non-gaap): 50.4% / Operating margin (non-gaap) 36.6%
+
+Q1 FY2027 guidance is probably more important:
+
+Revenue: $1.225–1.275B vs. ~$1.16B
+Adj. EPS: $4.05–4.35 vs. ~$3.63
+Operating margin (non-gaap) of 39.5% - 40.5%
+
+In terms of notes: 
+
+Sees: "Increasing demand for ultra-high-power CPO lasers, an initial order for ELS modules" 
+
+- Great read through on other CPO players like $SIVEF, $COHR, and others. (maybe not AAOI since they're missing out on first-gen deployments)
+
+- "Breath of NPO engagements are the first signs that optics are starting  to penetrate in-rack connectivity, significantly upping our optical TAM"
+ 
+- Revenue projections "reaching our target model more than a quarter ahead of schedule."
+
+Extremely strong earnings as expected, you have revenue going from:
+
+$808M -> $1.01B -> $1.25B while operating margin keeps increasing... Just my first impressions. 
+
+Most important thing is the earnings call coming up soon.
+
+---
+
+## Tue Aug 11 19:20:13 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/NicolaRussoIT/status/2087257800128815517
+点赞 2 · 转发 0 · 回复 4 · 浏览 8154
+
+@aleabitoreddit How significant is Arista Networks’ adoption of XPO for the broader photonics and optical connectivity ecosystem? What does it mean specifically for SIVE and AAOI, and could XPO adoption create a major opportunity for POET Technologies given its optical interposer architecture?
+
+---
+
+## Mon Aug 10 08:26:02 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2086730782425727183
+点赞 1348 · 转发 76 · 回复 119 · 浏览 340522
+
+Now that markets are hosting a laser party again from $SIVE, OE Solutions, $LITE, Coherent, to $AAOI.
+
+There’s a pretty interesting study:
+
+Both from Fidelity and a UC Berkeley research paper, that the best investors are the ones who either…
+
+- Anecdotally forgot about their account (Fidelity)
+- Didn’t actively trade/overtrade (18.5% return from infrequent traders vs. 11.4%).
+
+Not any advice, but some of these anecdotes might be helpful to retail to read in general…
+
+Since I witnessed a lot capitulation off memory, photonics, or thematic volatility, just for retail not have positions on a sharp recovery.
+
+Having conviction also usually people in that “not overtrading” camp, since it helps to not overtrade in drops or see opportunities to cost average.
+
+---
+
+## Sun Aug 09 01:32:39 +0000 2026 · 回复 @wannabepanacea
+链接：https://x.com/aleabitoreddit/status/2086264361002348621
+点赞 218 · 转发 13 · 回复 11 · 浏览 32017
+
+I’m actually kinda curious about $SIVE securing more foundry allocation given widespread CW DFB shortages now.
+
+Since I’m pretty confident it sells out once qualifications go into volume ramp.
+
+But aside from that
+
+> reaffirm demand/supply imbalance from other earnings like $MTSI / $AAOI helps
+
+> new development/qualifications mentioned in previous earnings with pluggable players, probably most material
+
+> Progress with $JBL, ~ $AEVA, $POET, $GFS or other opportunities, maybe initial POs would be nice.
+
+> Nasdaq listing update reiterated (we already got updates it’s planned completion next few quarters). I still place that on priority personally since it unlocks more funding for their M&A efforts, hopefully down the pluggable stack.
+
+I think the revenue inflection starts around H1 2027, so current revenue/profit numbers are not very material. 
+
+An $AAOI statement like anything we make we expect to be sold in 2028 or something would be kinda goated.
+
+---
+
+## Sun Aug 09 00:56:07 +0000 2026 · 回复 @askara_thoughts
+链接：https://x.com/aleabitoreddit/status/2086255168547652017
+点赞 249 · 转发 10 · 回复 17 · 浏览 39499
+
+@softmaxedx This is just laser array capacity modeling. 
+
+The bull case is $SIVE pulling their own Cloud Light acquisition and multiplying TAM starting from the laser chokepoint.
+
+I have much higher expectations personally, but people can make their own valuation estimates.
+
+---
+
+## Sun Aug 09 00:23:56 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2086247069900300393
+点赞 1320 · 转发 82 · 回复 95 · 浏览 566812
+
+引用 @aleabitoreddit：Lot of people were curious about $SIVE capacity volume ramp modeling through fab-light (Win Semi + others):
+
+Using 10% of Win's wafer capacity as a low-end allocation (65% yield assumption, $50-$75 ASP):
+
+Sivers would support $341-$512M worth of annual array revenue. Given upper end of managements 50-60%+ gross margin target, would be roughly:
+
+$205–307M of annual gross profit.
+
+Against Sivers current ~$1.1B MC, would be ~:
+
+3.6–5.4× MC/gross profit if this capacity scenario plays out in 2028.  
+
+And at 15% would be $307–461M in gross profit (2.4–3.6× MC/gross profit)
+
+Sivers CEO also replied that they're working with more fabs for capacity. And from an older deck, there looks to be more qualifications since 2024.  
+
+So capacity targets might be larger than what's stated here as CPO takes off. 
+
+I also expect to see revenue pipeline projections hiked in future quarters, as more qualification suppliers to into HVM. 
+_
+
+As for demand side, CW also happens to be very bottlenecked. 
+
+Lumentum are buying CW off the open market due to EML obligations from their ER transcript. 
+
+And $AMD are signing LTAs to secure CW capacity (from Trendforce). So when Sivers is ramping with $GFS, $JBL, Ayar, $POET, O-NET and others... 
+
+Given the current constraints, it's highly likely any  independent qualified capacity that comes online would be absorbed.  
+
+And as a cherry on top, Morgan Stanley named $SIVE (~$1.1B) as one of the three leading CPO laser players .
+
+Alongside $55B+ players Coherent and Lumentum in their recent note for a reason...
+
+_
+
+TLDR: Sivers only needs a low end allocation from Win to make substantial gross income relative to current valuations. 
+
+I think the largest revenue upside that isn't modeled in if they TAM expansion with M&A after US NASDAQ listing. 
+
+By copying the Lumentum playbook with Cloud Light to build out entire transceiver modules or with optical engines.
+
+I think it’s a good time to revisit $SIVE ~$427m/yr midpoint capacity revenue modeled projections.
+
+Given recent industry earnings:
+
+> $AAOI cited +20-40% demand imbalance for transceivers (with lasers as the bottleneck).
+
+> $MTSI saying many "Customers are coming to us with urgency due to the general supply shortage of indium phosphide DFB lasers" (in other product lines)
+
+> US proposal ban on new Chinese optical transceivers (Innolight/Eoptolink)
+
+> AOI no meaningful participation in first-gen CPO deployments due to lasers being allocated toward transceivers. 
+
+The read through is that it’s possible to apply the same capacity-demand absorption modeling applying to $AAOI, but for other laser players like Sivers too.
+
+Given the widespread shortage and demand imbalance for InP CW DFB capacity.
+
+---
+
+## Sat Aug 08 19:05:47 +0000 2026 · 回复 @sunmingjun4
+链接：https://x.com/aleabitoreddit/status/2086167003879158031
+点赞 100 · 转发 2 · 回复 10 · 浏览 43898
+
+Yep, I'm still bullish on Win. They're coming online with rare independent capacity for InP lasers (we know from Sivers) and maybe PiC foundry services (presentation slides) for AI DCs, during a time of a bottleneck.
+
+And my guess is its optical foundry might drive surprising revenue growth 2027 onward.
+
+---
+
+## Sat Aug 08 06:19:25 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2085974141501612461
+点赞 1845 · 转发 107 · 回复 144 · 浏览 570640
+
+I've mapped the entire Wall Street bear playbook on AI names:
+
+Have your favorite institution/media insert one of these name down below:
+
+1. < ______ [GPUs, Transcivers, MLCC, Memory...] are a commodity set to crash> 
+
+2. < ______ [YMTC, CXMT, Dongshan...] from China will flood the market > 
+
+3. < ______ [Micron, Nvidia, ...] from unverifiable channel checks is facing issues > 
+
+4. < ______ [Kospi, Sivers, ...] is a bubble like the ____ [2007, 2021] crash> 
+
+5. <____ [1,2,3, ...] unexpected rate hikes this year>
+
+6. < _____ [Google, Nvidia, Deepseek ...] optimization removes the need of this!>  
+
+in a new headline, and it's ready to go!
+
+---
+
+## Fri Aug 07 12:55:47 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2085711500875116887
+点赞 974 · 转发 60 · 回复 109 · 浏览 421089
+
+引用 @aleabitoreddit：Wow, there's gem after gem in $AAOI earnings for $SIVE + other laser player readthrough.
+
+1. AAOI not meaningfully participating in CPO first-gen deployments.
+
+"We just can’t make enough of them [CPO lasers] to be involved in their current first-generation [CPO] deployments because there’s just not enough capacity.   We have to prioritize our ability to make lasers for our own  transceivers first"
+
+So first-gen CPO laser deployments, might even be narrowed down further for Western players like $SIVE, $LITE, $AVGO, and $COHR.
+
+And independent CPO CW laser capacity became more valuable if $AAOI had to turn away more customers...
+
+Also remember Trendforce was talking about $AMD singing CW LTAs? $COHR / $LITE have capacity signed with $NVDA ...
+
+I thought it would be $AAOI, but they might be out of the equation. $MTSI also doesn't look meaningful with early CPO participation (eg. no mention in ER aside from NPO, and removal from Ayar website).
+
+So I wonder who players like $AMD is going to go with for Helios (eg. Sivers + Ayar more likely candidate now)?
+
+Btw, this is not bearish AAOI because they have too much demand for optical transceiver business. Just more bullish on the existing few qualified CPO laser names that have capacity. 
+
+2. Demand imbalance and bottleneck for InP lasers / optical transceivers.
+
+AOI's CEO stated kinda supported that when they said: "The customer demand is 20%-40% higher" than expanded built out capacity.
+
+"We are getting this kind of demand from several big customers almost every week. Lasers are the biggest bottleneck right now for the transceiver business"
+
+3. China being years away from having CPO DWDM specification lasers.
+
+I covered this earlier when looking at CPO competition from channel checks.
+
+But AAOI confirming that China is "easily at least two, three years or even longer from having CPO lasers is incredible tread through on defensibility Western laser positioning in the CPO laser chokepoint.
+
+TLDR:
+
+- High demand imbalance for CW lasers and optical transceivers.
+
+- $AAOI not in first-gen CPO due to capacity constraints (not exactly bearish AAOI because they have too much demand for their optical transciver business, but even better news for the few independent players with capacity coming online like $SIVE)
+
+- China years behind in CPO lasers.
+
+Some more TLDR takeaways from $AAOI ER:
+
+- They also flagged DSP and TIA bottlenecks, which is a positive industry read through for names like $MXL, then $SMTC and $MTSI. 
+
+- For revenue growth, they're expecting more than $500 million revenue Q4, which is absurd growth. 
+
+For reference:
+Q2: $191.9M
+Q3: ~$255M-$290M
+Q4: $500M+
+By mid-2027: ~$1.41B quarterly revenue run-rate
+
+Always impressed by the revenue ramp from some of these optical players.
+
+---
+
+## Fri Aug 07 08:50:01 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2085649654059016387
+点赞 1632 · 转发 86 · 回复 122 · 浏览 395132
+
+I usually make fun of sellside, but Rosenblatt has pretty goated channel checks on optical names, and their reports are one of the few I like talking about. 
+
+$AAOI, $LITE, $SIVE, and the laser party has started to recover around the est. timing windows. 
+
+eg. last month: "Multiple short sellers told them they will likely close their positions... late July and early August". 
+
+They might have missed that they believed $AMD would be $AAOI's first CPO customer... since AAOI said they would be missing from first-gen CPO (maybe future gen?)
+
+But lot of their talking points about China CPO laser positioning (eg. 2-3 years behind) got corroborated word-for-word from AAOI earnings today.
+
+---
+
+## Fri Aug 07 08:08:05 +0000 2026 · 回复 @vas_203
+链接：https://x.com/aleabitoreddit/status/2085639100519088220
+点赞 183 · 转发 10 · 回复 7 · 浏览 19244
+
+Uhh I don’t want $SIVE to be acquired given how attractive their laser assets are. Since I see potential for them end up as the next $LITE.
+
+Honestly carving out OE solutions complete optical transceiver business or something similar that’s distressed from a private startup might be interesting.
+
+My guess is it comes after Nasdaq listing within next few quarters or so. I think the CEO knows what to do, so I’m just tagging along for the ride.
+
+---
+
+## Fri Aug 07 07:47:01 +0000 2026 · 回复 @homeboyrichie
+链接：https://x.com/aleabitoreddit/status/2085633799824773480
+点赞 164 · 转发 5 · 回复 8 · 浏览 18555
+
+For now yes, because Lumilens has a direct hyperscaler customer and multi-billion dollar purchase agreements. While $SIVE is an upstream laser supplier.
+
+Sivers needs to work its way downstream to capture more TAM with selling optical engines, ELS, or complete optical transceivers like $LITE did after M&A eg. Cloud Light.
+
+My opinion is that it’s easier to move downstream than upstream as you seen with the limited amount of qualified laser suppliers out there.
+
+---
+
+## Fri Aug 07 07:33:37 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/homeboyrichie/status/2085630427138597061
+点赞 7 · 转发 0 · 回复 6 · 浏览 11225
+
+@aleabitoreddit Would you say it’s justified that Lumilens has a higher valuation than $SIVE?
+
+---
+
+## Fri Aug 07 07:32:07 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/vas_203/status/2085630050670358548
+点赞 5 · 转发 0 · 回复 5 · 浏览 10535
+
+@aleabitoreddit Is there any chance that Sive will acquire them in the near future, or vice versa?
+
+---
+
+## Fri Aug 07 07:26:37 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2085628664528662818
+点赞 857 · 转发 59 · 回复 77 · 浏览 263841
+
+Earlier today, optical interconnect company Lumilens "emerges from stealth" at a $5.5B valuation, after raising $700m.
+
+Just as a recap from $POET / $SIVE Linkedin OSINT mapping I shared earlier, Lumilens was supplying a top 3 hyperscaler customer. 
+
+So we got confirmation of that a month later, along with the material figure that Lumilens has a "multi-billion-dollar customer agreement". 
+
+And just for reference, $POET has existing contracts with Lumilens ($50m purchase order, up to $500m) + contracts with $SIVE (depending on product lines). 
+
+I actually took tiny positions in POET again after reading this news, since it finally gives them visibility into extremely well funded hyperscaler suppliers (on top of Poet's really large balance sheet). 
+
+But TLDR: 
+> Lumilens around similar (or even higher) valuations as Lightmatter/Ayar, bigger than markets thought with hyperscaler customers. 
+> nice read through upstream on $POET (derisking) /  $SIVE.
+> Great for optical valuations in general, seeing a company go to $5.5B in 2 years.
+
+---
+
+## Fri Aug 07 05:46:59 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2085603590903902621
+点赞 1623 · 转发 137 · 回复 107 · 浏览 733902
+
+Wow, there's gem after gem in $AAOI earnings for $SIVE + other laser player readthrough.
+
+1. AAOI not meaningfully participating in CPO first-gen deployments.
+
+"We just can’t make enough of them [CPO lasers] to be involved in their current first-generation [CPO] deployments because there’s just not enough capacity.   We have to prioritize our ability to make lasers for our own  transceivers first"
+
+So first-gen CPO laser deployments, might even be narrowed down further for Western players like $SIVE, $LITE, $AVGO, and $COHR.
+
+And independent CPO CW laser capacity became more valuable if $AAOI had to turn away more customers...
+
+Also remember Trendforce was talking about $AMD singing CW LTAs? $COHR / $LITE have capacity signed with $NVDA ...
+
+I thought it would be $AAOI, but they might be out of the equation. $MTSI also doesn't look meaningful with early CPO participation (eg. no mention in ER aside from NPO, and removal from Ayar website).
+
+So I wonder who players like $AMD is going to go with for Helios (eg. Sivers + Ayar more likely candidate now)?
+
+Btw, this is not bearish AAOI because they have too much demand for optical transceiver business. Just more bullish on the existing few qualified CPO laser names that have capacity. 
+
+2. Demand imbalance and bottleneck for InP lasers / optical transceivers.
+
+AOI's CEO stated kinda supported that when they said: "The customer demand is 20%-40% higher" than expanded built out capacity.
+
+"We are getting this kind of demand from several big customers almost every week. Lasers are the biggest bottleneck right now for the transceiver business"
+
+3. China being years away from having CPO DWDM specification lasers.
+
+I covered this earlier when looking at CPO competition from channel checks.
+
+But AAOI confirming that China is "easily at least two, three years or even longer from having CPO lasers is incredible tread through on defensibility Western laser positioning in the CPO laser chokepoint.
+
+TLDR:
+
+- High demand imbalance for CW lasers and optical transceivers.
+
+- $AAOI not in first-gen CPO due to capacity constraints (not exactly bearish AAOI because they have too much demand for their optical transciver business, but even better news for the few independent players with capacity coming online like $SIVE)
+
+- China years behind in CPO lasers.
+
+---
+
+## Thu Aug 06 23:41:38 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2085511646257332581
+点赞 707 · 转发 53 · 回复 86 · 浏览 254156
+
+$MTSI earnings transcript: 
+
+"Customers are coming to us with urgency due to the general supply shortage of indium phosphide DFB lasers"
+
+Emphasis on "Urgency", CW "DFB lasers", "coming to us".
+
+CW DFB names, such as like $SIVE and $LITE should be happy to hear about this laser bottleneck getting validated.
+
+---
+
+## Thu Aug 06 23:13:20 +0000 2026 · 回复 @_king142
+链接：https://x.com/aleabitoreddit/status/2085504525985816639
+点赞 230 · 转发 11 · 回复 20 · 浏览 37559
+
+$LITE CEO said even as their 5 InP laser fabs come online, shipments would be 30%+ below customer demand. (and worse than the current memory shortage)
+
+$AAOI said something similiar with a 20-40% figure. 
+
+My guess is that InP substrates and lasers both will be one of the most severe bottlenecks in 2027. 
+
+Which is why I place a lot of value on any independent capacity that comes online whether it's $SIVE with Win or $AAOI.
+
+---
+
+## Thu Aug 06 22:54:46 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2085499853099208716
+点赞 1478 · 转发 115 · 回复 109 · 浏览 301780
+
+Just some TLDR notes on $AAOI earnings:
+
+- Expects full qualification of 1.6T products by their hyperscaler customer within next couple of weeks 
+
+(helpful revenue ramp #2, timelines)
+
+-  Continues to believe that AOI will have the largest AI DC transceiver production capacity in the US
+ 
+(reiterating ambitions during a time when their competitors might get banned)
+
+- Expects facilities toward InP capacity to come online in early 2027 
+
+(timeline FYI in terms of further ramp) 
+
+- Total capacity is approaching 200,000/u per month, EOY 650,000/u per month of 800g/1.6t. EOY 2027, 930,000/u 
+
+(this is the ramp i want to see)
+
+- "increase our manufacturing capacity for our external light source or ELSFP. That's for co-packaged optics or CPO". we anticipate ramping production later this year and into 2027, ultimately culminating in about 400,000 pieces per month in 2028
+
+(need some time to model this into revenue)
+
+- "As we have mentioned before, we've been manufacturing lasers internally for many years. This has allowed us to avoid some of the shortages that  have affected others in the industry"
+
+(vertical integration bull case during CW/EML laser shortages) 
+
+- We believe that in the future, CPO will continue to drive increased demand for high-power lasers
+
+(thesis validation on CPO sector)
+
+- "to our long-term objective of returning non-GAAP gross margins to around 40%"
+
+-  "We ended the second quarter with $508.8 million in total cash equivalents"
+
+I need to double check if the ATM finished or not
+
+- "our ability to deliver revenue in general, and specifically when it  comes to 800G products, is limited by our production capacity right now" "If we could produce more, we could ship more right now"
+
+Demand > Supply validation. 
+
+- "Most of the increased capacity will be in U.S. Even so, let me say that, like I keep emphasizing, that is not good enough for the customer demand. The customer demand is 20%-40% higher."
+
+Unholy photonics demand validation across the whole sector, read through for $LITE, $SIVE / $JBL, and others is amazing. 
+
+- "Not in the next two, three years, especially the demand is so big. Okay?  Even combined AI, $LITE, $COHR, $AVGO all together, it's still very tough to meet the customer demand in the next few years"
+
+More optical sector demand validation. 
+
+- CPO Timelines: "If you're talking about really high volume manufacturer [for CPO market], I would say more like the late Q3 next year" and "We have been working very close with at least five customer"
+
+If you care about current earnings (which I'm not really looking at closely)
+
+Revenue: $191M vs. $190m 
+EPS: $.06 vs. $.02
+
+TLDR: Extraordinary demand across the laser + optical sector read through. Kinda supporting Lumentum CEO statement that laser shortage is worse than memory shortages. 
+
+2027 capacity ramp on track. To map inflection period with timelines, would be around early next year, as stated in their previous earnings call. 
+
+AAOI has the customers now. Limitation is making enough lasers and transceivers.
+
+---
+
+## Thu Aug 06 04:20:56 +0000 2026 · 回复 @Lseperlee
+链接：https://x.com/aleabitoreddit/status/2085219549981319349
+点赞 209 · 转发 10 · 回复 12 · 浏览 37715
+
+$AAOI is an end of H1 2027 volume ramp player for me, since around then is when they hit inflection point of $471m/month revenue projections. 
+
+Recent drafted ban on new optical transceivers coming from Innolight and others, increase weight on players like AAOI, $SIVE / $JBL, $LITE, $COHR for their 1.6T+ programs as well. Especially if finalized in 2026. 
+
+Since there's likely going to be price hikes, and more demand concentration over capacity from the select few Western players.
+
+---
+
+## Thu Aug 06 04:12:45 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2085217487864643658
+点赞 1054 · 转发 85 · 回复 86 · 浏览 550575
+
+引用 @RobertFritzson：@aleabitoreddit Do we maybe also have $SIVE involved in this $AEVA projekt?
+Another hyperscaler for #SiversSemiconductors?
+
+https://investors.aeva.com/news-releases/news-release-details/aeva-launches-optical-connectivity-business-signs-first-customer
+
+The unexpected thing of the week... Was $AEVA becoming a CPO/NPO optical source player. 
+
+For background: $SIVE is viewed as the high confidence CW DFB laser supplier to Aeva (which is known for lidar). 
+
+Today, Aeva reacted with +18.26% AH on news that they signed a JDA with an optical engine player for deployment at a major hyperscaler in H2 2027, production ramp 2028. 
+
+"Optical Connectivity will leverage that foundation along with Aeva’s EXISTING high-volume manufacturing and foundry supply chain" for:
+
+- ELSFP (similar to O-Net/Enablence + $SIVE), with Sivers as the likely CW laser + potential amplifier supplier
+
+- On-chip integrated light source (likely $SIVE DFB + Aeva PIC on the architecture/integration side)
+
+TLDR: New TAM and a hyperscaler programs for Aeva for CPO/NPO, positive read through for upstream suppliers like $SIVE.
+
+---
+
+## Tue Aug 04 11:09:35 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2084597612175618342
+点赞 2542 · 转发 250 · 回复 257 · 浏览 702228
+
+A very material catalyst came about for Western supply chains from $AAOI, $SIVE / Jabil, to $LITE and Coherent: 
+
+The Trump administration is drafting a ban of new Chinese optical transceivers and DC devices. 
+
+Which would likely hit China’s Innolight, Eoptolink, and other Chinese optical interconnect supply chains. 
+
+"The agency would ban all imports of new transceiver models ​and then exempt many ⁠non-Chinese suppliers from the restrictions"
+
+We'll likely see a larger bifurcation of supply chains with even greater importance put on Western players.
+
+---
+
+## Sat Aug 01 06:24:58 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2083438823548293140
+点赞 1879 · 转发 154 · 回复 126 · 浏览 457990
+
+$LITE CEO Michael Hurlston at the RAISE Summit warned that the supply gap for InP lasers for AI DCs:
+
+Is facing a more severe supply chain crisis than memory. 
+
+And with Lumentum's 5 InP fabs, shipments would be more than 30%+ below customer demand.
+
+This is especially visible with EMLs today but is already expanding to CW, especially as CPO ramps.
+
+I've always been a fan of the laser chokepoint + bottleneck from $AAOI, $SIVE, $LITE, and $COHR. And glad this thesis is starting to see validation.
+
+---
+
+## Fri Jul 31 20:03:01 +0000 2026 · 回复 @Erick_P23
+链接：https://x.com/aleabitoreddit/status/2083282302453571849
+点赞 145 · 转发 5 · 回复 9 · 浏览 23734
+
+Thesis is more for CPO scale up expecting complexity making make MSSCorp a monopoly-type chokepoint over inspection yields (they were claiming 90% market share target). Although they can be used for other segments. 
+
+$FORM ramped a lot earlier, so maybe will revenue would start to appear in next earnings?  
+
+Regardless, Asian names sold off extremely hard on CPO timeline delay report that I found to be incorrect with my channel checks at the $AMD conference. 
+
+Don't think my views have changed, it's moreso waiting for 2027. 
+
+Names with more confirmed scale-out switch volumes like Shunsin + laser names like $AAOI / $SIVE ramp a lot earlier. It's just timelines in my view and when markets want to price that in.
+
+---
+
+## Fri Jul 31 19:31:48 +0000 2026 · 回复 @RockyKh49376975
+链接：https://x.com/aleabitoreddit/status/2083274448845906083
+点赞 354 · 转发 25 · 回复 22 · 浏览 78070
+
+Hmm, I personally added $AMKR in the $40's since I thought it was surprising it dropped that much after ER, even after $NVDA $1.5B deal + $TSM 10Y agreement. 
+
+It's more of a 2028 name though, though they have separate ramps in 2027. 
+
+- Did some cost averaging on names like Foci on drop to 400 (leading FAU supplier to $TSM COUPE + $NVDA, COUPE shows signs of ramp now from other ERs like $FORM).  Added some $XFAB too after earnings since they verified CPO + 800V exposure, might be a bit of waiting though.
+
+Added $LPK on the 13 EU doomdrop, GCS isn't going anywhere, think volume ramp just got delayed a quarter because of Absolics delay and I'm fine waiting 3 months. CoPoS, Samsung, and others should drive demand more in 2027. 
+
+And added OE Solutions on drop to ~14,000 KRW, thought it was strange Korea's leading EML company with independent InP fabs was only worth ~$110M MC. 
+
+-  Names like Win Semi + others are really really compelling to me but just dont have enough capital to add sadly without going on heavy margin. 
+
+Probably want to scale into $SIVE and $AAOI more since those are my two favorites.
+
+And looking at $CCXI opportunities given Unitree IPO is around 3 weeks, that listing should boost humanoid/robotics sector a bit similar to the $SPCX halo effect. 
+
+TLDR: Just moving capital around, my own personal risk management. Same names as before.
+
+---
+
+## Fri Jul 31 08:57:11 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2083114743729107236
+点赞 1160 · 转发 93 · 回复 67 · 浏览 507528
+
+引用 @A22GEO：@aleabitoreddit Did you see POET blogged yesterday mentioning SIVE orders?
+
+Now that I think of it more, $POET optical interposer piece is actually a little more material than I thought with $SIVE. 
+
+Originally the wording was "readiness" for EOY 2026. 
+
+But $POET upgraded that wording, by stating "production" with Sivers lasers projected EOY 2026. 
+
+So a volume orders from across $JBL to $POET, should hit in H1 2027. Which makes a bit of sense, since Sivers did raise an institutional oversubscribed round for future mass production.  
+
+On a side note, can't believe it's already August and 5 months left until 2027... Which was my inflection window for glass substrates, CPO, 800v, and new architectures to ramp.
+
+---
+
+## Thu Jul 30 07:40:48 +0000 2026 · 回复 @A22GEO
+链接：https://x.com/aleabitoreddit/status/2082733132156113277
+点赞 253 · 转发 20 · 回复 8 · 浏览 62369
+
+@A22GEO The $POET optical interposer piece is actually a very interesting update and talks about $SIVE.
+
+Since it's a material timeline upgrade wording for "production" EOY 2026, for Sivers + Poet.
+
+Back when Sivers did their PR it was "production readiness"
+
+---
+
+## Thu Jul 30 06:53:53 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/A22GEO/status/2082721322996543911
+点赞 20 · 转发 0 · 回复 3 · 浏览 450801
+
+@aleabitoreddit Did you see POET blogged yesterday mentioning SIVE orders?
+
+---
+
+## Wed Jul 29 17:23:32 +0000 2026 · 回复 @Yeshuaisking11
+链接：https://x.com/aleabitoreddit/status/2082517392031375418
+点赞 108 · 转发 5 · 回复 6 · 浏览 24419
+
+I kinda expected it for critical minerals since Western needs as much subsidies as possible to compete with China.
+
+US Gov taking a stake in $GFS for CPO was not on my calendar. But it does go to show CPO becoming a compute supply chain priority and they made Globalfoundries a domestic champion. 
+
+Which my thoughts are that it's positive for all the Western players this US CPO supply chains like $LITE / $SIVE. Not so much for other parts of the world.
+
+---
+
+## Wed Jul 29 17:07:41 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2082513405219631384
+点赞 1517 · 转发 109 · 回复 125 · 浏览 383226
+
+US Gov to take 1% stake in $GFS, and award them $300m for the US CHIPS ACT.
+
+This is actually a strong read through on $SIVE / $LITE, given this CHIPS ACT is specifically aimed at advancing CPO + Silicon Photonics. 
+
+(For reference, Sivers and Lumentum were the only two public laser suppliers named in GFS presentation slides. Sivers laser arrays was named recently as a reference design in Globalfoundries SCALE for CPO).  
+
+Per US Gov announcement: "GlobalFoundries will receive up to $300 million to accelerate domestic CPO R&D by two to three years" (NIST)
+
+Never thought we'd see the US Gov / $INTC foundry playbook for CPO in specific...
+
+---
+
+## Tue Jul 28 22:25:27 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2082230983487803755
+点赞 2539 · 转发 159 · 回复 207 · 浏览 994981
+
+引用 @zhuwenbin168：@aleabitoreddit @wannabepanacea 祝你早日康复，AI硬件要见底了吗？还要跌多少
+
+I personally see it as extreme short term deleveraging that overshot many individual names. 
+
+- $BE to $TER reported blowout results, with Bloom reporting 166% Y/Y rev growth + expanding margins + raised 2026 guidance... Teradyne reported 104% Y/Y revenue growth with 300%+ EPS growth. 
+
+Your leading optical players over in China reported amazing preliminary earnings + extremely strong read through for the Western photonics sector. 
+
+Think earnings season tend to remind markets about continued AI acceleration. I'm expecting $LITE, $SNDK / SK Hynix, and sector leader ERs to continue that trend.   
+
+But it does feel like markets are rewarding existing acceleration more rather than future growth a year out over near-term revisions as seen with $AMKR. 
+
+But as a TLDR, looks very positive for the themes I'm tracking.  
+
+- Then you have $GOOGL capex raised to $195-$205B, which is typically the biggest AI demand signal from hyperscalers. 
+
+- 77% 0bps change est. next FOMC decision from prediction markets. Trump administration on Monday called for the Fed to lower interest rates. 
+
+So your 3x rate hikes fears this year seem kinda overblown. 
+
+- Chinese fears from DUV to $CXMT overflooding are extremely overblown as well. We see this with every sector from time to time until people remember that lasers or HBM bottlenecks for a reason. 
+
+As for personal thoughts, it was unhealthy seeing everything rise up or down together, especially with these themes. But I'm personally not worried since I have full conviction in my names, especially optical interconnects like $SIVE or $AAOI. 
+
+$META compute and $GOOGL GCP margins/growth shows increasing demand for $NBIS and similar neocloud business models. 
+
+$META + other hyperscaler notes around LTAs with $SNDK and Samsung/SK Hynix, $MU point to structural memory demand. 
+
+Can go on and on... 
+
+But when you have Jim Cramer telling every margined DC trader to "sell everything" at market open and news saying there's an AI bubble. 
+
+I do hate it when others say "it's dropping so sell". My belief is that the important thing to look is accelerating revenue/EPS growth. And if that thesis stays in-tact with revenue acceleration in line with hyperscaler capex. 
+
+TLDR: I see signs of AI demand / revenue acceleration, hyperscaler capex is one of the most important things to track. 
+
+And my guess is that we'll see the theme recover broadly. But I can't predict what hour, day, or week that happens.
+
+---
+
+## Fri Jul 24 00:54:09 +0000 2026 · 回复 @Thomus0x
+链接：https://x.com/aleabitoreddit/status/2080456465509454053
+点赞 219 · 转发 9 · 回复 5 · 浏览 87929
+
+@Thomus0x eh, Rosenblatt June 30 note identified AMD as the likely first $AAOI CPO customer. I wouldn't quite say they aren't remotely close. 
+
+$LITE / $COHR / $SIVE just look like your top 3 right now in terms of CPO laser visibility per the recent Morgan Stanley note.
+
+---
+
+## Fri Jul 24 00:11:40 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2080445777395298454
+点赞 1109 · 转发 57 · 回复 202 · 浏览 646709
+
+引用 @Std4ge：@aleabitoreddit Is AAOI in trouble if CPO is coming soon?
+
+Not exactly for $AAOI (they're working on CPO too, just a little further behind in commercialization).
+
+There's a podcast that featured the $SIVE CEO recently called: "Market Insights: Photonics & AI".
+
+Most interesting take was: 
+
+"Pluggables will be around for the next 10 years".
+
+There's a lot of CPO + RNG/MRC optimization TAM cannablization arguments for pluggables recently, but looks like it's here to stay.
+
+And that there's going to be multiple architecture paths going forward (CEO also NPO alongside CPO as an major opportunity in the next 5 years). 
+
+As for challenges: Vickram stated manufacturing capacity + availability of raw material is the main bottleneck. Likely referencing the existing bottlenecks with upstream CW laser ramp. 
+
+From the podcast, seems like a large focus was on pluggable markets due to larger near-term TAM (which is understandable with $JBL + other players), with CPO being the north star. 
+
+So it might be interesting if $SIVE M&A ambitions were to acquire more pluggable optical transceiver IP, like what $LITE did with Cloud Light.
+
+But TLDR:
+
+Lot of different paths moving forward, pluggable here to stay, CPO seems like North Star for where industry is heading. 
+
+Feels like there's room for every qualified laser supplier given the industry demand is growing faster than what they can all collectively make.
+
+---
+
+## Thu Jul 23 21:56:55 +0000 2026 · 回复 @HowlStWoofer
+链接：https://x.com/aleabitoreddit/status/2080411863448522994
+点赞 336 · 转发 8 · 回复 12 · 浏览 118803
+
+Main thing was executive commentary on CPO thematically. Regarding $AMD + hyperscaler adoption + timelines. 
+
+Checks were very positive for the CPO segment that sold off on delay news. 
+
+And very positive for $SIVE in that segment, since they're the laser supplier for Ayar, $GFS, that are both linked with possible $AMD CPO routes. 
+
+But couldn't get direct supplier confirmation since that's confidential.
+
+---
+
+## Thu Jul 23 20:51:10 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/HowlStWoofer/status/2080395319330644058
+点赞 28 · 转发 0 · 回复 11 · 浏览 25356
+
+@aleabitoreddit Anything you can disclose/ hint at regarding potential partnerships with $SIVE / or others in the future?
+
+---
+
+## Tue Jul 21 17:41:05 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2079622706572804368
+点赞 4505 · 转发 252 · 回复 587 · 浏览 727084
+
+Wow, a historic single day recovery.
+
+$SIVEF +30.89%
+$IQEF +28.6%
+$AEHR +26.53%
+$CIFR +17.82%
+$NBIS +17.3%
+$AAOI +15.6%
+$LPK +14.48%
+$AXTI +14.12%
+$MU +12.54%
+$SNDK +12.8%
+$SOI +11.1%
+$TSEM +10.39%
+$LITE +9.25%
+$INTC +8.22%
+$AMD +8.11%
+$MRVL +7.27%
+
+---
+
+## Tue Jul 21 09:14:20 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2079495178793201678
+点赞 976 · 转发 53 · 回复 134 · 浏览 561973
+
+引用 @FullHouseEquity：@aleabitoreddit You going to unpack the AMD - GFS news? Looks pretty tasty for sivers…
+
+It's slightly more nuanced. Basically, $AMD SF event is tomorrow, Wed/Thurs (July 22, 23).
+
+From Jefferies client note, AMD is expected to provide additional disclosures around their likely scale-up CPO roadmap + MI500. 
+
+If they confirm CPO route, would positive thematically since it's not just $NVDA forcing the transition. 
+
+As for $SIVE, we'll get a better read if they're directly in AMD supply chains. 
+
+Since right now, it's possible to map it through $GFS (reportedly involved in AMD MI500 CPO work) or AYAR (which AMD invested in). But no formal confirmations. 
+
+So if you're turning in: 
+
+- CPO thematic positive: MI500 explicitly commits to CPO/optical UALink.
+
+- AMD gives details using Ayar Labs or GF SCALE for MI500 CPO:  That would be extremely positive for $SIVE, given they're the upstream laser supplier / reference laser.  
+
+Currently, Blayne Curtis from Jefferies expect AMD to work with $ALAB on UAL and $AVGO on ESUN... but juicy details are here: 
+
+"We are looking for whether AMD commits to a CPO based scale up solution and who supplies the optical engine"
+
+We'll get a broader read through on the supply chain come Wednesday/Thursday, too early to tell today.
+
+---
+
+## Tue Jul 21 08:13:03 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2079479755481776221
+点赞 2157 · 转发 106 · 回复 124 · 浏览 597726
+
+引用 @jimcramer：Miserable close... Miserable market for the moment. watch tonight....
+
+Memory names from Kioxia finished up a whopping +17.18%. Samsung up +6.15%. 
+
+Optical networking from $SIVE, $LITE, and $AAOI are showing signs of recovery, all up 4%+. 
+
+Neoclouds from $NBIS to $IREN all up 4%+ premarket. 
+
+$INTC to $AMD to $MRVL all up 4%+. 
+
+Does the Cramer effect work on the entire AI trade?
+
+---
+
+## Sat Jul 18 00:15:54 +0000 2026 · 回复 @NullContex1s
+链接：https://x.com/aleabitoreddit/status/2078272513755263319
+点赞 190 · 转发 9 · 回复 4 · 浏览 34117
+
+If $AAOI are projecting $1.4B a quarter q3 2027 ($471m/month), which is $5.6B revenue annualized, (targeting 40%+ gaap gross margins).
+
+And they’re a $8B MC… 
+
+Or if personal $SIVE CW Win capacity projections are around ~$400m midpoint array revenue off 60% gross margins.
+
+And that’s a $1B MC.
+
+Just applying a low 20 fwd p/e might rerate optical names considerably. 
+
+Even with other names like $LITE, they’re completely sold out for the next 2 years, and having that sort of demand visibility… Is not a bubble.
+
+Europeans tend to use TTM to value companies while optical names are 2027-2028 growth stories.
+
+---
+
+## Fri Jul 17 21:19:06 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2078228019584668121
+点赞 1082 · 转发 84 · 回复 135 · 浏览 794207
+
+引用 @Cedricsx9：@aleabitoreddit long time lurker, just wanted to update you on a recent development: Goldman Sachs updated Innolights price target to an insane 2581 Yuan/share during this downturn. Today's trading session saw the stock trading at 979.46 a share.
+
+Thanks, love reading the comments!
+
+Goldman Sachs raised Innolight PT to 2581 RMB. Roughly 163.6% upside from current valuations.
+
+But the largest thing is its 2026–2028 earnings est revision raised by a whopping 65%/108%/119%, based on:
+
+-  Much higher silicon photonics module volumes
+- scale out, scale up, scale across volumes
+- 1.6T/3.2T lifting blended ASP + margins
+- increase in AI capex
+
+This is typically very material read through on the optical sector since:
+
+I tend to think of Innolight as a $TSM (semi capex) type read on how the photonics landscape is doing.
+
+Eg. Higher silicon photonics penetration means more TAM for cw lasers like $SIVE (cw) / SOI wafer demand for $SOI. ASP hikes for future gen is positive for the other optical markers too.
+
+Think my other takeaway outside the report was Innolight stating 800g demand was growing more significantly than expected from their transcript on the 12th. 
+
+Which in turn signals more demand for names like $AAOI to $LITE next earnings.
+
+TLDR: GS gives high earnings projections during a time of massive corrections. 
+
+Fundamentally, broader photonics ecosystem should be happy when it’s ER time.
+
+---
+
+## Fri Jul 17 16:11:12 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2078150537074373117
+点赞 8258 · 转发 348 · 回复 814 · 浏览 2630323
+
+引用 @aleabitoreddit：Agreed! It’s nice to remember your thesis during a market crash.
+
+From my own personal thesis, if $AAOI hits $1.4B quarterly revenue start of Q3 2027. Which is annualized $5.6B off a $8B MC. 
+
+Is it “over” for the company if that revenue ramp hasn’t even shown up in the quarterly earnings… when it’s 2026?
+
+Same applies to my CPO sector exposure like $SIVE, an architecture shift led by $NVDA. 
+
+If scale out volume ramps from H2 2026 into 2027, and scale up heavily volume ramps into 2028.
+
+Is it “over” that $0 -> $91B TAM expansion (per GS) hasn’t even hit yet?
+
+With robotics like Agility, is it over in 2026 if the listing hasn’t even happened yet and humanoids haven’t ramped?
+
+I personally think current market conditions are a reflection of liquidity and leverage, not individual fundamentals.
+
+It’s brutal for everyone to see KOSPI, TW, Nikkei, and AI, space, robotics sector stocks crash recently. 
+
+Especially when there’s a lot of irrational behavior stemming from those leverage.
+
+In the end, we can’t tell you what stocks to buy, what timeframe you should sell, how to size your positions, or what you should do. 
+
+Only share personal thoughts or research and track if they get validated over time.
+
+So it’s extremely important to build your own thesis, since everyone has unique risk tolerance or investing timeframes.
+
+And that usually leads to having higher conviction during crashes.
+
+Feels bad, -49.4% drawdown this month after the recent crash.
+
+My portfolio is mainly AI chokepoints and bottlenecks. 
+
+In the memory, photonics, robotics, and upstream semis, (on margin) which all tend to be higher beta than others. But reduced leverage recently from the crash.
+
+I see a lot of people making fun of the drop or AI names, saying it’s obvious that:
+
+- “AI is a bubble”
+- “memory/kospi is a bubble”
+- “photonics is a bubble”
+- “humanoids won’t get anywhere”
+- “neoclouds will get replaced by hyperscalers like Meta”
+
+And a bunch of retail + bots saying “sell everything, it’s never going to recover”.
+
+But I have conviction that all these themes are backed by structural revenue growth or technological shifts.
+
+And I’ve had similar drawdowns back when there admin threatened global tariffs, before markets pulled off a recovery.
+
+I personally have a longer horizon + higher tolerance for volatility than others, to see how this plays out.
+
+Especially considering a lot of retail view things on a week to week basis: no, my thesis isn’t wrong yet if I project revenue inflection in H2 2027 and it’s 2026 now. 
+
+Anyway, feels bad short term just wanted to share anyway for transparency.
+
+---
+
+## Fri Jul 17 14:52:40 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2078130772121399553
+点赞 1627 · 转发 91 · 回复 361 · 浏览 1755151
+
+引用 @pepemoonboy：Stop panicking.
+
+Take a second and really evaluate what you’re holding in your portfolio.
+
+Now ask yourself…
+
+Why did you buy it in the first place?
+
+What was your investment thesis?
+
+Relax.
+
+Take a deep breath.
+
+Did you buy it for a quick trade?
+
+Or did you invest because you believe in where the company will be years from now?
+
+If your long term thesis hasn’t changed…
+
+Close your brokerage app.
+
+Go live your life.
+
+Be present with your family.
+
+Good night fam. 💚
+
+Agreed! It’s nice to remember your thesis during a market crash.
+
+From my own personal thesis, if $AAOI hits $1.4B quarterly revenue start of Q3 2027. Which is annualized $5.6B off a $8B MC. 
+
+Is it “over” for the company if that revenue ramp hasn’t even shown up in the quarterly earnings… when it’s 2026?
+
+Same applies to my CPO sector exposure like $SIVE, an architecture shift led by $NVDA. 
+
+If scale out volume ramps from H2 2026 into 2027, and scale up heavily volume ramps into 2028.
+
+Is it “over” that $0 -> $91B TAM expansion (per GS) hasn’t even hit yet?
+
+With robotics like Agility, is it over in 2026 if the listing hasn’t even happened yet and humanoids haven’t ramped?
+
+I personally think current market conditions are a reflection of liquidity and leverage, not individual fundamentals.
+
+It’s brutal for everyone to see KOSPI, TW, Nikkei, and AI, space, robotics sector stocks crash recently. 
+
+Especially when there’s a lot of irrational behavior stemming from those leverage.
+
+In the end, we can’t tell you what stocks to buy, what timeframe you should sell, how to size your positions, or what you should do. 
+
+Only share personal thoughts or research and track if they get validated over time.
+
+So it’s extremely important to build your own thesis, since everyone has unique risk tolerance or investing timeframes.
+
+And that usually leads to having higher conviction during crashes.
+
+---
+
+## Thu Jul 16 15:35:19 +0000 2026 · 回复 @blkslymn
+链接：https://x.com/aleabitoreddit/status/2077779117114626132
+点赞 277 · 转发 4 · 回复 11 · 浏览 39806
+
+I’m not sure if you’re aware but the entire AI sector is dropping indiscriminately right now.
+
+A $1T company like Samsung is down -26% this month. $MRVL is down -31%.
+
+So higher beta names tend to move a lot more like $AAOI and $SIVE with their 50% drops.
+
+But recoveries tend to be a lot more volatile like $AEHR 50% single day gain after ER.
+
+---
+
+## Thu Jul 16 15:20:45 +0000 2026 · 回复 @afasano23
+链接：https://x.com/aleabitoreddit/status/2077775453604176247
+点赞 298 · 转发 28 · 回复 10 · 浏览 78438
+
+Morgan Stanley listed $SIVE as the three core CPO laser players alongside $LITE and $COHR in their note 3 days ago.
+
+Fidelity Research, JP Morgan and others have started to take active positions. They recently raised an oversubscribed institutional round at 57 SEK. 
+
+This is all ahead of US NASDAQ listing. 
+
+I personally see short term liquidity disconnects relative to forward revenue around now and I'm sure institutions are capitalizing on it.
+
+---
+
+## Thu Jul 16 15:13:29 +0000 2026 · 回复 @CArgyres29810
+链接：https://x.com/aleabitoreddit/status/2077773622513643592
+点赞 322 · 转发 23 · 回复 11 · 浏览 83826
+
+I think people tend to forget that $LITE went from a $3B valuation to $60B+ in 2 years time from owning the EML chokepoint. 
+
+This was before the 9x TAM expansion to ~$154B per GS by H2 2028. 
+
+$SIVE has the opportunity to dominate the next CW chokepoint with 1.6T and CPO. 
+
+And it's sitting at ~$1.1B now.
+
+---
+
+## Thu Jul 16 15:05:31 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/CArgyres29810/status/2077771619594903978
+点赞 32 · 转发 1 · 回复 3 · 浏览 22481
+
+@aleabitoreddit So with 20 percent price to sales (around the same as $LITE ) if $Sive reaches at least 300 million annual revenue we are talking about 6 billion valuation at least, meaning 20 euros per stock.
+
+---
+
+## Thu Jul 16 14:58:38 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/blkslymn/status/2077769885854183499
+点赞 16 · 转发 0 · 回复 5 · 浏览 21409
+
+@aleabitoreddit Why is the stock crazily down then? SIVE and AAOI?
+
+---
+
+## Thu Jul 16 14:54:42 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2077768896061563339
+点赞 1215 · 转发 97 · 回复 212 · 浏览 1153332
+
+引用 @Storm_Substack：Your assumptions are wrong. Win Semiconductors has a InP capacity of 35.000 wafers per year. Assume even a low number 10% of that is 3500 wafers. There are approximately 3000 CW arrays on a wafer, price per Array >$50. At only 10% of this capacity Sivers could sell for more than $500m just for arrays..then you have pluggables, wireless...at 20% capacity...even more. Production qual has been ongoing for sometime, as WIN mgmt confirmed, hence should not be too far away.
+
+Lot of people were curious about $SIVE capacity volume ramp modeling through fab-light (Win Semi + others):
+
+Using 10% of Win's wafer capacity as a low-end allocation (65% yield assumption, $50-$75 ASP):
+
+Sivers would support $341-$512M worth of annual array revenue. Given upper end of managements 50-60%+ gross margin target, would be roughly:
+
+$205–307M of annual gross profit.
+
+Against Sivers current ~$1.1B MC, would be ~:
+
+3.6–5.4× MC/gross profit if this capacity scenario plays out in 2028.  
+
+And at 15% would be $307–461M in gross profit (2.4–3.6× MC/gross profit)
+
+Sivers CEO also replied that they're working with more fabs for capacity. And from an older deck, there looks to be more qualifications since 2024.  
+
+So capacity targets might be larger than what's stated here as CPO takes off. 
+
+I also expect to see revenue pipeline projections hiked in future quarters, as more qualification suppliers to into HVM. 
+_
+
+As for demand side, CW also happens to be very bottlenecked. 
+
+Lumentum are buying CW off the open market due to EML obligations from their ER transcript. 
+
+And $AMD are signing LTAs to secure CW capacity (from Trendforce). So when Sivers is ramping with $GFS, $JBL, Ayar, $POET, O-NET and others... 
+
+Given the current constraints, it's highly likely any  independent qualified capacity that comes online would be absorbed.  
+
+And as a cherry on top, Morgan Stanley named $SIVE (~$1.1B) as one of the three leading CPO laser players .
+
+Alongside $55B+ players Coherent and Lumentum in their recent note for a reason...
+
+_
+
+TLDR: Sivers only needs a low end allocation from Win to make substantial gross income relative to current valuations. 
+
+I think the largest revenue upside that isn't modeled in if they TAM expansion with M&A after US NASDAQ listing. 
+
+By copying the Lumentum playbook with Cloud Light to build out entire transceiver modules or with optical engines.
+
+---
+
+## Thu Jul 16 14:06:19 +0000 2026 · 回复 @JClaydog
+链接：https://x.com/aleabitoreddit/status/2077756721293037626
+点赞 465 · 转发 39 · 回复 37 · 浏览 113531
+
+I personally think valuations are extremely stupid now on $AAOI and $SIVE.
+
+With AAOI you're doing $5.62B annualized revenue (probably higher), by midpoint next year. And it's a $8B MC.
+
+With Sivers, I would est. it's close to ~5 forward 2028 P/E off 10% win allocation, 65% yield, and $75 ASP.
+
+---
+
+## Thu Jul 16 13:56:39 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/JClaydog/status/2077754285949931745
+点赞 24 · 转发 0 · 回复 10 · 浏览 76272
+
+@aleabitoreddit $SIVE $AAOI Any updated notes/thoughts on your 2 main longs?
+
+---
+
+## Wed Jul 15 15:19:14 +0000 2026 · 回复 @avshushka
+链接：https://x.com/aleabitoreddit/status/2077412680668008546
+点赞 89 · 转发 2 · 回复 2 · 浏览 23491
+
+引用 @aleabitoreddit：Rosenblatt on recent optical sector weakness from $AAOI to $LITE:
+
+"Stocks in the Optical sector have traded poorly for the last 1-2 months" due to CPO delay reports and China capacity scares.
+
+"We think short sellers... do not actually strongly believe in the thesis."
+
+Multiple short sellers told them they will likely close their positions... late July and early August. Further, they say they plan to buy Optical stocks in 2027 for the scale up CPO opportunity.
+
+Hilarious report on laser weakness, read is very positive for $SIVEF, $COHR, and others moving forward.
+
+I've been long on CPO sector, but seems like institutions want entry points, just a bit later on.
+
+@avshushka Just forwarding the Rosenblatt channel check on optical sector weakness:
+
+https://x.com/aleabitoreddit/status/2075634064518955297?s=20
+
+---
+
+## Tue Jul 14 14:55:17 +0000 2026 · 回复 @talethdabm89
+链接：https://x.com/aleabitoreddit/status/2077044267151925411
+点赞 297 · 转发 14 · 回复 15 · 浏览 77476
+
+Feels like algos often miss $SIVE, after slight $LITE / optical sector recovery after CPI print. Especially bc it's trading on some random Swedish exchange, but catches up on random days. 
+
+That being said it's definitely on institutional radar, especially since MS put it next to $LITE and $COHR as the three leading CPO laser companies yesterday. 
+
+Just waiting for things to play out, stocks don't move in a straight line up every day.
+
+---
+
+## Tue Jul 14 14:36:45 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/talethdabm89/status/2077039600963396007
+点赞 9 · 转发 0 · 回复 13 · 浏览 13883
+
+@aleabitoreddit Why $sive isn’t up today
+
+---
+
+## Mon Jul 13 23:17:46 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2076808331453415674
+点赞 918 · 转发 39 · 回复 118 · 浏览 399046
+
+TLDR of Innolight investor relations takeaways:
+
+1. "Overall, 1.6T market demand has not contracted; instead, 800G demand has increased significantly compared with previous expectations"
+
+Prob most important takeaway as a whole was 800G demand revision (also longer tail demand). Which is a bullish read through on US transceiver makers like $AAOI, $COHR, $LITE. 
+
+Lot of new customers like neoclouds, AI model companies, contributing to overall demand rather than just hyperscalers, diversification always a bonus. 
+
+2. Innolight said the shortage covers the module supply chain broadly including:
+
+- Optical chips.
+- Electrical chips.
+- PCBs.
+- Other module materials
+
+From last ER, I think they singled out EMLs and CW optical chips as the most constrained. So Innolight's bottleneck list mention broadened since then. 
+
+They expect some of the component availability to improve gradually from the second half of 2026 through the first half of 2027. 
+
+Think a lot of this is already known from earlier though. 
+
+But just some confirmation + easing timelines (EML is extremely bottlenecked, same with CW, this is probably talking about other components). 
+
+3.  Innolight said module-production equipment is not the constraint. Equipment lead times remain relatively short. 
+
+So this isn't really a bottleneck compared to others. 
+
+4. The overall proportion of silicon photonics continues to trend upward. Last year it was mainly 800G. This year, some 800G customers are further increasing their silicon-photonics proportion. 1.6T also added some new customers
+
+Positive for SiPH penetration eg. $SIVE / $JBL, since this shifts away from EML toward CW. 
+
+Basically: main surprising takeaway is just 800g demand go brrr. 
+
+Apart from that just reaffirming bottlenecks/timelines/market speculation.
+
+---
+
+## Mon Jul 13 20:18:58 +0000 2026 · 回复 @IrisWan39849142
+链接：https://x.com/aleabitoreddit/status/2076763334930812936
+点赞 173 · 转发 9 · 回复 15 · 浏览 45214
+
+$AAOI mainly gets revenue from pluggable, they’re developing/sampling related lasers but have no CPO design wins.
+
+Others like $MTSI look like they fell off the map for some reason with cpo lasers.
+
+CEO says “TBD” with commercial timing and it’s in reliability work right now. And fits the OSINT research done with Ayar removing Macom from their website.
+
+So would agree with MS that $SIVE, $LITE, $COHR imo are the three leaders to focus on for lasers.
+
+---
+
+## Mon Jul 13 19:20:46 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2076748688559587338
+点赞 2100 · 转发 169 · 回复 302 · 浏览 519714
+
+Morgan Stanley note on CPO today. Key participants include:
+
+- $SIVE, $COHR, and $LITE in laser supply
+- Broadcom and Nvidia in switch platforms
+- Lightmatter, Ayar Labs, Marvell/Celestial, and POET in optical engines and photonics, 
+- $TSM, $GFS, and $TSEM in silicon photonics foundry capacity
+
+I’ve covered all of these before, like Tower Semi. 
+
+But I’m especially happy that Morgan Stanley validated my research that $SIVE is one of the critical global players in CPO.
+
+A small $1.5B laser company next to your two leading $60B+ companies…
+
+If you also synthesize Rosenblatt Securities recent note that China laser suppliers were quite far from having CPO lasers.
+
+This kinda magnifies importance of the three Western leaders of that laser chokepoint.
 
 ---
 
