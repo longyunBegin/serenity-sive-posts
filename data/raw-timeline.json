@@ -178400,5 +178400,566 @@
   },
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2131739085182235127",
+  "id": "2131739085182235127",
+  "text": "All right time to do some crowdsourcing for research:\n\n- What’s your favorite private company that you can’t invest in yet? (Eg. Isomorphic, Sambanova, Highlanders, Relativity Space etc)\n\n- What public company do you think markets don’t know about yet? \n\nJust curious, some of my followers are really smart!",
+  "raw_text": {
+   "text": "All right time to do some crowdsourcing for research:\n\n- What’s your favorite private company that you can’t invest in yet? (Eg. Isomorphic, Sambanova, Highlanders, Relativity Space etc)\n\n- What public company do you think markets don’t know about yet? \n\nJust curious, some of my followers are really smart!",
+   "display_text_range": [
+    0,
+    307
+   ],
+   "facets": []
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070875,
+   "following": 245,
+   "likes": 18762,
+   "media_count": 2484,
+   "statuses": 8175,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 191,
+  "reposts": 11,
+  "likes": 467,
+  "bookmarks": 173,
+  "quotes": 4,
+  "embed_card": "tweet",
+  "created_at": "Sat Dec 12 13:12:58 +0000 2026",
+  "created_timestamp": 1797081178,
+  "views": 165789,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2131707875428831390",
+  "id": "2131707875428831390",
+  "text": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n\nSo I think the world will enter into the Golden Era of Bottlenecks as the richest companies in the world fight over the same limited components...\n\nthat start to converge across compute buildouts, space, physical AI, to medical discovery.",
+  "raw_text": {
+   "text": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n\nSo I think the world will enter into the Golden Era of Bottlenecks as the richest companies in the world fight over the same limited components...\n\nthat start to converge across compute buildouts, space, physical AI, to medical discovery.",
+   "display_text_range": [
+    0,
+    439
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      118,
+      124
+     ],
+     "original": "GOOGL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      128,
+      133
+     ],
+     "original": "AMZN"
+    },
+    {
+     "type": "media",
+     "indices": [
+      275,
+      298
+     ],
+     "id": "2131701186042716160",
+     "display": "pic.x.com/3dj8DyAbZG",
+     "original": "https://t.co/3dj8DyAbZG",
+     "replacement": "https://x.com/aleabitoreddit/status/2131707875428831390/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070875,
+   "following": 245,
+   "likes": 18762,
+   "media_count": 2484,
+   "statuses": 8175,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 96,
+  "reposts": 73,
+  "likes": 1125,
+  "bookmarks": 230,
+  "quotes": 32,
+  "embed_card": "summary_large_image",
+  "created_at": "Sat Dec 12 11:08:57 +0000 2026",
+  "created_timestamp": 1797073737,
+  "possibly_sensitive": false,
+  "views": 210559,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2131701186042716160",
+     "url": "https://pbs.twimg.com/media/HZVS7zla4AA-79I.jpg?name=orig",
+     "width": 1335,
+     "height": 914
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2131701186042716160",
+     "url": "https://pbs.twimg.com/media/HZVS7zla4AA-79I.jpg?name=orig",
+     "width": 1335,
+     "height": 914
+    }
+   ]
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2131183143814357063",
+   "id": "2131183143814357063",
+   "text": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY).\n\nIf we look at the actual procurement patterns:\n\n- Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: KeyBanc)\n- Google pursuing memory LTAs into 2035.\n- Existing hyperscaler LTAs into 2030 w/ Micron + Samsung Electronics, with price floors.  \n- Apple looking for multi-year DRAM agreement for 4-5Y with Samsung Electronics just last month\n\nIt doesn't look anyone is actually confident about future supply (and subsequent prices normalizing); Chinese big tech and Apple procurement patterns speak wonders here despite all the narratives flying around.\n\nRegardless, even if gross margins moderate, I'd expect duration of high earnings to matter more to memory makers on the longer horizon. \n\nValuations dropping tend to make their buybacks more impactful. \n\nElon: \"The PE ratios of memory makers suggest that [RAM price will fall] will happen, but the market is often wrong\"",
+   "raw_text": {
+    "text": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY).\n\nIf we look at the actual procurement patterns:\n\n- Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: KeyBanc)\n- Google pursuing memory LTAs into 2035.\n- Existing hyperscaler LTAs into 2030 w/ Micron + Samsung Electronics, with price floors.  \n- Apple looking for multi-year DRAM agreement for 4-5Y with Samsung Electronics just last month\n\nIt doesn't look anyone is actually confident about future supply (and subsequent prices normalizing); Chinese big tech and Apple procurement patterns speak wonders here despite all the narratives flying around.\n\nRegardless, even if gross margins moderate, I'd expect duration of high earnings to matter more to memory makers on the longer horizon. \n\nValuations dropping tend to make their buybacks more impactful. \n\nElon: \"The PE ratios of memory makers suggest that [RAM price will fall] will happen, but the market is often wrong\"",
+    "display_text_range": [
+     0,
+     1011
+    ],
+    "facets": [
+     {
+      "type": "symbol",
+      "indices": [
+       67,
+       70
+      ],
+      "original": "MU"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       74,
+       79
+      ],
+      "original": "SKHY"
+     },
+     {
+      "type": "media",
+      "indices": [
+       279,
+       302
+      ],
+      "id": "2131175597020004352",
+      "display": "pic.x.com/7YNrxpdrET",
+      "original": "https://t.co/7YNrxpdrET",
+      "replacement": "https://x.com/aleabitoreddit/status/2131183143814357063/photo/1"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1070875,
+    "following": 245,
+    "likes": 18762,
+    "media_count": 2484,
+    "statuses": 8175,
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "raw_description": {
+     "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 80,
+   "reposts": 103,
+   "likes": 1268,
+   "bookmarks": 236,
+   "quotes": 18,
+   "embed_card": "summary_large_image",
+   "created_at": "Fri Dec 11 00:23:51 +0000 2026",
+   "created_timestamp": 1796948631,
+   "possibly_sensitive": false,
+   "views": 398184,
+   "is_note_tweet": true,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2131175597020004352",
+      "url": "https://pbs.twimg.com/media/HZN06f5bwAAM3yi.jpg?name=orig",
+      "width": 1337,
+      "height": 993
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2131175597020004352",
+      "url": "https://pbs.twimg.com/media/HZN06f5bwAAM3yi.jpg?name=orig",
+      "width": 1337,
+      "height": 993
+     }
+    ]
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2130647132386537603",
+  "id": "2130647132386537603",
+  "text": "This is going to the Serenity HALL OF FAME alongside $AXTI\n\nWith reports $SPCX looking to acquire ATEX FOR the EXACT same 900 MHz spectrum\n\n3 days later… Ahhhhhhh!!!! \n\nI was going to save space bottleneck ideas for 2027 but decided to share 1-2 early.\n\nAnd it’s already turning out golden",
+  "raw_text": {
+   "text": "This is going to the Serenity HALL OF FAME alongside $AXTI\n\nWith reports $SPCX looking to acquire ATEX FOR the EXACT same 900 MHz spectrum\n\n3 days later… Ahhhhhhh!!!! \n\nI was going to save space bottleneck ideas for 2027 but decided to share 1-2 early.\n\nAnd it’s already turning out golden",
+   "display_text_range": [
+    0,
+    289
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      53,
+      58
+     ],
+     "original": "AXTI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      73,
+      78
+     ],
+     "original": "SPCX"
+    },
+    {
+     "type": "media",
+     "indices": [
+      279,
+      302
+     ],
+     "id": "2130647119992422400",
+     "display": "pic.x.com/AMTPIO38Jm",
+     "original": "https://t.co/AMTPIO38Jm",
+     "replacement": "https://x.com/aleabitoreddit/status/2130647132386537603/photo/1"
+    },
+    {
+     "type": "media",
+     "indices": [
+      279,
+      302
+     ],
+     "id": "2130647119975665664",
+     "display": "pic.x.com/AMTPIO38Jm",
+     "original": "https://t.co/AMTPIO38Jm",
+     "replacement": "https://x.com/aleabitoreddit/status/2130647132386537603/photo/2"
+    },
+    {
+     "type": "media",
+     "indices": [
+      279,
+      302
+     ],
+     "id": "2130647119971352576",
+     "display": "pic.x.com/AMTPIO38Jm",
+     "original": "https://t.co/AMTPIO38Jm",
+     "replacement": "https://x.com/aleabitoreddit/status/2130647132386537603/photo/3"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070875,
+   "following": 245,
+   "likes": 18762,
+   "media_count": 2484,
+   "statuses": 8175,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 56,
+  "reposts": 30,
+  "likes": 778,
+  "bookmarks": 171,
+  "quotes": 5,
+  "embed_card": "summary_large_image",
+  "created_at": "Wed Dec 09 12:53:56 +0000 2026",
+  "created_timestamp": 1796820836,
+  "possibly_sensitive": false,
+  "views": 281391,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2130647119992422400",
+     "url": "https://pbs.twimg.com/media/HZGURFjbgAArbNO.jpg?name=orig",
+     "width": 1260,
+     "height": 1021
+    },
+    {
+     "type": "photo",
+     "id": "2130647119975665664",
+     "url": "https://pbs.twimg.com/media/HZGURFfb0AAXSch.jpg?name=orig",
+     "width": 1224,
+     "height": 1107
+    },
+    {
+     "type": "photo",
+     "id": "2130647119971352576",
+     "url": "https://pbs.twimg.com/media/HZGURFeaAAAj3sy.jpg?name=orig",
+     "width": 1246,
+     "height": 1495
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2130647119992422400",
+     "url": "https://pbs.twimg.com/media/HZGURFjbgAArbNO.jpg?name=orig",
+     "width": 1260,
+     "height": 1021
+    },
+    {
+     "type": "photo",
+     "id": "2130647119975665664",
+     "url": "https://pbs.twimg.com/media/HZGURFfb0AAXSch.jpg?name=orig",
+     "width": 1224,
+     "height": 1107
+    },
+    {
+     "type": "photo",
+     "id": "2130647119971352576",
+     "url": "https://pbs.twimg.com/media/HZGURFeaAAAj3sy.jpg?name=orig",
+     "width": 1246,
+     "height": 1495
+    }
+   ],
+   "mosaic": {
+    "type": "mosaic_photo",
+    "formats": {
+     "jpeg": "https://mosaic.fxtwitter.com/jpeg/2130647132386537603/HZGURFjbgAArbNO/HZGURFfb0AAXSch/HZGURFeaAAAj3sy",
+     "webp": "https://mosaic.fxtwitter.com/webp/2130647132386537603/HZGURFjbgAArbNO/HZGURFfb0AAXSch/HZGURFeaAAAj3sy"
+    }
+   }
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/Rocketesla_KR/status/2130642522615771301",
+   "id": "2130642522615771301",
+   "text": "@aleabitoreddit 의 훌륭한 안목\n\n그가 $ATEX 가 인수될 가능성이 높다고 했는데.\n\n실제로 그렇게 됨.\n\n블룸버그가 스페이스X가 ATEX 인수를 검토 중이라고 보도했음.\n\n우주 태양광 분야는 잠재적인 병목.\n\n참고로 로켓랩은 세계 최고의 우주태양광 패널 생산 기업임.\n\n$RKLB",
+   "raw_text": {
+    "text": "@aleabitoreddit 의 훌륭한 안목\n\n그가 $ATEX 가 인수될 가능성이 높다고 했는데.\n\n실제로 그렇게 됨.\n\n블룸버그가 스페이스X가 ATEX 인수를 검토 중이라고 보도했음.\n\n우주 태양광 분야는 잠재적인 병목.\n\n참고로 로켓랩은 세계 최고의 우주태양광 패널 생산 기업임.\n\n$RKLB",
+    "display_text_range": [
+     0,
+     165
+    ],
+    "facets": [
+     {
+      "type": "mention",
+      "indices": [
+       0,
+       15
+      ],
+      "original": "aleabitoreddit",
+      "id": "1940360837547565056"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       29,
+       34
+      ],
+      "original": "ATEX"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       160,
+       165
+      ],
+      "original": "RKLB"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "Rocketesla_KR",
+    "url": "https://x.com/Rocketesla_KR",
+    "id": "1746030652708048896",
+    "followers": 39424,
+    "following": 773,
+    "likes": 131096,
+    "media_count": 4046,
+    "statuses": 58923,
+    "name": "로켓슬라 Rocketesla",
+    "description": "An investor who looks beneath the emotion to understand what drives markets.\n$RKLB $TSLA $PLTR $SPCX\nRegistered in South Korea as a quasi-investment advisory bu",
+    "raw_description": {
+     "text": "An investor who looks beneath the emotion to understand what drives markets.\n$RKLB $TSLA $PLTR $SPCX\nRegistered in South Korea as a quasi-investment advisory bu",
+     "facets": [
+      {
+       "type": "symbol",
+       "indices": [
+        77,
+        82
+       ],
+       "original": "RKLB"
+      },
+      {
+       "type": "symbol",
+       "indices": [
+        83,
+        88
+       ],
+       "original": "TSLA"
+      },
+      {
+       "type": "symbol",
+       "indices": [
+        89,
+        94
+       ],
+       "original": "PLTR"
+      },
+      {
+       "type": "symbol",
+       "indices": [
+        95,
+        100
+       ],
+       "original": "SPCX"
+      }
+     ]
+    },
+    "location": "대한민국",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1746030652708048896/1777711576",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2131325034174296064/ejthjLa7_200x200.jpg",
+    "joined": "Sat Jan 13 04:46:14 +0000 2024",
+    "protected": false,
+    "website": {
+     "url": "https://contents.premium.naver.com/yh17601/yh176012",
+     "display_url": "contents.premium.naver.com/yh17601/yh1760…"
+    },
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 2,
+   "reposts": 5,
+   "likes": 58,
+   "bookmarks": 9,
+   "quotes": 1,
+   "embed_card": "tweet",
+   "created_at": "Wed Dec 09 12:35:37 +0000 2026",
+   "created_timestamp": 1796819737,
+   "views": 233631,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "ko",
+   "replying_to": null,
+   "media": {},
+   "quote": {
+    "type": "tombstone",
+    "provider": "twitter",
+    "reason": "unavailable",
+    "message": "This post is unavailable",
+    "id": "2130640040632218011",
+    "url": "https://x.com/i/status/2130640040632218011"
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
