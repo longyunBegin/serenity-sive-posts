@@ -178961,5 +178961,1204 @@
   },
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132475146422391275",
+  "id": "2132475146422391275",
+  "text": "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program.\n\nViasat also has an additional $1B in satellite purchase options. \n\nCool to see Flatellite start to scale before Neutron medium lift in 2027… Rocketlab is probably one of the most unique companies out there",
+  "raw_text": {
+   "text": "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program.\n\nViasat also has an additional $1B in satellite purchase options. \n\nCool to see Flatellite start to scale before Neutron medium lift in 2027… Rocketlab is probably one of the most unique companies out there https://t.co/ZtmdOHvGX8",
+   "display_text_range": [
+    0,
+    275
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      4,
+      9
+     ],
+     "original": "RKLB"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      35,
+      40
+     ],
+     "original": "VSAT"
+    },
+    {
+     "type": "media",
+     "indices": [
+      276,
+      299
+     ],
+     "id": "2132475139686367232",
+     "display": "pic.x.com/ZtmdOHvGX8",
+     "original": "https://t.co/ZtmdOHvGX8",
+     "replacement": "https://x.com/aleabitoreddit/status/2132475146422391275/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 55,
+  "reposts": 43,
+  "likes": 685,
+  "bookmarks": 69,
+  "quotes": 11,
+  "embed_card": "summary_large_image",
+  "created_at": "Mon Dec 14 13:57:49 +0000 2026",
+  "created_timestamp": 1797256669,
+  "possibly_sensitive": false,
+  "views": 147257,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2132475139686367232",
+     "url": "https://pbs.twimg.com/media/HZgS11lbgAAzNc_.jpg?name=orig",
+     "width": 1238,
+     "height": 1076
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2132475139686367232",
+     "url": "https://pbs.twimg.com/media/HZgS11lbgAAzNc_.jpg?name=orig",
+     "width": 1238,
+     "height": 1076
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/HowlStWoofer/status/2132492555728105577",
+  "id": "2132492555728105577",
+  "text": "@aleabitoreddit And.. the stock is flat. Because of course it is.",
+  "raw_text": {
+   "text": "@aleabitoreddit And.. the stock is flat. Because of course it is.",
+   "display_text_range": [
+    16,
+    65
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "HowlStWoofer",
+   "url": "https://x.com/HowlStWoofer",
+   "id": "269661789",
+   "followers": 209,
+   "following": 126,
+   "likes": 2794,
+   "media_count": 115,
+   "statuses": 1615,
+   "name": "The Woof of Howl Street",
+   "description": "The Passion: Dogs and Stocks\nThe Core: $NBIS, $RKLB, $SIVE\nThe Goal: Retire & fund pet shelters - the real gains are the dogs we save along the way. \nNFA",
+   "raw_description": {
+    "text": "The Passion: Dogs and Stocks\nThe Core: $NBIS, $RKLB, $SIVE\nThe Goal: Retire & fund pet shelters - the real gains are the dogs we save along the way. \nNFA",
+    "facets": [
+     {
+      "type": "symbol",
+      "indices": [
+       39,
+       44
+      ],
+      "original": "NBIS"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       46,
+       51
+      ],
+      "original": "RKLB"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       53,
+       58
+      ],
+      "original": "SIVE"
+     }
+    ]
+   },
+   "location": "Portugal",
+   "banner_url": "https://pbs.twimg.com/profile_banners/269661789/1785936363",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2084790853348818945/cJC-mT3o_200x200.jpg",
+   "joined": "Mon Mar 21 06:44:54 +0000 2011",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 6,
+  "bookmarks": 0,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 15:06:59 +0000 2026",
+  "created_timestamp": 1797260819,
+  "views": 4556,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2132475146422391275",
+   "url": "https://x.com/aleabitoreddit/status/2132475146422391275",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132500065105351088",
+  "id": "2132500065105351088",
+  "text": "@HowlStWoofer Yeah rough market where you can announce a major order then drop.\n\nAt least $AGLT and physical AI names have been doing better.\n\nSame with the biotech theme like $IAM as well.",
+  "raw_text": {
+   "text": "@HowlStWoofer Yeah rough market where you can announce a major order then drop.\n\nAt least $AGLT and physical AI names have been doing better.\n\nSame with the biotech theme like $IAM as well. https://t.co/J812OCJ4pt",
+   "display_text_range": [
+    14,
+    189
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      13
+     ],
+     "original": "HowlStWoofer",
+     "id": "269661789"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      90,
+      95
+     ],
+     "original": "AGLT"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      176,
+      180
+     ],
+     "original": "IAM"
+    },
+    {
+     "type": "media",
+     "indices": [
+      190,
+      213
+     ],
+     "id": "2132500060290306048",
+     "display": "pic.x.com/J812OCJ4pt",
+     "original": "https://t.co/J812OCJ4pt",
+     "replacement": "https://x.com/aleabitoreddit/status/2132500065105351088/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 5,
+  "reposts": 0,
+  "likes": 42,
+  "bookmarks": 2,
+  "quotes": 2,
+  "embed_card": "summary_large_image",
+  "created_at": "Mon Dec 14 15:36:50 +0000 2026",
+  "created_timestamp": 1797262610,
+  "possibly_sensitive": false,
+  "views": 16065,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "HowlStWoofer",
+   "status": "2132492555728105577",
+   "url": "https://x.com/HowlStWoofer/status/2132492555728105577",
+   "profile_url": "https://x.com/HowlStWoofer"
+  },
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2132500060290306048",
+     "url": "https://pbs.twimg.com/media/HZgpgaEaUAAMFW6.jpg?name=orig",
+     "width": 1084,
+     "height": 896
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2132500060290306048",
+     "url": "https://pbs.twimg.com/media/HZgpgaEaUAAMFW6.jpg?name=orig",
+     "width": 1084,
+     "height": 896
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132387979599712460",
+  "id": "2132387979599712460",
+  "text": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just random examples). \n\nYour upstream bottlenecks dynamics are slightly different though: \n\n- Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up.\n\nHumanoids are still actively evolving like Optimus, removing many players in the supply chain (eg. rare earth motor substitution) + vertical integration (eg. Tesla buying up German manufacturers like EMAG). \n\nOr VLAs apparently getting cooked recently and affecting some private companies. \n\nWhile substitution risk seems lower in semis like $SOI monopoly chokepoints when you look at the next few years in the future. \n\n- Biotech is pretty hilarious, given there's random bottlenecks like research monkeys but much more opaque exposure in HK.\n\nI've talked about game theory a lot with some frontier biotech researchers in random things like reagents; but it's not quite the same dynamic as hyperscaler/Nvidia hoarding lasers/substrates. \n\nSince they told me medicine was collaborative and medical field would be pissed off at your frontier labs. \n\nBut lot of reoccurring themes like China rare earth export controls affecting Korean actuator companies like Robotis; or biological export controls to US. \n\nLot of nuance, but I'll share my research in 2027! (still think optical supercycle is just beginning with $SIVE with lasers to $AXTI with substrates).",
+  "raw_text": {
+   "text": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just random examples). \n\nYour upstream bottlenecks dynamics are slightly different though: \n\n- Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up.\n\nHumanoids are still actively evolving like Optimus, removing many players in the supply chain (eg. rare earth motor substitution) + vertical integration (eg. Tesla buying up German manufacturers like EMAG). \n\nOr VLAs apparently getting cooked recently and affecting some private companies. \n\nWhile substitution risk seems lower in semis like $SOI monopoly chokepoints when you look at the next few years in the future. \n\n- Biotech is pretty hilarious, given there's random bottlenecks like research monkeys but much more opaque exposure in HK.\n\nI've talked about game theory a lot with some frontier biotech researchers in random things like reagents; but it's not quite the same dynamic as hyperscaler/Nvidia hoarding lasers/substrates. \n\nSince they told me medicine was collaborative and medical field would be pissed off at your frontier labs. \n\nBut lot of reoccurring themes like China rare earth export controls affecting Korean actuator companies like Robotis; or biological export controls to US. \n\nLot of nuance, but I'll share my research in 2027! (still think optical supercycle is just beginning with $SIVE with lasers to $AXTI with substrates).",
+   "display_text_range": [
+    0,
+    1665
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      379,
+      384
+     ],
+     "original": "SNDK"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      428,
+      433
+     ],
+     "original": "TSLA"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      851,
+      855
+     ],
+     "original": "SOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1621,
+      1626
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1642,
+      1647
+     ],
+     "original": "AXTI"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 77,
+  "reposts": 55,
+  "likes": 901,
+  "bookmarks": 393,
+  "quotes": 3,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 08:11:26 +0000 2026",
+  "created_timestamp": 1797235886,
+  "views": 259562,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/vikeanhk/status/2131775689691210044",
+   "id": "2131775689691210044",
+   "text": "@aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上下游吧，期待你的发现",
+   "raw_text": {
+    "text": "@aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上下游吧，期待你的发现",
+    "display_text_range": [
+     16,
+     99
+    ],
+    "facets": [
+     {
+      "type": "mention",
+      "indices": [
+       0,
+       15
+      ],
+      "original": "aleabitoreddit",
+      "id": "1940360837547565056"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "vikeanhk",
+    "url": "https://x.com/vikeanhk",
+    "id": "1777317958861373440",
+    "followers": 46,
+    "following": 138,
+    "likes": 45,
+    "media_count": 36,
+    "statuses": 193,
+    "name": "Jenny",
+    "description": "",
+    "raw_description": {
+     "text": "",
+     "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1777317958861373440/1768478840",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2125439737607733248/FX86mHAD_200x200.jpg",
+    "joined": "Mon Apr 08 12:50:22 +0000 2024",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": false,
+     "verified_at": null,
+     "type": null
+    },
+    "type": "profile"
+   },
+   "replies": 2,
+   "reposts": 1,
+   "likes": 20,
+   "bookmarks": 9,
+   "quotes": 1,
+   "embed_card": "tweet",
+   "created_at": "Sat Dec 12 15:38:25 +0000 2026",
+   "created_timestamp": 1797089905,
+   "views": 207420,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "zh",
+   "replying_to": null,
+   "media": {},
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/dimitrisnatsis/status/2132404986390970476",
+  "id": "2132404986390970476",
+  "text": "@aleabitoreddit We re ok with $aaoi 😅😅",
+  "raw_text": {
+   "text": "@aleabitoreddit We re ok with $aaoi 😅😅",
+   "display_text_range": [
+    16,
+    38
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      30,
+      35
+     ],
+     "original": "aaoi"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "dimitrisnatsis",
+   "url": "https://x.com/dimitrisnatsis",
+   "id": "382686379",
+   "followers": 1077,
+   "following": 2295,
+   "likes": 182023,
+   "media_count": 3040,
+   "statuses": 64127,
+   "name": "dimitrisnatsis",
+   "description": "trader - ..🐱🧸🐬🐆🐋🐈🌏🏀⚽️🎼🖥️",
+   "raw_description": {
+    "text": "trader - ..🐱🧸🐬🐆🐋🐈🌏🏀⚽️🎼🖥️",
+    "facets": []
+   },
+   "location": "Athens , Greece",
+   "banner_url": "https://pbs.twimg.com/profile_banners/382686379/1532762845",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2114063024227004416/sTieyNQh_200x200.jpg",
+   "joined": "Fri Sep 30 14:22:06 +0000 2011",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 2,
+  "reposts": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 09:19:01 +0000 2026",
+  "created_timestamp": 1797239941,
+  "views": 7365,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2132387979599712460",
+   "url": "https://x.com/aleabitoreddit/status/2132387979599712460",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132420703303745809",
+  "id": "2132420703303745809",
+  "text": "$AAOI management is disgusting with capital management and financing. \n\nTheir underlying outlook is absurd ($10B+ reported demand from a single hyperscaler customer, $2.2B/$1.5B LTAs in a single quarter) off a $3B company. \n\nBut instead of figuring out how to expand capacity with strategic private placements $NVDA -> $LITE, prepayments like $COHR . \n\nAOI just decides to do endless ATMs. \n\nHard to see shareholders receiving an iota of value if management continues to do toxic dilution and transferring all risk to public markets. \n\nOf course this could be reversed, but trust in management is just 0 given how they say they have other ways to finance than ATMs, then they just launch another ATM.",
+  "raw_text": {
+   "text": "$AAOI management is disgusting with capital management and financing. \n\nTheir underlying outlook is absurd ($10B+ reported demand from a single hyperscaler customer, $2.2B/$1.5B LTAs in a single quarter) off a $3B company. \n\nBut instead of figuring out how to expand capacity with strategic private placements $NVDA -> $LITE, prepayments like $COHR . \n\nAOI just decides to do endless ATMs. \n\nHard to see shareholders receiving an iota of value if management continues to do toxic dilution and transferring all risk to public markets. \n\nOf course this could be reversed, but trust in management is just 0 given how they say they have other ways to finance than ATMs, then they just launch another ATM.",
+   "display_text_range": [
+    0,
+    700
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      0,
+      5
+     ],
+     "original": "AAOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      310,
+      315
+     ],
+     "original": "NVDA"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      319,
+      324
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      343,
+      348
+     ],
+     "original": "COHR"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 15,
+  "reposts": 4,
+  "likes": 121,
+  "bookmarks": 11,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 10:21:28 +0000 2026",
+  "created_timestamp": 1797243688,
+  "views": 31451,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "dimitrisnatsis",
+   "status": "2132404986390970476",
+   "url": "https://x.com/dimitrisnatsis/status/2132404986390970476",
+   "profile_url": "https://x.com/dimitrisnatsis"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/Jayker012/status/2132392104555081796",
+  "id": "2132392104555081796",
+  "text": "@aleabitoreddit $AXTI 虽然很惨，我坚信2027会回来的！",
+  "raw_text": {
+   "text": "@aleabitoreddit $AXTI 虽然很惨，我坚信2027会回来的！",
+   "display_text_range": [
+    16,
+    39
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      16,
+      21
+     ],
+     "original": "AXTI"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "Jayker012",
+   "url": "https://x.com/Jayker012",
+   "id": "2083074543179186176",
+   "followers": 1477,
+   "following": 1126,
+   "likes": 1343,
+   "media_count": 103,
+   "statuses": 2164,
+   "name": "汤姆看世界",
+   "description": "聊真正好用的 AI 工具和科技前沿，顺手记录数字生活里的真实体验。\nAI 爱好者  | 科技 | 美股 | 海外工具\n同时也是个 Steam 玩家。",
+   "raw_description": {
+    "text": "聊真正好用的 AI 工具和科技前沿，顺手记录数字生活里的真实体验。\nAI 爱好者  | 科技 | 美股 | 海外工具\n同时也是个 Steam 玩家。",
+    "facets": []
+   },
+   "location": "英国",
+   "banner_url": "https://pbs.twimg.com/profile_banners/2083074543179186176/1785585509",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2087227701572534272/PF1wZAhB_200x200.jpg",
+   "joined": "Fri Jul 31 06:18:14 +0000 2026",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 2,
+  "reposts": 0,
+  "likes": 8,
+  "bookmarks": 1,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 08:27:50 +0000 2026",
+  "created_timestamp": 1797236870,
+  "views": 8300,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "zh",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2132387979599712460",
+   "url": "https://x.com/aleabitoreddit/status/2132387979599712460",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132417008864305483",
+  "id": "2132417008864305483",
+  "text": "$AXTI is already trading at like 14x annualized Q4 earnings. \n\nWhile they might see another extreme GaAs substrate ramp reminiscent to InP that compounds on top. \n\nWith InP substrates alone, AXT quoted another 100x demand for scale up, relative to scale out; and there's been reports on further price hikes for 2027. \n\nSome industry commentary from $COHR, $AAOI say they're fine for 2027 regarding substrate capacity, but a second wave of bottlenecks would happen in 2028. \n\nSince JX and other expansions aren't fast enough (maybe like 5Y), Sumitomo Electic (1.7x into 2028) in time for scale up demand. \n\nThere's also Tongmei's IPO in 2028, so that create a lot of price discovery, but risks are how you value the US parent company.",
+  "raw_text": {
+   "text": "$AXTI is already trading at like 14x annualized Q4 earnings. \n\nWhile they might see another extreme GaAs substrate ramp reminiscent to InP that compounds on top. \n\nWith InP substrates alone, AXT quoted another 100x demand for scale up, relative to scale out; and there's been reports on further price hikes for 2027. \n\nSome industry commentary from $COHR, $AAOI say they're fine for 2027 regarding substrate capacity, but a second wave of bottlenecks would happen in 2028. \n\nSince JX and other expansions aren't fast enough (maybe like 5Y), Sumitomo Electic (1.7x into 2028) in time for scale up demand. \n\nThere's also Tongmei's IPO in 2028, so that create a lot of price discovery, but risks are how you value the US parent company.",
+   "display_text_range": [
+    0,
+    733
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      0,
+      5
+     ],
+     "original": "AXTI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      349,
+      354
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      356,
+      361
+     ],
+     "original": "AAOI"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 3,
+  "reposts": 4,
+  "likes": 59,
+  "bookmarks": 8,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 10:06:47 +0000 2026",
+  "created_timestamp": 1797242807,
+  "views": 13610,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "Jayker012",
+   "status": "2132392104555081796",
+   "url": "https://x.com/Jayker012/status/2132392104555081796",
+   "profile_url": "https://x.com/Jayker012"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/liaiyuheping/status/2132410750350319673",
+  "id": "2132410750350319673",
+  "text": "@aleabitoreddit 等到 2027 的信息周期会不会影响现在的 OpenAI 生态布局？",
+  "raw_text": {
+   "text": "@aleabitoreddit 等到 2027 的信息周期会不会影响现在的 OpenAI 生态布局？",
+   "display_text_range": [
+    16,
+    50
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "liaiyuheping",
+   "url": "https://x.com/liaiyuheping",
+   "id": "2047905665537196032",
+   "followers": 3357,
+   "following": 3274,
+   "likes": 1518,
+   "media_count": 335,
+   "statuses": 5282,
+   "name": "lapaaa",
+   "description": "印刷厂老李的 AI 夜班实作｜80 后装订工人，零基础学 AI。下班做 AI 短剧、养 bot，只发真画面、真失败和能照着用的方法。",
+   "raw_description": {
+    "text": "印刷厂老李的 AI 夜班实作｜80 后装订工人，零基础学 AI。下班做 AI 短剧、养 bot，只发真画面、真失败和能照着用的方法。",
+    "facets": []
+   },
+   "location": "",
+   "banner_url": "https://pbs.twimg.com/profile_banners/2047905665537196032/1791527854",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2119602944530321409/1aCLvLPY_200x200.jpg",
+   "joined": "Sat Apr 25 05:09:57 +0000 2026",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 09:41:55 +0000 2026",
+  "created_timestamp": 1797241315,
+  "views": 3338,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "zh",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2132387979599712460",
+   "url": "https://x.com/aleabitoreddit/status/2132387979599712460",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132414312669127138",
+  "id": "2132414312669127138",
+  "text": "OpenAI has been accelerating biotech like Orchestra Bio acquisitions and are also were looking for both humanoid acquisitions acquisitions today (after scrapping their standalone team).  \n\n$ANT was trying to buy Physical Intelligence earlier. OpenAI tried buying 1X earlier but didn't go through.\n\n$NVDA has its own strategy with $IAM and + funding broad ecosystem players like $AGLT. So this is in line with where frontier labs + industry were heading.   \n\nI've also seen a lot of private optical funding recently, but mainly around microleds/DSPs/optical I/O/TFLN. \n\nWhile current industry is heavily funding the CW cycle since it's entering mass commercialization.",
+  "raw_text": {
+   "text": "OpenAI has been accelerating biotech like Orchestra Bio acquisitions and are also were looking for both humanoid acquisitions acquisitions today (after scrapping their standalone team).  \n\n$ANT was trying to buy Physical Intelligence earlier. OpenAI tried buying 1X earlier but didn't go through.\n\n$NVDA has its own strategy with $IAM and + funding broad ecosystem players like $AGLT. So this is in line with where frontier labs + industry were heading.   \n\nI've also seen a lot of private optical funding recently, but mainly around microleds/DSPs/optical I/O/TFLN. \n\nWhile current industry is heavily funding the CW cycle since it's entering mass commercialization.",
+   "display_text_range": [
+    0,
+    667
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      189,
+      193
+     ],
+     "original": "ANT"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      298,
+      303
+     ],
+     "original": "NVDA"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      330,
+      334
+     ],
+     "original": "IAM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      378,
+      383
+     ],
+     "original": "AGLT"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 1,
+  "likes": 31,
+  "bookmarks": 4,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 09:56:05 +0000 2026",
+  "created_timestamp": 1797242165,
+  "views": 8843,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "liaiyuheping",
+   "status": "2132410750350319673",
+   "url": "https://x.com/liaiyuheping/status/2132410750350319673",
+   "profile_url": "https://x.com/liaiyuheping"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/GameCoAnalyst/status/2132400157992141069",
+  "id": "2132400157992141069",
+  "text": "@aleabitoreddit What is your thesis on $SIVE/ the laser supercycle?",
+  "raw_text": {
+   "text": "@aleabitoreddit What is your thesis on $SIVE/ the laser supercycle?",
+   "display_text_range": [
+    16,
+    67
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      39,
+      44
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "GameCoAnalyst",
+   "url": "https://x.com/GameCoAnalyst",
+   "id": "1930956523896733698",
+   "followers": 19,
+   "following": 106,
+   "likes": 201,
+   "media_count": 2,
+   "statuses": 207,
+   "name": "GameCoAnalyst",
+   "description": "Expressing my personal opinions on companies. NOT FINANCIAL ADVICE. I may have a long and/or short position on any of the companies covered at any time.",
+   "raw_description": {
+    "text": "Expressing my personal opinions on companies. NOT FINANCIAL ADVICE. I may have a long and/or short position on any of the companies covered at any time.",
+    "facets": []
+   },
+   "location": "Agartha",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1930956523896733698/1790614799",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2104555795601829888/rGnfVSzh_200x200.jpg",
+   "joined": "Fri Jun 06 11:54:57 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": false,
+    "verified_at": null,
+    "type": null
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 08:59:50 +0000 2026",
+  "created_timestamp": 1797238790,
+  "views": 5448,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2132387979599712460",
+   "url": "https://x.com/aleabitoreddit/status/2132387979599712460",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132411680474722338",
+  "id": "2132411680474722338",
+  "text": "Sure as for $SIVE, + laser supercycle:\n\nCPO/NPO and other demand cycles overlap with pluggables, and increase both optical content/ASPs for lasers in an exponential looking curve. \n\nOptical networking demand structurally outpaces aggregate AI capex trends due to economic implications on things from memory/GPU power utilization + bandwith requirements vs. accelerator procurement.   \n\nSo while aggregate laser TAM skyrockets up over next 3 years; memory/GPUs might decrease.    \n\nAs for $SIVE: there's an active industry bottleneck with CW lasers, especially among higher power ranges (Lumentum sold out into 2029+).   \n\nSivers is scaling to $1.5B-$2B annual laser capacity (~300m lasers, 100mW blend projections), off a ~$400m MC, with foundry capacity available today. \n\nHyperscalers, optical module players are incentivized to qualify additional players for supply chain diversification during a bottleneck; with added incentives after $MRVL acquisition of $LITE.\n\nThen there's many Chinese players like Cambridge actively securing lower range capacity and financing upstream suppliers just this month alone.   \n\nSivers only needs to capture a fraction of their yearly capacity utilization plans, across 100mW, 200mW, and 100mW + SOA (for 400mW+), to re-rate materially.   \n\nWith added upside if they announce 300mW, 400mW capabilities (ASP goes higher like $20+ from ~$5).   \n\n10% utilization is $200m yearly revenue (off 50%+ gross margins); but bull case is full capacity utilization across different laser ranges.   \n\nAs for how they fill that up: hyperscalers + optical module players now discussing securing substantial % of their overall laser capacity; and existing relationships with WT, $GFS, O-Net, $JBL and others add additional routes for laser demand.\n\nBear cases is Chinese laser commoditization around lower ranges over time + qualification timing risks. \n\nHowever, I'd argue Western supply chain bifurcation (eg. transceiver bans), bottleneck dynamics changes incentive structures a lot. \n\nExecution speed has been slower than what markets liked, especially around NASDAQ listing. But will give Sivers time to cook",
+  "raw_text": {
+   "text": "Sure as for $SIVE, + laser supercycle:\n\nCPO/NPO and other demand cycles overlap with pluggables, and increase both optical content/ASPs for lasers in an exponential looking curve. \n\nOptical networking demand structurally outpaces aggregate AI capex trends due to economic implications on things from memory/GPU power utilization + bandwith requirements vs. accelerator procurement.   \n\nSo while aggregate laser TAM skyrockets up over next 3 years; memory/GPUs might decrease.    \n\nAs for $SIVE: there's an active industry bottleneck with CW lasers, especially among higher power ranges (Lumentum sold out into 2029+).   \n\nSivers is scaling to $1.5B-$2B annual laser capacity (~300m lasers, 100mW blend projections), off a ~$400m MC, with foundry capacity available today. \n\nHyperscalers, optical module players are incentivized to qualify additional players for supply chain diversification during a bottleneck; with added incentives after $MRVL acquisition of $LITE.\n\nThen there's many Chinese players like Cambridge actively securing lower range capacity and financing upstream suppliers just this month alone.   \n\nSivers only needs to capture a fraction of their yearly capacity utilization plans, across 100mW, 200mW, and 100mW + SOA (for 400mW+), to re-rate materially.   \n\nWith added upside if they announce 300mW, 400mW capabilities (ASP goes higher like $20+ from ~$5).   \n\n10% utilization is $200m yearly revenue (off 50%+ gross margins); but bull case is full capacity utilization across different laser ranges.   \n\nAs for how they fill that up: hyperscalers + optical module players now discussing securing substantial % of their overall laser capacity; and existing relationships with WT, $GFS, O-Net, $JBL and others add additional routes for laser demand.\n\nBear cases is Chinese laser commoditization around lower ranges over time + qualification timing risks. \n\nHowever, I'd argue Western supply chain bifurcation (eg. transceiver bans), bottleneck dynamics changes incentive structures a lot. \n\nExecution speed has been slower than what markets liked, especially around NASDAQ listing. But will give Sivers time to cook",
+   "display_text_range": [
+    0,
+    2135
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      12,
+      17
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      488,
+      493
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      940,
+      945
+     ],
+     "original": "MRVL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      961,
+      966
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1701,
+      1705
+     ],
+     "original": "GFS"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1714,
+      1718
+     ],
+     "original": "JBL"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 11,
+  "reposts": 12,
+  "likes": 159,
+  "bookmarks": 45,
+  "quotes": 6,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 09:45:37 +0000 2026",
+  "created_timestamp": 1797241537,
+  "views": 23336,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "GameCoAnalyst",
+   "status": "2132400157992141069",
+   "url": "https://x.com/GameCoAnalyst/status/2132400157992141069",
+   "profile_url": "https://x.com/GameCoAnalyst"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]

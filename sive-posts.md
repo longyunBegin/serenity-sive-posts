@@ -1,6 +1,82 @@
 # Serenity (@aleabitoreddit) 关于 SIVE 的帖子
 
-共 268 条（从拉取的 1596 条时间线帖子中筛出），最新在前。
+共 271 条（从拉取的 1608 条时间线帖子中筛出），最新在前。
+
+## Mon Dec 14 09:45:37 +0000 2026 · 回复 @GameCoAnalyst
+链接：https://x.com/aleabitoreddit/status/2132411680474722338
+点赞 159 · 转发 12 · 回复 11 · 浏览 23336
+
+Sure as for $SIVE, + laser supercycle:
+
+CPO/NPO and other demand cycles overlap with pluggables, and increase both optical content/ASPs for lasers in an exponential looking curve. 
+
+Optical networking demand structurally outpaces aggregate AI capex trends due to economic implications on things from memory/GPU power utilization + bandwith requirements vs. accelerator procurement.   
+
+So while aggregate laser TAM skyrockets up over next 3 years; memory/GPUs might decrease.    
+
+As for $SIVE: there's an active industry bottleneck with CW lasers, especially among higher power ranges (Lumentum sold out into 2029+).   
+
+Sivers is scaling to $1.5B-$2B annual laser capacity (~300m lasers, 100mW blend projections), off a ~$400m MC, with foundry capacity available today. 
+
+Hyperscalers, optical module players are incentivized to qualify additional players for supply chain diversification during a bottleneck; with added incentives after $MRVL acquisition of $LITE.
+
+Then there's many Chinese players like Cambridge actively securing lower range capacity and financing upstream suppliers just this month alone.   
+
+Sivers only needs to capture a fraction of their yearly capacity utilization plans, across 100mW, 200mW, and 100mW + SOA (for 400mW+), to re-rate materially.   
+
+With added upside if they announce 300mW, 400mW capabilities (ASP goes higher like $20+ from ~$5).   
+
+10% utilization is $200m yearly revenue (off 50%+ gross margins); but bull case is full capacity utilization across different laser ranges.   
+
+As for how they fill that up: hyperscalers + optical module players now discussing securing substantial % of their overall laser capacity; and existing relationships with WT, $GFS, O-Net, $JBL and others add additional routes for laser demand.
+
+Bear cases is Chinese laser commoditization around lower ranges over time + qualification timing risks. 
+
+However, I'd argue Western supply chain bifurcation (eg. transceiver bans), bottleneck dynamics changes incentive structures a lot. 
+
+Execution speed has been slower than what markets liked, especially around NASDAQ listing. But will give Sivers time to cook
+
+---
+
+## Mon Dec 14 08:59:50 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/GameCoAnalyst/status/2132400157992141069
+点赞 0 · 转发 0 · 回复 1 · 浏览 5448
+
+@aleabitoreddit What is your thesis on $SIVE/ the laser supercycle?
+
+---
+
+## Mon Dec 14 08:11:26 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2132387979599712460
+点赞 901 · 转发 55 · 回复 77 · 浏览 259562
+
+引用 @vikeanhk：@aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上下游吧，期待你的发现
+
+I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:
+
+Such your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just random examples). 
+
+Your upstream bottlenecks dynamics are slightly different though: 
+
+- Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up.
+
+Humanoids are still actively evolving like Optimus, removing many players in the supply chain (eg. rare earth motor substitution) + vertical integration (eg. Tesla buying up German manufacturers like EMAG). 
+
+Or VLAs apparently getting cooked recently and affecting some private companies. 
+
+While substitution risk seems lower in semis like $SOI monopoly chokepoints when you look at the next few years in the future. 
+
+- Biotech is pretty hilarious, given there's random bottlenecks like research monkeys but much more opaque exposure in HK.
+
+I've talked about game theory a lot with some frontier biotech researchers in random things like reagents; but it's not quite the same dynamic as hyperscaler/Nvidia hoarding lasers/substrates. 
+
+Since they told me medicine was collaborative and medical field would be pissed off at your frontier labs. 
+
+But lot of reoccurring themes like China rare earth export controls affecting Korean actuator companies like Robotis; or biological export controls to US. 
+
+Lot of nuance, but I'll share my research in 2027! (still think optical supercycle is just beginning with $SIVE with lasers to $AXTI with substrates).
+
+---
 
 ## Wed Dec 09 09:36:30 +0000 2026 · 原创/转发
 链接：https://x.com/aleabitoreddit/status/2130597445302366566

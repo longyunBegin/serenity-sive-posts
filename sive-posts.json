@@ -39561,5 +39561,365 @@
   "media": {},
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132387979599712460",
+  "id": "2132387979599712460",
+  "text": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just random examples). \n\nYour upstream bottlenecks dynamics are slightly different though: \n\n- Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up.\n\nHumanoids are still actively evolving like Optimus, removing many players in the supply chain (eg. rare earth motor substitution) + vertical integration (eg. Tesla buying up German manufacturers like EMAG). \n\nOr VLAs apparently getting cooked recently and affecting some private companies. \n\nWhile substitution risk seems lower in semis like $SOI monopoly chokepoints when you look at the next few years in the future. \n\n- Biotech is pretty hilarious, given there's random bottlenecks like research monkeys but much more opaque exposure in HK.\n\nI've talked about game theory a lot with some frontier biotech researchers in random things like reagents; but it's not quite the same dynamic as hyperscaler/Nvidia hoarding lasers/substrates. \n\nSince they told me medicine was collaborative and medical field would be pissed off at your frontier labs. \n\nBut lot of reoccurring themes like China rare earth export controls affecting Korean actuator companies like Robotis; or biological export controls to US. \n\nLot of nuance, but I'll share my research in 2027! (still think optical supercycle is just beginning with $SIVE with lasers to $AXTI with substrates).",
+  "raw_text": {
+   "text": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just random examples). \n\nYour upstream bottlenecks dynamics are slightly different though: \n\n- Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up.\n\nHumanoids are still actively evolving like Optimus, removing many players in the supply chain (eg. rare earth motor substitution) + vertical integration (eg. Tesla buying up German manufacturers like EMAG). \n\nOr VLAs apparently getting cooked recently and affecting some private companies. \n\nWhile substitution risk seems lower in semis like $SOI monopoly chokepoints when you look at the next few years in the future. \n\n- Biotech is pretty hilarious, given there's random bottlenecks like research monkeys but much more opaque exposure in HK.\n\nI've talked about game theory a lot with some frontier biotech researchers in random things like reagents; but it's not quite the same dynamic as hyperscaler/Nvidia hoarding lasers/substrates. \n\nSince they told me medicine was collaborative and medical field would be pissed off at your frontier labs. \n\nBut lot of reoccurring themes like China rare earth export controls affecting Korean actuator companies like Robotis; or biological export controls to US. \n\nLot of nuance, but I'll share my research in 2027! (still think optical supercycle is just beginning with $SIVE with lasers to $AXTI with substrates).",
+   "display_text_range": [
+    0,
+    1665
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      379,
+      384
+     ],
+     "original": "SNDK"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      428,
+      433
+     ],
+     "original": "TSLA"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      851,
+      855
+     ],
+     "original": "SOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1621,
+      1626
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1642,
+      1647
+     ],
+     "original": "AXTI"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 77,
+  "reposts": 55,
+  "likes": 901,
+  "bookmarks": 393,
+  "quotes": 3,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 08:11:26 +0000 2026",
+  "created_timestamp": 1797235886,
+  "views": 259562,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/vikeanhk/status/2131775689691210044",
+   "id": "2131775689691210044",
+   "text": "@aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上下游吧，期待你的发现",
+   "raw_text": {
+    "text": "@aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上下游吧，期待你的发现",
+    "display_text_range": [
+     16,
+     99
+    ],
+    "facets": [
+     {
+      "type": "mention",
+      "indices": [
+       0,
+       15
+      ],
+      "original": "aleabitoreddit",
+      "id": "1940360837547565056"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "vikeanhk",
+    "url": "https://x.com/vikeanhk",
+    "id": "1777317958861373440",
+    "followers": 46,
+    "following": 138,
+    "likes": 45,
+    "media_count": 36,
+    "statuses": 193,
+    "name": "Jenny",
+    "description": "",
+    "raw_description": {
+     "text": "",
+     "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1777317958861373440/1768478840",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2125439737607733248/FX86mHAD_200x200.jpg",
+    "joined": "Mon Apr 08 12:50:22 +0000 2024",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": false,
+     "verified_at": null,
+     "type": null
+    },
+    "type": "profile"
+   },
+   "replies": 2,
+   "reposts": 1,
+   "likes": 20,
+   "bookmarks": 9,
+   "quotes": 1,
+   "embed_card": "tweet",
+   "created_at": "Sat Dec 12 15:38:25 +0000 2026",
+   "created_timestamp": 1797089905,
+   "views": 207420,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "zh",
+   "replying_to": null,
+   "media": {},
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/GameCoAnalyst/status/2132400157992141069",
+  "id": "2132400157992141069",
+  "text": "@aleabitoreddit What is your thesis on $SIVE/ the laser supercycle?",
+  "raw_text": {
+   "text": "@aleabitoreddit What is your thesis on $SIVE/ the laser supercycle?",
+   "display_text_range": [
+    16,
+    67
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      39,
+      44
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "GameCoAnalyst",
+   "url": "https://x.com/GameCoAnalyst",
+   "id": "1930956523896733698",
+   "followers": 19,
+   "following": 106,
+   "likes": 201,
+   "media_count": 2,
+   "statuses": 207,
+   "name": "GameCoAnalyst",
+   "description": "Expressing my personal opinions on companies. NOT FINANCIAL ADVICE. I may have a long and/or short position on any of the companies covered at any time.",
+   "raw_description": {
+    "text": "Expressing my personal opinions on companies. NOT FINANCIAL ADVICE. I may have a long and/or short position on any of the companies covered at any time.",
+    "facets": []
+   },
+   "location": "Agartha",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1930956523896733698/1790614799",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2104555795601829888/rGnfVSzh_200x200.jpg",
+   "joined": "Fri Jun 06 11:54:57 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": false,
+    "verified_at": null,
+    "type": null
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 08:59:50 +0000 2026",
+  "created_timestamp": 1797238790,
+  "views": 5448,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2132387979599712460",
+   "url": "https://x.com/aleabitoreddit/status/2132387979599712460",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2132411680474722338",
+  "id": "2132411680474722338",
+  "text": "Sure as for $SIVE, + laser supercycle:\n\nCPO/NPO and other demand cycles overlap with pluggables, and increase both optical content/ASPs for lasers in an exponential looking curve. \n\nOptical networking demand structurally outpaces aggregate AI capex trends due to economic implications on things from memory/GPU power utilization + bandwith requirements vs. accelerator procurement.   \n\nSo while aggregate laser TAM skyrockets up over next 3 years; memory/GPUs might decrease.    \n\nAs for $SIVE: there's an active industry bottleneck with CW lasers, especially among higher power ranges (Lumentum sold out into 2029+).   \n\nSivers is scaling to $1.5B-$2B annual laser capacity (~300m lasers, 100mW blend projections), off a ~$400m MC, with foundry capacity available today. \n\nHyperscalers, optical module players are incentivized to qualify additional players for supply chain diversification during a bottleneck; with added incentives after $MRVL acquisition of $LITE.\n\nThen there's many Chinese players like Cambridge actively securing lower range capacity and financing upstream suppliers just this month alone.   \n\nSivers only needs to capture a fraction of their yearly capacity utilization plans, across 100mW, 200mW, and 100mW + SOA (for 400mW+), to re-rate materially.   \n\nWith added upside if they announce 300mW, 400mW capabilities (ASP goes higher like $20+ from ~$5).   \n\n10% utilization is $200m yearly revenue (off 50%+ gross margins); but bull case is full capacity utilization across different laser ranges.   \n\nAs for how they fill that up: hyperscalers + optical module players now discussing securing substantial % of their overall laser capacity; and existing relationships with WT, $GFS, O-Net, $JBL and others add additional routes for laser demand.\n\nBear cases is Chinese laser commoditization around lower ranges over time + qualification timing risks. \n\nHowever, I'd argue Western supply chain bifurcation (eg. transceiver bans), bottleneck dynamics changes incentive structures a lot. \n\nExecution speed has been slower than what markets liked, especially around NASDAQ listing. But will give Sivers time to cook",
+  "raw_text": {
+   "text": "Sure as for $SIVE, + laser supercycle:\n\nCPO/NPO and other demand cycles overlap with pluggables, and increase both optical content/ASPs for lasers in an exponential looking curve. \n\nOptical networking demand structurally outpaces aggregate AI capex trends due to economic implications on things from memory/GPU power utilization + bandwith requirements vs. accelerator procurement.   \n\nSo while aggregate laser TAM skyrockets up over next 3 years; memory/GPUs might decrease.    \n\nAs for $SIVE: there's an active industry bottleneck with CW lasers, especially among higher power ranges (Lumentum sold out into 2029+).   \n\nSivers is scaling to $1.5B-$2B annual laser capacity (~300m lasers, 100mW blend projections), off a ~$400m MC, with foundry capacity available today. \n\nHyperscalers, optical module players are incentivized to qualify additional players for supply chain diversification during a bottleneck; with added incentives after $MRVL acquisition of $LITE.\n\nThen there's many Chinese players like Cambridge actively securing lower range capacity and financing upstream suppliers just this month alone.   \n\nSivers only needs to capture a fraction of their yearly capacity utilization plans, across 100mW, 200mW, and 100mW + SOA (for 400mW+), to re-rate materially.   \n\nWith added upside if they announce 300mW, 400mW capabilities (ASP goes higher like $20+ from ~$5).   \n\n10% utilization is $200m yearly revenue (off 50%+ gross margins); but bull case is full capacity utilization across different laser ranges.   \n\nAs for how they fill that up: hyperscalers + optical module players now discussing securing substantial % of their overall laser capacity; and existing relationships with WT, $GFS, O-Net, $JBL and others add additional routes for laser demand.\n\nBear cases is Chinese laser commoditization around lower ranges over time + qualification timing risks. \n\nHowever, I'd argue Western supply chain bifurcation (eg. transceiver bans), bottleneck dynamics changes incentive structures a lot. \n\nExecution speed has been slower than what markets liked, especially around NASDAQ listing. But will give Sivers time to cook",
+   "display_text_range": [
+    0,
+    2135
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      12,
+      17
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      488,
+      493
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      940,
+      945
+     ],
+     "original": "MRVL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      961,
+      966
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1701,
+      1705
+     ],
+     "original": "GFS"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1714,
+      1718
+     ],
+     "original": "JBL"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070952,
+   "following": 246,
+   "likes": 18791,
+   "media_count": 2486,
+   "statuses": 8181,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 11,
+  "reposts": 12,
+  "likes": 159,
+  "bookmarks": 45,
+  "quotes": 6,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 14 09:45:37 +0000 2026",
+  "created_timestamp": 1797241537,
+  "views": 23336,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "GameCoAnalyst",
+   "status": "2132400157992141069",
+   "url": "https://x.com/GameCoAnalyst/status/2132400157992141069",
+   "profile_url": "https://x.com/GameCoAnalyst"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
