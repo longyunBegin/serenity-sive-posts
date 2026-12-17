@@ -39921,5 +39921,855 @@
   "media": {},
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133222552076243411",
+  "id": "2133222552076243411",
+  "text": "Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era\n\n“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. \n\n$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?\n\nAlso, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.",
+  "raw_text": {
+   "text": "Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era\n\n“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. \n\n$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?\n\nAlso, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.",
+   "display_text_range": [
+    0,
+    484
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      167,
+      172
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "media",
+     "indices": [
+      279,
+      302
+     ],
+     "id": "2133222546002845696",
+     "display": "pic.x.com/qt90plJTF0",
+     "original": "https://t.co/qt90plJTF0",
+     "replacement": "https://x.com/aleabitoreddit/status/2133222552076243411/photo/1"
+    },
+    {
+     "type": "media",
+     "indices": [
+      279,
+      302
+     ],
+     "id": "2133222545986072576",
+     "display": "pic.x.com/qt90plJTF0",
+     "original": "https://t.co/qt90plJTF0",
+     "replacement": "https://x.com/aleabitoreddit/status/2133222552076243411/photo/2"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070792,
+   "following": 247,
+   "likes": 18866,
+   "media_count": 2494,
+   "statuses": 8201,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 37,
+  "reposts": 39,
+  "likes": 440,
+  "bookmarks": 59,
+  "quotes": 11,
+  "embed_card": "summary_large_image",
+  "created_at": "Wed Dec 16 15:27:44 +0000 2026",
+  "created_timestamp": 1797434864,
+  "possibly_sensitive": false,
+  "views": 107992,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133222546002845696",
+     "url": "https://pbs.twimg.com/media/HZq6mnFaoAAn9NX.jpg?name=orig",
+     "width": 526,
+     "height": 553
+    },
+    {
+     "type": "photo",
+     "id": "2133222545986072576",
+     "url": "https://pbs.twimg.com/media/HZq6mnBasAA4b0V.jpg?name=orig",
+     "width": 1238,
+     "height": 1246
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133222546002845696",
+     "url": "https://pbs.twimg.com/media/HZq6mnFaoAAn9NX.jpg?name=orig",
+     "width": 526,
+     "height": 553
+    },
+    {
+     "type": "photo",
+     "id": "2133222545986072576",
+     "url": "https://pbs.twimg.com/media/HZq6mnBasAA4b0V.jpg?name=orig",
+     "width": 1238,
+     "height": 1246
+    }
+   ],
+   "mosaic": {
+    "type": "mosaic_photo",
+    "formats": {
+     "jpeg": "https://mosaic.fxtwitter.com/jpeg/2133222552076243411/HZq6mnFaoAAn9NX/HZq6mnBasAA4b0V",
+     "webp": "https://mosaic.fxtwitter.com/webp/2133222552076243411/HZq6mnFaoAAn9NX/HZq6mnBasAA4b0V"
+    }
+   }
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133165183002648984",
+  "id": "2133165183002648984",
+  "text": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. \n\nThe vertical integration trend is unholy following $MRVL + $LITE. \n\nOmniVision -> Buys Casela for $1.2 Billion for 75mW, 100mW, 200mW capabilities in December (Chinese laser company with $5.6m 2025 revenue, valued at $279M in June):\n\nCombines TIAs, drivers + CW lasers into one company.\n\n$STM -> Buys Almae (70mW, 100mW) CW licenses + manufacturing capabilities in December for $300m ($11.9M in 2025 revenue):\n\nCombines modulators, TIAs, PDs, PIC design/testing, packaging + now CW lasers. \n\nThe hilarious thing was Almae was valued closer to ~$56m last year, but licensing their CW IP/manufacturing process commands much higher valuations than their actual business (not including their 100G EML side to Accelink)\n\nSince $STM proceeded to sign a multi-billion dollar contract agreements with AWS afterward for CW lasers (before they even have meaningful capacity online or qualified). \n\nAnd that multi-billion dollar Amazon deal as a speculative model generates ~$350m -> $700m revenue annually (off ~45%-50% gross margins). \n\n_\n\nAlso for the people saying $LITE / $COHR is now competing with $STM:\n\n$LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's $20B LTA was grounded in 400mW as on example. \n\nLower range, sure; but it's more likely Almae has 70mW-100mW CW lasers capabilities, and 200mW in development. But STM could head in that direction. \n\nTLDR:\n\n- Even likely before production qualification or capacity comes online, hyperscalers are signing multi-billion dollar LTAs just to secure future laser capacity coming online in a bottleneck. \n\n- Hyperscalers multi-source so this would likely be a growing trend for other suppliers \n\n- Upstream laser suppliers are more strategically valuable than what markets are pricing in, given either vertical integration potential + or potential to scale revenue independently (if they have financing for capacity expansion).",
+  "raw_text": {
+   "text": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. \n\nThe vertical integration trend is unholy following $MRVL + $LITE. \n\nOmniVision -> Buys Casela for $1.2 Billion for 75mW, 100mW, 200mW capabilities in December (Chinese laser company with $5.6m 2025 revenue, valued at $279M in June):\n\nCombines TIAs, drivers + CW lasers into one company.\n\n$STM -> Buys Almae (70mW, 100mW) CW licenses + manufacturing capabilities in December for $300m ($11.9M in 2025 revenue):\n\nCombines modulators, TIAs, PDs, PIC design/testing, packaging + now CW lasers. \n\nThe hilarious thing was Almae was valued closer to ~$56m last year, but licensing their CW IP/manufacturing process commands much higher valuations than their actual business (not including their 100G EML side to Accelink)\n\nSince $STM proceeded to sign a multi-billion dollar contract agreements with AWS afterward for CW lasers (before they even have meaningful capacity online or qualified). \n\nAnd that multi-billion dollar Amazon deal as a speculative model generates ~$350m -> $700m revenue annually (off ~45%-50% gross margins). \n\n_\n\nAlso for the people saying $LITE / $COHR is now competing with $STM:\n\n$LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's $20B LTA was grounded in 400mW as on example. \n\nLower range, sure; but it's more likely Almae has 70mW-100mW CW lasers capabilities, and 200mW in development. But STM could head in that direction. \n\nTLDR:\n\n- Even likely before production qualification or capacity comes online, hyperscalers are signing multi-billion dollar LTAs just to secure future laser capacity coming online in a bottleneck. \n\n- Hyperscalers multi-source so this would likely be a growing trend for other suppliers \n\n- Upstream laser suppliers are more strategically valuable than what markets are pricing in, given either vertical integration potential + or potential to scale revenue independently (if they have financing for capacity expansion).",
+   "display_text_range": [
+    0,
+    2083
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      234,
+      239
+     ],
+     "original": "MRVL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      242,
+      247
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      471,
+      475
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      905,
+      909
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1241,
+      1246
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1249,
+      1254
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1277,
+      1281
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1284,
+      1289
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1292,
+      1297
+     ],
+     "original": "COHR"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070792,
+   "following": 247,
+   "likes": 18866,
+   "media_count": 2494,
+   "statuses": 8201,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 26,
+  "reposts": 28,
+  "likes": 454,
+  "bookmarks": 134,
+  "quotes": 7,
+  "embed_card": "summary_large_image",
+  "created_at": "Wed Dec 16 11:39:46 +0000 2026",
+  "created_timestamp": 1797421186,
+  "views": 154768,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2133115598767014310",
+   "id": "2133115598767014310",
+   "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion dollar laser agreement with Amazon LOL\n\nAnd... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. \n\nWe'll see what gets announced later but this is exciting!",
+   "raw_text": {
+    "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion dollar laser agreement with Amazon LOL\n\nAnd... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. \n\nWe'll see what gets announced later but this is exciting!",
+    "display_text_range": [
+     0,
+     509
+    ],
+    "facets": [
+     {
+      "type": "symbol",
+      "indices": [
+       7,
+       11
+      ],
+      "original": "STM"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       54,
+       59
+      ],
+      "original": "AMZN"
+     },
+     {
+      "type": "media",
+      "indices": [
+       283,
+       306
+      ],
+      "id": "2133114119717031936",
+      "display": "pic.x.com/a9SnDAMiH5",
+      "original": "https://t.co/a9SnDAMiH5",
+      "replacement": "https://x.com/aleabitoreddit/status/2133115598767014310/photo/1"
+     },
+     {
+      "type": "media",
+      "indices": [
+       283,
+       306
+      ],
+      "id": "2133114278819586048",
+      "display": "pic.x.com/a9SnDAMiH5",
+      "original": "https://t.co/a9SnDAMiH5",
+      "replacement": "https://x.com/aleabitoreddit/status/2133115598767014310/photo/2"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       304,
+       309
+      ],
+      "original": "SIVE"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1070792,
+    "following": 247,
+    "likes": 18866,
+    "media_count": 2494,
+    "statuses": 8201,
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "raw_description": {
+     "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 50,
+   "reposts": 36,
+   "likes": 540,
+   "bookmarks": 85,
+   "quotes": 20,
+   "embed_card": "summary_large_image",
+   "created_at": "Wed Dec 16 08:22:44 +0000 2026",
+   "created_timestamp": 1797409364,
+   "possibly_sensitive": false,
+   "views": 236524,
+   "is_note_tweet": true,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2133114119717031936",
+      "url": "https://pbs.twimg.com/media/HZpX_XsakAAHvTt.jpg?name=orig",
+      "width": 2452,
+      "height": 1647
+     },
+     {
+      "type": "photo",
+      "id": "2133114278819586048",
+      "url": "https://pbs.twimg.com/media/HZpYIoZa4AALRaL.jpg?name=orig",
+      "width": 2548,
+      "height": 1149
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2133114119717031936",
+      "url": "https://pbs.twimg.com/media/HZpX_XsakAAHvTt.jpg?name=orig",
+      "width": 2452,
+      "height": 1647
+     },
+     {
+      "type": "photo",
+      "id": "2133114278819586048",
+      "url": "https://pbs.twimg.com/media/HZpYIoZa4AALRaL.jpg?name=orig",
+      "width": 2548,
+      "height": 1149
+     }
+    ],
+    "mosaic": {
+     "type": "mosaic_photo",
+     "formats": {
+      "jpeg": "https://mosaic.fxtwitter.com/jpeg/2133115598767014310/HZpX_XsakAAHvTt/HZpYIoZa4AALRaL",
+      "webp": "https://mosaic.fxtwitter.com/webp/2133115598767014310/HZpX_XsakAAHvTt/HZpYIoZa4AALRaL"
+     }
+    }
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133115598767014310",
+  "id": "2133115598767014310",
+  "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion dollar laser agreement with Amazon LOL\n\nAnd... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. \n\nWe'll see what gets announced later but this is exciting!",
+  "raw_text": {
+   "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion dollar laser agreement with Amazon LOL\n\nAnd... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. \n\nWe'll see what gets announced later but this is exciting!",
+   "display_text_range": [
+    0,
+    509
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      7,
+      11
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      54,
+      59
+     ],
+     "original": "AMZN"
+    },
+    {
+     "type": "media",
+     "indices": [
+      283,
+      306
+     ],
+     "id": "2133114119717031936",
+     "display": "pic.x.com/a9SnDAMiH5",
+     "original": "https://t.co/a9SnDAMiH5",
+     "replacement": "https://x.com/aleabitoreddit/status/2133115598767014310/photo/1"
+    },
+    {
+     "type": "media",
+     "indices": [
+      283,
+      306
+     ],
+     "id": "2133114278819586048",
+     "display": "pic.x.com/a9SnDAMiH5",
+     "original": "https://t.co/a9SnDAMiH5",
+     "replacement": "https://x.com/aleabitoreddit/status/2133115598767014310/photo/2"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      304,
+      309
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070792,
+   "following": 247,
+   "likes": 18866,
+   "media_count": 2494,
+   "statuses": 8201,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 50,
+  "reposts": 36,
+  "likes": 540,
+  "bookmarks": 85,
+  "quotes": 20,
+  "embed_card": "summary_large_image",
+  "created_at": "Wed Dec 16 08:22:44 +0000 2026",
+  "created_timestamp": 1797409364,
+  "possibly_sensitive": false,
+  "views": 236524,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133114119717031936",
+     "url": "https://pbs.twimg.com/media/HZpX_XsakAAHvTt.jpg?name=orig",
+     "width": 2452,
+     "height": 1647
+    },
+    {
+     "type": "photo",
+     "id": "2133114278819586048",
+     "url": "https://pbs.twimg.com/media/HZpYIoZa4AALRaL.jpg?name=orig",
+     "width": 2548,
+     "height": 1149
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133114119717031936",
+     "url": "https://pbs.twimg.com/media/HZpX_XsakAAHvTt.jpg?name=orig",
+     "width": 2452,
+     "height": 1647
+    },
+    {
+     "type": "photo",
+     "id": "2133114278819586048",
+     "url": "https://pbs.twimg.com/media/HZpYIoZa4AALRaL.jpg?name=orig",
+     "width": 2548,
+     "height": 1149
+    }
+   ],
+   "mosaic": {
+    "type": "mosaic_photo",
+    "formats": {
+     "jpeg": "https://mosaic.fxtwitter.com/jpeg/2133115598767014310/HZpX_XsakAAHvTt/HZpYIoZa4AALRaL",
+     "webp": "https://mosaic.fxtwitter.com/webp/2133115598767014310/HZpX_XsakAAHvTt/HZpYIoZa4AALRaL"
+    }
+   }
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/JClaydog/status/2133118728615121200",
+  "id": "2133118728615121200",
+  "text": "@aleabitoreddit Great to see news like this in the optical space. Are you concerned about the prospect of $SIVE. being acquired at this valuation? Even a serious premium on the acquisition wouldn't be near the valuation we hope to see in coming years. Thanks",
+  "raw_text": {
+   "text": "@aleabitoreddit Great to see news like this in the optical space. Are you concerned about the prospect of $SIVE. being acquired at this valuation? Even a serious premium on the acquisition wouldn't be near the valuation we hope to see in coming years. Thanks",
+   "display_text_range": [
+    16,
+    258
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      106,
+      111
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "JClaydog",
+   "url": "https://x.com/JClaydog",
+   "id": "4828964777",
+   "followers": 95,
+   "following": 343,
+   "likes": 66778,
+   "media_count": 46,
+   "statuses": 243,
+   "name": "James",
+   "description": "",
+   "raw_description": {
+    "text": "",
+    "facets": []
+   },
+   "location": "England",
+   "banner_url": "https://pbs.twimg.com/profile_banners/4828964777/1593513043",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1484551993666453508/uNiTzdmJ_200x200.jpg",
+   "joined": "Wed Jan 20 08:08:06 +0000 2016",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": false,
+    "verified_at": null,
+    "type": null
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 1,
+  "likes": 5,
+  "bookmarks": 1,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Wed Dec 16 08:35:10 +0000 2026",
+  "created_timestamp": 1797410110,
+  "views": 5414,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2133115598767014310",
+   "url": "https://x.com/aleabitoreddit/status/2133115598767014310",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133122308092899579",
+  "id": "2133122308092899579",
+  "text": "Regarding this news, it's more that future growth implications on tiny laser suppliers are massive, since Almae was a tiny French company doing €10M annually. \n\nThen $STM buys it and goes and signs a multi-billion dollar CW laser agreement with $AMZN after buying its manufacturing capabilities. \n\nI wouldn't be surprised if companies like $SMTC are exploring acquiring Sivers, but I'd personally $SIVE to remain independent. \n\nEspecially if Amazon was the likely hyperscaler that approached $SIVE for 100mW lasers (hyperscalers definitely multisource)\n\nThe implications are moreso that tiny optical companies can scale to few billion in hyperscaler contracts if executed correctly. \n\nStrategic implications are just enormous on upstream laser companies.",
+  "raw_text": {
+   "text": "Regarding this news, it's more that future growth implications on tiny laser suppliers are massive, since Almae was a tiny French company doing €10M annually. \n\nThen $STM buys it and goes and signs a multi-billion dollar CW laser agreement with $AMZN after buying its manufacturing capabilities. \n\nI wouldn't be surprised if companies like $SMTC are exploring acquiring Sivers, but I'd personally $SIVE to remain independent. \n\nEspecially if Amazon was the likely hyperscaler that approached $SIVE for 100mW lasers (hyperscalers definitely multisource)\n\nThe implications are moreso that tiny optical companies can scale to few billion in hyperscaler contracts if executed correctly. \n\nStrategic implications are just enormous on upstream laser companies.",
+   "display_text_range": [
+    0,
+    754
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      166,
+      170
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      245,
+      250
+     ],
+     "original": "AMZN"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      340,
+      345
+     ],
+     "original": "SMTC"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      397,
+      402
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      492,
+      497
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070792,
+   "following": 247,
+   "likes": 18866,
+   "media_count": 2494,
+   "statuses": 8201,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 4,
+  "reposts": 5,
+  "likes": 79,
+  "bookmarks": 8,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Wed Dec 16 08:49:24 +0000 2026",
+  "created_timestamp": 1797410964,
+  "views": 12339,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "JClaydog",
+   "status": "2133118728615121200",
+   "url": "https://x.com/JClaydog/status/2133118728615121200",
+   "profile_url": "https://x.com/JClaydog"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133085027705770138",
+  "id": "2133085027705770138",
+  "text": "NFA, my personal 5 are $COHR / $SIVE. One established player with an unholy amount of diversification for Photonlink ($20B+ LTA already) \n\nAnd in Sivers with $1.5-$2B annual laser capacity to fill up, qualification cycle player. \n\n$AXTI for InP substrate + GaAs substrate ramp. \n\n$SOI for silicon photonics upstream monopoly.  \n\n$TSEM as a foundry with already long term visibility.  \n\n_\n\nIf $AAOI just financed their growth correctly, they'd be #1 at this valuation by a longshot, but management decisions have been infuriating.",
+  "raw_text": {
+   "text": "NFA, my personal 5 are $COHR / $SIVE. One established player with an unholy amount of diversification for Photonlink ($20B+ LTA already) \n\nAnd in Sivers with $1.5-$2B annual laser capacity to fill up, qualification cycle player. \n\n$AXTI for InP substrate + GaAs substrate ramp. \n\n$SOI for silicon photonics upstream monopoly.  \n\n$TSEM as a foundry with already long term visibility.  \n\n_\n\nIf $AAOI just financed their growth correctly, they'd be #1 at this valuation by a longshot, but management decisions have been infuriating.",
+   "display_text_range": [
+    0,
+    529
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      23,
+      28
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      31,
+      36
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      231,
+      236
+     ],
+     "original": "AXTI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      280,
+      284
+     ],
+     "original": "SOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      329,
+      334
+     ],
+     "original": "TSEM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      392,
+      397
+     ],
+     "original": "AAOI"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070792,
+   "following": 247,
+   "likes": 18866,
+   "media_count": 2494,
+   "statuses": 8201,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 15,
+  "reposts": 12,
+  "likes": 175,
+  "bookmarks": 108,
+  "quotes": 2,
+  "embed_card": "tweet",
+  "created_at": "Wed Dec 16 06:21:16 +0000 2026",
+  "created_timestamp": 1797402076,
+  "views": 23263,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "GalV19634050",
+   "status": "2133082905790300475",
+   "url": "https://x.com/GalV19634050/status/2133082905790300475",
+   "profile_url": "https://x.com/GalV19634050"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]

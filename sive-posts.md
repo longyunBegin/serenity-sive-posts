@@ -1,6 +1,132 @@
 # Serenity (@aleabitoreddit) 关于 SIVE 的帖子
 
-共 271 条（从拉取的 1608 条时间线帖子中筛出），最新在前。
+共 277 条（从拉取的 1638 条时间线帖子中筛出），最新在前。
+
+## Wed Dec 16 15:27:44 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2133222552076243411
+点赞 440 · 转发 39 · 回复 37 · 浏览 107992
+
+Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era
+
+“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. 
+
+$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?
+
+Also, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.
+
+---
+
+## Wed Dec 16 11:39:46 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2133165183002648984
+点赞 454 · 转发 28 · 回复 26 · 浏览 154768
+
+引用 @aleabitoreddit：Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. 
+
+-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)
+
+-> Then goes and signs multi billion dollar laser agreement with Amazon LOL
+
+And... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. 
+
+We'll see what gets announced later but this is exciting!
+
+I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. 
+
+The vertical integration trend is unholy following $MRVL + $LITE. 
+
+OmniVision -> Buys Casela for $1.2 Billion for 75mW, 100mW, 200mW capabilities in December (Chinese laser company with $5.6m 2025 revenue, valued at $279M in June):
+
+Combines TIAs, drivers + CW lasers into one company.
+
+$STM -> Buys Almae (70mW, 100mW) CW licenses + manufacturing capabilities in December for $300m ($11.9M in 2025 revenue):
+
+Combines modulators, TIAs, PDs, PIC design/testing, packaging + now CW lasers. 
+
+The hilarious thing was Almae was valued closer to ~$56m last year, but licensing their CW IP/manufacturing process commands much higher valuations than their actual business (not including their 100G EML side to Accelink)
+
+Since $STM proceeded to sign a multi-billion dollar contract agreements with AWS afterward for CW lasers (before they even have meaningful capacity online or qualified). 
+
+And that multi-billion dollar Amazon deal as a speculative model generates ~$350m -> $700m revenue annually (off ~45%-50% gross margins). 
+
+_
+
+Also for the people saying $LITE / $COHR is now competing with $STM:
+
+$LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's $20B LTA was grounded in 400mW as on example. 
+
+Lower range, sure; but it's more likely Almae has 70mW-100mW CW lasers capabilities, and 200mW in development. But STM could head in that direction. 
+
+TLDR:
+
+- Even likely before production qualification or capacity comes online, hyperscalers are signing multi-billion dollar LTAs just to secure future laser capacity coming online in a bottleneck. 
+
+- Hyperscalers multi-source so this would likely be a growing trend for other suppliers 
+
+- Upstream laser suppliers are more strategically valuable than what markets are pricing in, given either vertical integration potential + or potential to scale revenue independently (if they have financing for capacity expansion).
+
+---
+
+## Wed Dec 16 08:49:24 +0000 2026 · 回复 @JClaydog
+链接：https://x.com/aleabitoreddit/status/2133122308092899579
+点赞 79 · 转发 5 · 回复 4 · 浏览 12339
+
+Regarding this news, it's more that future growth implications on tiny laser suppliers are massive, since Almae was a tiny French company doing €10M annually. 
+
+Then $STM buys it and goes and signs a multi-billion dollar CW laser agreement with $AMZN after buying its manufacturing capabilities. 
+
+I wouldn't be surprised if companies like $SMTC are exploring acquiring Sivers, but I'd personally $SIVE to remain independent. 
+
+Especially if Amazon was the likely hyperscaler that approached $SIVE for 100mW lasers (hyperscalers definitely multisource)
+
+The implications are moreso that tiny optical companies can scale to few billion in hyperscaler contracts if executed correctly. 
+
+Strategic implications are just enormous on upstream laser companies.
+
+---
+
+## Wed Dec 16 08:35:10 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/JClaydog/status/2133118728615121200
+点赞 5 · 转发 1 · 回复 1 · 浏览 5414
+
+@aleabitoreddit Great to see news like this in the optical space. Are you concerned about the prospect of $SIVE. being acquired at this valuation? Even a serious premium on the acquisition wouldn't be near the valuation we hope to see in coming years. Thanks
+
+---
+
+## Wed Dec 16 08:22:44 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2133115598767014310
+点赞 540 · 转发 36 · 回复 50 · 浏览 236524
+
+Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. 
+
+-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)
+
+-> Then goes and signs multi billion dollar laser agreement with Amazon LOL
+
+And... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. 
+
+We'll see what gets announced later but this is exciting!
+
+---
+
+## Wed Dec 16 06:21:16 +0000 2026 · 回复 @GalV19634050
+链接：https://x.com/aleabitoreddit/status/2133085027705770138
+点赞 175 · 转发 12 · 回复 15 · 浏览 23263
+
+NFA, my personal 5 are $COHR / $SIVE. One established player with an unholy amount of diversification for Photonlink ($20B+ LTA already) 
+
+And in Sivers with $1.5-$2B annual laser capacity to fill up, qualification cycle player. 
+
+$AXTI for InP substrate + GaAs substrate ramp. 
+
+$SOI for silicon photonics upstream monopoly.  
+
+$TSEM as a foundry with already long term visibility.  
+
+_
+
+If $AAOI just financed their growth correctly, they'd be #1 at this valuation by a longshot, but management decisions have been infuriating.
+
+---
 
 ## Mon Dec 14 09:45:37 +0000 2026 · 回复 @GameCoAnalyst
 链接：https://x.com/aleabitoreddit/status/2132411680474722338
