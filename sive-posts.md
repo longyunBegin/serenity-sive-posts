@@ -1,6 +1,30 @@
 # Serenity (@aleabitoreddit) 关于 SIVE 的帖子
 
-共 277 条（从拉取的 1638 条时间线帖子中筛出），最新在前。
+共 278 条（从拉取的 1641 条时间线帖子中筛出），最新在前。
+
+## Thu Dec 17 10:38:04 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2133512043135131871
+点赞 1052 · 转发 68 · 回复 68 · 浏览 183194
+
+引用 @aleabitoreddit：Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era
+
+“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. 
+
+$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?
+
+Also, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.
+
+It's been a rough ride... but you're going to need a lot of lasers, FAUs, substrates, microlens, and passive components to go from:
+
+133M CW DFB units in 2025 -> 4.071 Billion by 2031
+
+and
+
+3.49M optical engines in 2027 -> 62.9M by 2028 from Trendforce projections. 
+
+We'll probably see exponential growth in upstream optics, even while aggregate AI capex moderates; both can happen at the same time.
+
+---
 
 ## Wed Dec 16 15:27:44 +0000 2026 · 原创/转发
 链接：https://x.com/aleabitoreddit/status/2133222552076243411

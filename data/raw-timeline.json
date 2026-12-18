@@ -183442,5 +183442,529 @@
   "media": {},
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133777518586921295",
+  "id": "2133777518586921295",
+  "text": "Anduril is now reportedly targeting a $105B+ valuation for a Q1 2027 fundraising round (source: BI).\n\nGoing up ~1,000x+ from $88m seed valuation in 2017 -> $105B-$120B is kinda nutty ngl. \n\nKinda feels like the $SPCX of the defense sector rn... judging by how many people want exposure to Anduril.",
+  "raw_text": {
+   "text": "Anduril is now reportedly targeting a $105B+ valuation for a Q1 2027 fundraising round (source: BI).\n\nGoing up ~1,000x+ from $88m seed valuation in 2017 -> $105B-$120B is kinda nutty ngl. \n\nKinda feels like the $SPCX of the defense sector rn... judging by how many people want exposure to Anduril.",
+   "display_text_range": [
+    0,
+    297
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      211,
+      216
+     ],
+     "original": "SPCX"
+    },
+    {
+     "type": "media",
+     "indices": [
+      280,
+      303
+     ],
+     "id": "2133775849992400896",
+     "display": "pic.x.com/rXojW2eA8d",
+     "original": "https://t.co/rXojW2eA8d",
+     "replacement": "https://x.com/aleabitoreddit/status/2133777518586921295/photo/1"
+    },
+    {
+     "type": "media",
+     "indices": [
+      280,
+      303
+     ],
+     "id": "2133777131532677120",
+     "display": "pic.x.com/rXojW2eA8d",
+     "original": "https://t.co/rXojW2eA8d",
+     "replacement": "https://x.com/aleabitoreddit/status/2133777518586921295/photo/2"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070846,
+   "following": 247,
+   "likes": 18887,
+   "media_count": 2497,
+   "statuses": 8204,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 34,
+  "reposts": 12,
+  "likes": 225,
+  "bookmarks": 34,
+  "quotes": 5,
+  "embed_card": "summary_large_image",
+  "created_at": "Fri Dec 18 04:12:58 +0000 2026",
+  "created_timestamp": 1797567178,
+  "possibly_sensitive": false,
+  "views": 51600,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133775849992400896",
+     "url": "https://pbs.twimg.com/media/HZyx1JEasAAHDJS.jpg?name=orig",
+     "width": 1624,
+     "height": 1096
+    },
+    {
+     "type": "photo",
+     "id": "2133777131532677120",
+     "url": "https://pbs.twimg.com/media/HZyy_vLbcAAhJ0U.jpg?name=orig",
+     "width": 1660,
+     "height": 1218
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133775849992400896",
+     "url": "https://pbs.twimg.com/media/HZyx1JEasAAHDJS.jpg?name=orig",
+     "width": 1624,
+     "height": 1096
+    },
+    {
+     "type": "photo",
+     "id": "2133777131532677120",
+     "url": "https://pbs.twimg.com/media/HZyy_vLbcAAhJ0U.jpg?name=orig",
+     "width": 1660,
+     "height": 1218
+    }
+   ],
+   "mosaic": {
+    "type": "mosaic_photo",
+    "formats": {
+     "jpeg": "https://mosaic.fxtwitter.com/jpeg/2133777518586921295/HZyx1JEasAAHDJS/HZyy_vLbcAAhJ0U",
+     "webp": "https://mosaic.fxtwitter.com/webp/2133777518586921295/HZyx1JEasAAHDJS/HZyy_vLbcAAhJ0U"
+    }
+   }
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/cmonbuddyreally/status/2131765907802501168",
+   "id": "2131765907802501168",
+   "text": "@aleabitoreddit Anduril. Not a close second",
+   "raw_text": {
+    "text": "@aleabitoreddit Anduril. Not a close second",
+    "display_text_range": [
+     16,
+     43
+    ],
+    "facets": [
+     {
+      "type": "mention",
+      "indices": [
+       0,
+       15
+      ],
+      "original": "aleabitoreddit",
+      "id": "1940360837547565056"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "cmonbuddyreally",
+    "url": "https://x.com/cmonbuddyreally",
+    "id": "757776924659834881",
+    "followers": 969,
+    "following": 3194,
+    "likes": 331053,
+    "media_count": 965,
+    "statuses": 13563,
+    "name": "CJ",
+    "description": "",
+    "raw_description": {
+     "text": "",
+     "facets": []
+    },
+    "location": "South Carolina, USA",
+    "banner_url": "https://pbs.twimg.com/profile_banners/757776924659834881/1693365332",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1272690362998501376/g_NOjAwW_200x200.jpg",
+    "joined": "Tue Jul 26 03:17:52 +0000 2016",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 0,
+   "reposts": 0,
+   "likes": 24,
+   "bookmarks": 0,
+   "quotes": 2,
+   "embed_card": "tweet",
+   "created_at": "Sat Dec 12 14:59:33 +0000 2026",
+   "created_timestamp": 1797087573,
+   "views": 33013,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {},
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133570433459106072",
+  "id": "2133570433459106072",
+  "text": "Woah this caught me off guard: $MU takes a $200M equity investment in $WOLF. \n\nThen announces a $600M deal. \n\n- \"multi-year agreement focuses on developing 300mm silicon carbide solutions to address thermal challenges in advanced packaging\"\n\n- \"Separately, Micron and Wolfspeed intend to collaborate to advance U.S.-based GaN power semi development.\"",
+  "raw_text": {
+   "text": "Woah this caught me off guard: $MU takes a $200M equity investment in $WOLF. \n\nThen announces a $600M deal. \n\n- \"multi-year agreement focuses on developing 300mm silicon carbide solutions to address thermal challenges in advanced packaging\"\n\n- \"Separately, Micron and Wolfspeed intend to collaborate to advance U.S.-based GaN power semi development.\"",
+   "display_text_range": [
+    0,
+    350
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      31,
+      34
+     ],
+     "original": "MU"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      70,
+      75
+     ],
+     "original": "WOLF"
+    },
+    {
+     "type": "media",
+     "indices": [
+      278,
+      301
+     ],
+     "id": "2133570000493686784",
+     "display": "pic.x.com/1S7ee2LjyU",
+     "original": "https://t.co/1S7ee2LjyU",
+     "replacement": "https://x.com/aleabitoreddit/status/2133570433459106072/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070846,
+   "following": 247,
+   "likes": 18887,
+   "media_count": 2497,
+   "statuses": 8204,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 58,
+  "reposts": 54,
+  "likes": 787,
+  "bookmarks": 115,
+  "quotes": 14,
+  "embed_card": "summary_large_image",
+  "created_at": "Thu Dec 17 14:30:05 +0000 2026",
+  "created_timestamp": 1797517805,
+  "possibly_sensitive": false,
+  "views": 165437,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133570000493686784",
+     "url": "https://pbs.twimg.com/media/HZv2nH7bMAAObW1.jpg?name=orig",
+     "width": 1589,
+     "height": 896
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133570000493686784",
+     "url": "https://pbs.twimg.com/media/HZv2nH7bMAAObW1.jpg?name=orig",
+     "width": 1589,
+     "height": 896
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133512043135131871",
+  "id": "2133512043135131871",
+  "text": "It's been a rough ride... but you're going to need a lot of lasers, FAUs, substrates, microlens, and passive components to go from:\n\n133M CW DFB units in 2025 -> 4.071 Billion by 2031\n\nand\n\n3.49M optical engines in 2027 -> 62.9M by 2028 from Trendforce projections. \n\nWe'll probably see exponential growth in upstream optics, even while aggregate AI capex moderates; both can happen at the same time.",
+  "raw_text": {
+   "text": "It's been a rough ride... but you're going to need a lot of lasers, FAUs, substrates, microlens, and passive components to go from:\n\n133M CW DFB units in 2025 -> 4.071 Billion by 2031\n\nand\n\n3.49M optical engines in 2027 -> 62.9M by 2028 from Trendforce projections. \n\nWe'll probably see exponential growth in upstream optics, even while aggregate AI capex moderates; both can happen at the same time.",
+   "display_text_range": [
+    0,
+    400
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      280,
+      303
+     ],
+     "id": "2133511420109312000",
+     "display": "pic.x.com/eHpCYTlAcA",
+     "original": "https://t.co/eHpCYTlAcA",
+     "replacement": "https://x.com/aleabitoreddit/status/2133512043135131871/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1070846,
+   "following": 247,
+   "likes": 18887,
+   "media_count": 2497,
+   "statuses": 8204,
+   "name": "Serenity",
+   "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+   "raw_description": {
+    "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 68,
+  "reposts": 68,
+  "likes": 1052,
+  "bookmarks": 342,
+  "quotes": 14,
+  "embed_card": "summary_large_image",
+  "created_at": "Thu Dec 17 10:38:04 +0000 2026",
+  "created_timestamp": 1797503884,
+  "possibly_sensitive": false,
+  "views": 183194,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133511420109312000",
+     "url": "https://pbs.twimg.com/media/HZvBVS_a0AAUwvg.jpg?name=orig",
+     "width": 1438,
+     "height": 1398
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133511420109312000",
+     "url": "https://pbs.twimg.com/media/HZvBVS_a0AAUwvg.jpg?name=orig",
+     "width": 1438,
+     "height": 1398
+    }
+   ]
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2133222552076243411",
+   "id": "2133222552076243411",
+   "text": "Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era\n\n“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. \n\n$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?\n\nAlso, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.",
+   "raw_text": {
+    "text": "Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era\n\n“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. \n\n$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?\n\nAlso, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.",
+    "display_text_range": [
+     0,
+     484
+    ],
+    "facets": [
+     {
+      "type": "symbol",
+      "indices": [
+       167,
+       172
+      ],
+      "original": "SIVE"
+     },
+     {
+      "type": "media",
+      "indices": [
+       279,
+       302
+      ],
+      "id": "2133222546002845696",
+      "display": "pic.x.com/qt90plJTF0",
+      "original": "https://t.co/qt90plJTF0",
+      "replacement": "https://x.com/aleabitoreddit/status/2133222552076243411/photo/1"
+     },
+     {
+      "type": "media",
+      "indices": [
+       279,
+       302
+      ],
+      "id": "2133222545986072576",
+      "display": "pic.x.com/qt90plJTF0",
+      "original": "https://t.co/qt90plJTF0",
+      "replacement": "https://x.com/aleabitoreddit/status/2133222552076243411/photo/2"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1070846,
+    "following": 247,
+    "likes": 18887,
+    "media_count": 2497,
+    "statuses": 8204,
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "raw_description": {
+     "text": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 41,
+   "reposts": 45,
+   "likes": 505,
+   "bookmarks": 76,
+   "quotes": 13,
+   "embed_card": "summary_large_image",
+   "created_at": "Wed Dec 16 15:27:44 +0000 2026",
+   "created_timestamp": 1797434864,
+   "possibly_sensitive": false,
+   "views": 257929,
+   "is_note_tweet": true,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2133222546002845696",
+      "url": "https://pbs.twimg.com/media/HZq6mnFaoAAn9NX.jpg?name=orig",
+      "width": 526,
+      "height": 553
+     },
+     {
+      "type": "photo",
+      "id": "2133222545986072576",
+      "url": "https://pbs.twimg.com/media/HZq6mnBasAA4b0V.jpg?name=orig",
+      "width": 1238,
+      "height": 1246
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2133222546002845696",
+      "url": "https://pbs.twimg.com/media/HZq6mnFaoAAn9NX.jpg?name=orig",
+      "width": 526,
+      "height": 553
+     },
+     {
+      "type": "photo",
+      "id": "2133222545986072576",
+      "url": "https://pbs.twimg.com/media/HZq6mnBasAA4b0V.jpg?name=orig",
+      "width": 1238,
+      "height": 1246
+     }
+    ],
+    "mosaic": {
+     "type": "mosaic_photo",
+     "formats": {
+      "jpeg": "https://mosaic.fxtwitter.com/jpeg/2133222552076243411/HZq6mnFaoAAn9NX/HZq6mnBasAA4b0V",
+      "webp": "https://mosaic.fxtwitter.com/webp/2133222552076243411/HZq6mnFaoAAn9NX/HZq6mnBasAA4b0V"
+     }
+    }
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
