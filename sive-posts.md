@@ -1,6 +1,46 @@
 # Serenity (@aleabitoreddit) 关于 SIVE 的帖子
 
-共 278 条（从拉取的 1641 条时间线帖子中筛出），最新在前。
+共 281 条（从拉取的 1656 条时间线帖子中筛出），最新在前。
+
+## Fri Dec 18 09:21:30 +0000 2026 · 回复 @leo_raym
+链接：https://x.com/aleabitoreddit/status/2133855162427195853
+点赞 139 · 转发 7 · 回复 11 · 浏览 18461
+
+@leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: 
+
+$AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE.
+
+---
+
+## Fri Dec 18 08:58:05 +0000 2026 · 回复 @insvne_
+链接：https://x.com/aleabitoreddit/status/2133849267982778691
+点赞 232 · 转发 20 · 回复 12 · 浏览 25451
+
+Just nuance behind $SIVE background: they were focused on more complex laser types used in the future. 
+
+If I had to dumb it down, Sivers was made futuristic lasers used past 2028, while simpler ones are being commercialized/bottlenecked in 2026. 
+
+In more technical terms: 
+
+Sivers was doing a bunch of NRE custom 8/16/32 multiwavelength laser arrays for CPO companies like Ayar, Lightmatter, Celestial and others. 
+
+They likely took too long to commercialize, some not going to mass production, many product spec changes (8x 200mW vs 16x 75mW showcased before) over time so the new CEO likely said fk it: 
+
+Then just decided to apply the technology and to do mass producible 70mW/100mW/200mW lasers for hyperscalers and optical module players pluggable/NPO programs. 
+
+There's actually imminent 100mW orders, but a lot of larger capacity negotiations are being done now with hyperscalers, and optical module players now. 
+
+Sivers is definitely one of the more misunderstood laser companies out there, but it's still early on into the curve.
+
+---
+
+## Fri Dec 18 08:33:06 +0000 2026 · 回复 @aleabitoreddit
+链接：https://x.com/insvne_/status/2133842980683591877
+点赞 12 · 转发 0 · 回复 2 · 浏览 9326
+
+@aleabitoreddit Why no order until now from SIVE which’s weird
+
+---
 
 ## Thu Dec 17 10:38:04 +0000 2026 · 原创/转发
 链接：https://x.com/aleabitoreddit/status/2133512043135131871

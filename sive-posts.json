@@ -40991,5 +40991,318 @@
   },
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
+  "id": "2133855162427195853",
+  "text": "@leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: \n\n$AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE.",
+  "raw_text": {
+   "text": "@leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: \n\n$AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE.",
+   "display_text_range": [
+    10,
+    253
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      9
+     ],
+     "original": "leo_raym",
+     "id": "1360247930150617090"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      113,
+      118
+     ],
+     "original": "AVGO"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      120,
+      125
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      127,
+      132
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      172,
+      177
+     ],
+     "original": "MTSI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      179,
+      184
+     ],
+     "original": "AAOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      186,
+      190
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      192,
+      197
+     ],
+     "original": "SMTC"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      247,
+      252
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 11,
+  "reposts": 7,
+  "likes": 139,
+  "bookmarks": 140,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 09:21:30 +0000 2026",
+  "created_timestamp": 1797585690,
+  "views": 18461,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "leo_raym",
+   "status": "2133845997566521791",
+   "url": "https://x.com/leo_raym/status/2133845997566521791",
+   "profile_url": "https://x.com/leo_raym"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/insvne_/status/2133842980683591877",
+  "id": "2133842980683591877",
+  "text": "@aleabitoreddit Why no order until now from SIVE which’s weird",
+  "raw_text": {
+   "text": "@aleabitoreddit Why no order until now from SIVE which’s weird",
+   "display_text_range": [
+    16,
+    62
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "insvne_",
+   "url": "https://x.com/insvne_",
+   "id": "310322420",
+   "followers": 1105,
+   "following": 414,
+   "likes": 8726,
+   "media_count": 1306,
+   "statuses": 72935,
+   "name": "Big Dani 💅🏽",
+   "description": "2years trading stocks 7months trading memecoins. I will always choose memecoin over stocks, roundtripped over 180k off memecoins. I will never ask you for money",
+   "raw_description": {
+    "text": "2years trading stocks 7months trading memecoins. I will always choose memecoin over stocks, roundtripped over 180k off memecoins. I will never ask you for money",
+    "facets": []
+   },
+   "location": "Maryland, USA",
+   "banner_url": "https://pbs.twimg.com/profile_banners/310322420/1747685927",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2091318273568579584/uTGcO-rs_200x200.jpg",
+   "joined": "Fri Jun 03 15:12:04 +0000 2011",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 2,
+  "reposts": 0,
+  "likes": 12,
+  "bookmarks": 2,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 08:33:06 +0000 2026",
+  "created_timestamp": 1797582786,
+  "views": 9326,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2133840917153079801",
+   "url": "https://x.com/aleabitoreddit/status/2133840917153079801",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133849267982778691",
+  "id": "2133849267982778691",
+  "text": "Just nuance behind $SIVE background: they were focused on more complex laser types used in the future. \n\nIf I had to dumb it down, Sivers was made futuristic lasers used past 2028, while simpler ones are being commercialized/bottlenecked in 2026. \n\nIn more technical terms: \n\nSivers was doing a bunch of NRE custom 8/16/32 multiwavelength laser arrays for CPO companies like Ayar, Lightmatter, Celestial and others. \n\nThey likely took too long to commercialize, some not going to mass production, many product spec changes (8x 200mW vs 16x 75mW showcased before) over time so the new CEO likely said fk it: \n\nThen just decided to apply the technology and to do mass producible 70mW/100mW/200mW lasers for hyperscalers and optical module players pluggable/NPO programs. \n\nThere's actually imminent 100mW orders, but a lot of larger capacity negotiations are being done now with hyperscalers, and optical module players now. \n\nSivers is definitely one of the more misunderstood laser companies out there, but it's still early on into the curve.",
+  "raw_text": {
+   "text": "Just nuance behind $SIVE background: they were focused on more complex laser types used in the future. \n\nIf I had to dumb it down, Sivers was made futuristic lasers used past 2028, while simpler ones are being commercialized/bottlenecked in 2026. \n\nIn more technical terms: \n\nSivers was doing a bunch of NRE custom 8/16/32 multiwavelength laser arrays for CPO companies like Ayar, Lightmatter, Celestial and others. \n\nThey likely took too long to commercialize, some not going to mass production, many product spec changes (8x 200mW vs 16x 75mW showcased before) over time so the new CEO likely said fk it: \n\nThen just decided to apply the technology and to do mass producible 70mW/100mW/200mW lasers for hyperscalers and optical module players pluggable/NPO programs. \n\nThere's actually imminent 100mW orders, but a lot of larger capacity negotiations are being done now with hyperscalers, and optical module players now. \n\nSivers is definitely one of the more misunderstood laser companies out there, but it's still early on into the curve.",
+   "display_text_range": [
+    0,
+    1042
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      19,
+      24
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "media",
+     "indices": [
+      283,
+      306
+     ],
+     "id": "2133847774185836544",
+     "display": "pic.x.com/2Uo0uvNs69",
+     "original": "https://t.co/2Uo0uvNs69",
+     "replacement": "https://x.com/aleabitoreddit/status/2133849267982778691/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 12,
+  "reposts": 20,
+  "likes": 232,
+  "bookmarks": 50,
+  "quotes": 2,
+  "embed_card": "summary_large_image",
+  "created_at": "Fri Dec 18 08:58:05 +0000 2026",
+  "created_timestamp": 1797584285,
+  "possibly_sensitive": false,
+  "views": 25451,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "insvne_",
+   "status": "2133842980683591877",
+   "url": "https://x.com/insvne_/status/2133842980683591877",
+   "profile_url": "https://x.com/insvne_"
+  },
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133847774185836544",
+     "url": "https://pbs.twimg.com/media/HZzzPrka0AA6yUo.jpg?name=orig",
+     "width": 2273,
+     "height": 654
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133847774185836544",
+     "url": "https://pbs.twimg.com/media/HZzzPrka0AA6yUo.jpg?name=orig",
+     "width": 2273,
+     "height": 654
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]

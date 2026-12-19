@@ -183966,5 +183966,1465 @@
   },
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2134096226656370855",
+  "id": "2134096226656370855",
+  "text": "物理 AI 时代真的来了\n\n中国的人形机器人居然能后空翻三周了, 这到底是怎么做到的???",
+  "raw_text": {
+   "text": "物理 AI 时代真的来了\n\n中国的人形机器人居然能后空翻三周了, 这到底是怎么做到的??? https://t.co/AQgBH5f60x",
+   "display_text_range": [
+    0,
+    45
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      46,
+      69
+     ],
+     "id": "2134096113766682624",
+     "display": "pic.x.com/AQgBH5f60x",
+     "original": "https://t.co/AQgBH5f60x",
+     "replacement": "https://x.com/aleabitoreddit/status/2134096226656370855/video/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 139,
+  "reposts": 44,
+  "likes": 736,
+  "bookmarks": 86,
+  "quotes": 30,
+  "embed_card": "player",
+  "created_at": "Sat Dec 19 01:19:24 +0000 2026",
+  "created_timestamp": 1797643164,
+  "possibly_sensitive": false,
+  "views": 131057,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "zh",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "id": "2134096113766682624",
+     "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134096113766682624/img/GUMcDMm8j7JFxPSu.jpg",
+     "duration": 8.424,
+     "width": 854,
+     "height": 480,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134096113766682624/pl/LPkat284VigkDOLY.m3u8?tag=29",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/480x270/9UjNLIf8gj8hTqj1.mp4?tag=29",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/640x360/IXfY5Ur-gdte1L8D.mp4?tag=29",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": null
+    }
+   ],
+   "videos": [
+    {
+     "id": "2134096113766682624",
+     "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134096113766682624/img/GUMcDMm8j7JFxPSu.jpg",
+     "duration": 8.424,
+     "width": 854,
+     "height": 480,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134096113766682624/pl/LPkat284VigkDOLY.m3u8?tag=29",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/480x270/9UjNLIf8gj8hTqj1.mp4?tag=29",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/640x360/IXfY5Ur-gdte1L8D.mp4?tag=29",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": null
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/heavenlystocks/status/2134128230206464151",
+  "id": "2134128230206464151",
+  "text": "@aleabitoreddit Not sure if you know that Amazon’s new $50k at home robot uses Ouster owned stereo lab cameras. But in regard to their legacy $OUST Rev8 Lidar, how do you see that playing into the physical AI econ. Is it an S curve? Or am I too optimistic",
+  "raw_text": {
+   "text": "@aleabitoreddit Not sure if you know that Amazon’s new $50k at home robot uses Ouster owned stereo lab cameras. But in regard to their legacy $OUST Rev8 Lidar, how do you see that playing into the physical AI econ. Is it an S curve? Or am I too optimistic",
+   "display_text_range": [
+    16,
+    255
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      142,
+      147
+     ],
+     "original": "OUST"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "heavenlystocks",
+   "url": "https://x.com/heavenlystocks",
+   "id": "1012709373901189121",
+   "followers": 324,
+   "following": 177,
+   "likes": 1058,
+   "media_count": 246,
+   "statuses": 1170,
+   "name": "Heavenly Stocks",
+   "description": "Independent market research & technical analysis.",
+   "raw_description": {
+    "text": "Independent market research & technical analysis.",
+    "facets": []
+   },
+   "location": "Wall St",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1012709373901189121/1796487576",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2129078791691542528/qMLLkQsZ_200x200.jpg",
+   "joined": "Fri Jun 29 14:48:24 +0000 2018",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 2,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Sat Dec 19 03:26:34 +0000 2026",
+  "created_timestamp": 1797650794,
+  "views": 1493,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2134096226656370855",
+   "url": "https://x.com/aleabitoreddit/status/2134096226656370855",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2134133693983908299",
+  "id": "2134133693983908299",
+  "text": "As a read through, if you look at Robosense, they had +309% Y/Y growth off robotics lidar. $HSAI was +51% Y/Y. \n\nThis was before robotics programs have even scaled… so I do think we might see a similar S curve for players like $OUST in physical AI: \n\nI’m actually more positive in Western lidar since you have a national security substitution tailwind away from a Chinese lidar procurement… \n\nEspecially after recent US export controls bans.\n\nBut for humanoids verticals, it feels slightly more nuanced since off the top of my head Agibot/Unitree were heading down lidar-heavy paths. \n\nBut many other players are using stereo cameras, some with both; and Chinese players skew the curve a lot (and would do procurement from your Robosense/Hesai type players).\n\nI do think lidar for physical AI is a good area to look.",
+  "raw_text": {
+   "text": "As a read through, if you look at Robosense, they had +309% Y/Y growth off robotics lidar. $HSAI was +51% Y/Y. \n\nThis was before robotics programs have even scaled… so I do think we might see a similar S curve for players like $OUST in physical AI: \n\nI’m actually more positive in Western lidar since you have a national security substitution tailwind away from a Chinese lidar procurement… \n\nEspecially after recent US export controls bans.\n\nBut for humanoids verticals, it feels slightly more nuanced since off the top of my head Agibot/Unitree were heading down lidar-heavy paths. \n\nBut many other players are using stereo cameras, some with both; and Chinese players skew the curve a lot (and would do procurement from your Robosense/Hesai type players).\n\nI do think lidar for physical AI is a good area to look.",
+   "display_text_range": [
+    0,
+    816
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      91,
+      96
+     ],
+     "original": "HSAI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      227,
+      232
+     ],
+     "original": "OUST"
+    },
+    {
+     "type": "media",
+     "indices": [
+      294,
+      317
+     ],
+     "id": "2134133684295061504",
+     "display": "pic.x.com/ZEuQ6EnmeZ",
+     "original": "https://t.co/ZEuQ6EnmeZ",
+     "replacement": "https://x.com/aleabitoreddit/status/2134133693983908299/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 5,
+  "reposts": 3,
+  "likes": 20,
+  "bookmarks": 5,
+  "quotes": 0,
+  "embed_card": "summary_large_image",
+  "created_at": "Sat Dec 19 03:48:17 +0000 2026",
+  "created_timestamp": 1797652097,
+  "possibly_sensitive": false,
+  "views": 3888,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "heavenlystocks",
+   "status": "2134128230206464151",
+   "url": "https://x.com/heavenlystocks/status/2134128230206464151",
+   "profile_url": "https://x.com/heavenlystocks"
+  },
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2134133684295061504",
+     "url": "https://pbs.twimg.com/media/HZ33R1uaUAAaDo9.jpg?name=orig",
+     "width": 1223,
+     "height": 804
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2134133684295061504",
+     "url": "https://pbs.twimg.com/media/HZ33R1uaUAAaDo9.jpg?name=orig",
+     "width": 1223,
+     "height": 804
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/skumarinsweden/status/2134097783418167296",
+  "id": "2134097783418167296",
+  "text": "@aleabitoreddit It’s unbelievable triple backflips.  Thanks for sharing",
+  "raw_text": {
+   "text": "@aleabitoreddit It’s unbelievable triple backflips.  Thanks for sharing",
+   "display_text_range": [
+    16,
+    71
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "skumarinsweden",
+   "url": "https://x.com/skumarinsweden",
+   "id": "1570021374592274435",
+   "followers": 392,
+   "following": 209,
+   "likes": 405,
+   "media_count": 307,
+   "statuses": 1133,
+   "name": "Skumarinsweden",
+   "description": "“Views are for educational purpose only. Please do not trade/invest based on my views.”",
+   "raw_description": {
+    "text": "“Views are for educational purpose only. Please do not trade/invest based on my views.”",
+    "facets": []
+   },
+   "location": "Sweden",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1570021374592274435/1752789323",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2050888087199424513/q_e3BnmU_200x200.jpg",
+   "joined": "Wed Sep 14 12:08:05 +0000 2022",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 5,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Sat Dec 19 01:25:35 +0000 2026",
+  "created_timestamp": 1797643535,
+  "views": 4980,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2134096226656370855",
+   "url": "https://x.com/aleabitoreddit/status/2134096226656370855",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2134105466162811294",
+  "id": "2134105466162811294",
+  "text": "I thought it was some AI generated video at first but it comes from the EngineAI itself.\n\nThey explicitly claimed that its T800 became the first to perform a bidirectional triple somersault. \n\nEither the company is fabricating its own capabilities or humanoids are getting riduclous",
+  "raw_text": {
+   "text": "I thought it was some AI generated video at first but it comes from the EngineAI itself.\n\nThey explicitly claimed that its T800 became the first to perform a bidirectional triple somersault. \n\nEither the company is fabricating its own capabilities or humanoids are getting riduclous",
+   "display_text_range": [
+    0,
+    282
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      289,
+      312
+     ],
+     "id": "2134104416383111168",
+     "display": "pic.x.com/LdgHyPr0AC",
+     "original": "https://t.co/LdgHyPr0AC",
+     "replacement": "https://x.com/aleabitoreddit/status/2134105466162811294/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 7,
+  "reposts": 0,
+  "likes": 25,
+  "bookmarks": 2,
+  "quotes": 0,
+  "embed_card": "summary_large_image",
+  "created_at": "Sat Dec 19 01:56:07 +0000 2026",
+  "created_timestamp": 1797645367,
+  "possibly_sensitive": false,
+  "views": 8261,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "skumarinsweden",
+   "status": "2134097783418167296",
+   "url": "https://x.com/skumarinsweden/status/2134097783418167296",
+   "profile_url": "https://x.com/skumarinsweden"
+  },
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2134104416383111168",
+     "url": "https://pbs.twimg.com/media/HZ3cqOQbkAAny6u.jpg?name=orig",
+     "width": 1420,
+     "height": 524
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2134104416383111168",
+     "url": "https://pbs.twimg.com/media/HZ3cqOQbkAAny6u.jpg?name=orig",
+     "width": 1420,
+     "height": 524
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133945817891573762",
+  "id": "2133945817891573762",
+  "text": "TBH not sure how $ANT is going to hold up in the long run anymore with Sergey Brin full porting $GOOGL's resources into RSI. \n\nAnd not listening to Dario's calls for his competition to \"Slow Down\"\n\nI think Google ultimately comes out on top",
+  "raw_text": {
+   "text": "TBH not sure how $ANT is going to hold up in the long run anymore with Sergey Brin full porting $GOOGL's resources into RSI. \n\nAnd not listening to Dario's calls for his competition to \"Slow Down\"\n\nI think Google ultimately comes out on top",
+   "display_text_range": [
+    0,
+    240
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      17,
+      21
+     ],
+     "original": "ANT"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      96,
+      102
+     ],
+     "original": "GOOGL"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 159,
+  "reposts": 169,
+  "likes": 3296,
+  "bookmarks": 300,
+  "quotes": 50,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 15:21:44 +0000 2026",
+  "created_timestamp": 1797607304,
+  "views": 369112,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/AEyeInc/status/2133925266103947359",
+  "id": "2133925266103947359",
+  "text": "Fast, low-altitude flight leaves little margin for error.\n\nApollo™ gives autonomous platforms a precise, real-time 3D view of the surroundings and detects hazards as thin as power lines early enough to act.\n\nLearn more: https://loom.ly/P041-M4\n\n$LIDR #AEye #Anduril #DefenseTech",
+  "raw_text": {
+   "text": "Fast, low-altitude flight leaves little margin for error.\n\nApollo™ gives autonomous platforms a precise, real-time 3D view of the surroundings and detects hazards as thin as power lines early enough to act.\n\nLearn more: https://t.co/Gd4hcIObTN\n\n$LIDR #AEye #Anduril #DefenseTech https://t.co/8Gws9bcu4J",
+   "display_text_range": [
+    0,
+    278
+   ],
+   "facets": [
+    {
+     "type": "url",
+     "indices": [
+      220,
+      243
+     ],
+     "original": "https://t.co/Gd4hcIObTN",
+     "replacement": "https://loom.ly/P041-M4",
+     "display": "loom.ly/P041-M4"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      245,
+      250
+     ],
+     "original": "LIDR"
+    },
+    {
+     "type": "hashtag",
+     "indices": [
+      251,
+      256
+     ],
+     "original": "AEye"
+    },
+    {
+     "type": "hashtag",
+     "indices": [
+      257,
+      265
+     ],
+     "original": "Anduril"
+    },
+    {
+     "type": "hashtag",
+     "indices": [
+      266,
+      278
+     ],
+     "original": "DefenseTech"
+    },
+    {
+     "type": "media",
+     "indices": [
+      279,
+      302
+     ],
+     "id": "2133639971722383361",
+     "display": "pic.x.com/8Gws9bcu4J",
+     "original": "https://t.co/8Gws9bcu4J",
+     "replacement": "https://x.com/AEyeInc/status/2133925266103947359/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "AEyeInc",
+   "url": "https://x.com/AEyeInc",
+   "id": "808409703185190915",
+   "followers": 2817,
+   "following": 285,
+   "likes": 264,
+   "media_count": 935,
+   "statuses": 1676,
+   "name": "AEye",
+   "description": "AEye offers software-defined lidar solutions that enable advanced driver-assistance, vehicle autonomy, smart infrastructure, security, and more. (NASDAQ: LIDR)",
+   "raw_description": {
+    "text": "AEye offers software-defined lidar solutions that enable advanced driver-assistance, vehicle autonomy, smart infrastructure, security, and more. (NASDAQ: LIDR)",
+    "facets": []
+   },
+   "location": "San Francisco, CA",
+   "banner_url": "https://pbs.twimg.com/profile_banners/808409703185190915/1769725864",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2016999283065868288/uXX_2Iww_200x200.jpg",
+   "joined": "Mon Dec 12 20:34:27 +0000 2016",
+   "protected": false,
+   "website": {
+    "url": "http://www.aeye.ai",
+    "display_url": "aeye.ai"
+   },
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 4,
+  "likes": 22,
+  "bookmarks": 5,
+  "quotes": 0,
+  "embed_card": "summary_large_image",
+  "created_at": "Fri Dec 18 14:00:04 +0000 2026",
+  "created_timestamp": 1797602404,
+  "possibly_sensitive": false,
+  "views": 11107,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133639971722383361",
+     "url": "https://pbs.twimg.com/media/HZw2P_EWUAEAu2E.jpg?name=orig",
+     "width": 1080,
+     "height": 1350
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133639971722383361",
+     "url": "https://pbs.twimg.com/media/HZw2P_EWUAEAu2E.jpg?name=orig",
+     "width": 1080,
+     "height": 1350
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133930488377315548",
+  "id": "2133930488377315548",
+  "text": "@AEyeInc Congrats on the new lidar agreement with Anduril. Is there someone that I could connect with on X to ask a few follow up questions",
+  "raw_text": {
+   "text": "@AEyeInc Congrats on the new lidar agreement with Anduril. Is there someone that I could connect with on X to ask a few follow up questions",
+   "display_text_range": [
+    9,
+    139
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      8
+     ],
+     "original": "AEyeInc",
+     "id": "808409703185190915"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 3,
+  "reposts": 3,
+  "likes": 59,
+  "bookmarks": 5,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 14:20:49 +0000 2026",
+  "created_timestamp": 1797603649,
+  "views": 13942,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "AEyeInc",
+   "status": "2133925266103947359",
+   "url": "https://x.com/AEyeInc/status/2133925266103947359",
+   "profile_url": "https://x.com/AEyeInc"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133840917153079801",
+  "id": "2133840917153079801",
+  "text": "It's actually unholy: CW lasers in photonics has by far one of the most insane demand growth curves I've ever seen.\n\nNot only do you go from 133M lasers -> 4.071B CW laser demand in the span of just 6 years from Trendforce projections..\n\nThe more interesting nuance behind this parabolic growth is:\n\n1. Increasing blended ASPs ($3 -> $5 -> $25 -> $50+), as you go from 70mW -> 100mW -> 200mW -> 400mW+. \n\n2. TAM expansion everywhere you go (ELS = 2.5x revenue content), (EML = more revenue opportunity), (Pluggables = more revenue opportunity). \n\n3. Margin expansion everywhere you go (each time you vertically integrate, whether it's epiwafers, substrates, assembly, components, etc) or improving yields/utilization. \n\nWhile in other industries, like actuators for robotics (very compelling): you might get a similar growth curve, but rapidly declining selling prices in aggregate to get a $5K-$15K mass production humanoid.   \n\nLot of people move to other industries like biotech or cybersecurity when prices drop; but if you look at the series of acquisitions + TAM expansion from $MRVL, $STM, $COHR. \n\nAnd all the new hyperscaler LTAs getting signed left and right just this month alone. \n\nLaser companies become the most absurdly interesting pocket in AI that markets don't fully understand yet.",
+  "raw_text": {
+   "text": "It's actually unholy: CW lasers in photonics has by far one of the most insane demand growth curves I've ever seen.\n\nNot only do you go from 133M lasers -> 4.071B CW laser demand in the span of just 6 years from Trendforce projections..\n\nThe more interesting nuance behind this parabolic growth is:\n\n1. Increasing blended ASPs ($3 -> $5 -> $25 -> $50+), as you go from 70mW -> 100mW -> 200mW -> 400mW+. \n\n2. TAM expansion everywhere you go (ELS = 2.5x revenue content), (EML = more revenue opportunity), (Pluggables = more revenue opportunity). \n\n3. Margin expansion everywhere you go (each time you vertically integrate, whether it's epiwafers, substrates, assembly, components, etc) or improving yields/utilization. \n\nWhile in other industries, like actuators for robotics (very compelling): you might get a similar growth curve, but rapidly declining selling prices in aggregate to get a $5K-$15K mass production humanoid.   \n\nLot of people move to other industries like biotech or cybersecurity when prices drop; but if you look at the series of acquisitions + TAM expansion from $MRVL, $STM, $COHR. \n\nAnd all the new hyperscaler LTAs getting signed left and right just this month alone. \n\nLaser companies become the most absurdly interesting pocket in AI that markets don't fully understand yet.",
+   "display_text_range": [
+    0,
+    1300
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      281,
+      304
+     ],
+     "id": "2133834931176706048",
+     "display": "pic.x.com/FLMGQGrF0K",
+     "original": "https://t.co/FLMGQGrF0K",
+     "replacement": "https://x.com/aleabitoreddit/status/2133840917153079801/photo/1"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1084,
+      1089
+     ],
+     "original": "MRVL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1091,
+      1095
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1097,
+      1102
+     ],
+     "original": "COHR"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 101,
+  "reposts": 118,
+  "likes": 1358,
+  "bookmarks": 703,
+  "quotes": 34,
+  "embed_card": "summary_large_image",
+  "created_at": "Fri Dec 18 08:24:54 +0000 2026",
+  "created_timestamp": 1797582294,
+  "possibly_sensitive": false,
+  "views": 258319,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133834931176706048",
+     "url": "https://pbs.twimg.com/media/HZznkHobkAAXF6M.jpg?name=orig",
+     "width": 2160,
+     "height": 994
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133834931176706048",
+     "url": "https://pbs.twimg.com/media/HZznkHobkAAXF6M.jpg?name=orig",
+     "width": 2160,
+     "height": 994
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/FrencHorizon6/status/2133855496474169822",
+  "id": "2133855496474169822",
+  "text": "@aleabitoreddit @leo_raym ya des nom que je n’ai pas vue avant de ta part … des nouvelles pépites en alpha ?",
+  "raw_text": {
+   "text": "@aleabitoreddit @leo_raym ya des nom que je n’ai pas vue avant de ta part … des nouvelles pépites en alpha ?",
+   "display_text_range": [
+    26,
+    108
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    },
+    {
+     "type": "mention",
+     "indices": [
+      16,
+      25
+     ],
+     "original": "leo_raym",
+     "id": "1360247930150617090"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "FrencHorizon6",
+   "url": "https://x.com/FrencHorizon6",
+   "id": "1564711826830540805",
+   "followers": 76,
+   "following": 244,
+   "likes": 2070,
+   "media_count": 121,
+   "statuses": 891,
+   "name": "FrencHorizon · Infra IA",
+   "description": "Chaîne de valeur de l’IA Vulgarisé simplement, en français.\nPhotonique · mémoire · data centers · midcaps.\nThèse + ce qui l’invalide.\n\nLike, Replie, etc ...",
+   "raw_description": {
+    "text": "Chaîne de valeur de l’IA Vulgarisé simplement, en français.\nPhotonique · mémoire · data centers · midcaps.\nThèse + ce qui l’invalide.\n\nLike, Replie, etc ...",
+    "facets": []
+   },
+   "location": "France · PEA",
+   "banner_url": "",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2102531554996031489/ThoUmZcJ_200x200.jpg",
+   "joined": "Tue Aug 30 20:29:35 +0000 2022",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 2,
+  "bookmarks": 1,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 09:22:50 +0000 2026",
+  "created_timestamp": 1797585770,
+  "views": 3856,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "fr",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2133855162427195853",
+   "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133861488528118154",
+  "id": "2133861488528118154",
+  "text": "In terms of what's up and coming, Avicena recently got like $100m funding from Samsung, $SKHY for microLEDs (with $MU funding it earlier). \n\nLot of memory players are pouring funds into optical memory disaggregation, so that intersection should a fun trend in 2028 (for 2029-2030 ramp)\n\nI'm still focused on CW/EML and their upstream supply chains (saving new ideas for 2027), since public markets tend to not price things that far in advance usually.",
+  "raw_text": {
+   "text": "In terms of what's up and coming, Avicena recently got like $100m funding from Samsung, $SKHY for microLEDs (with $MU funding it earlier). \n\nLot of memory players are pouring funds into optical memory disaggregation, so that intersection should a fun trend in 2028 (for 2029-2030 ramp)\n\nI'm still focused on CW/EML and their upstream supply chains (saving new ideas for 2027), since public markets tend to not price things that far in advance usually.",
+   "display_text_range": [
+    0,
+    451
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      88,
+      93
+     ],
+     "original": "SKHY"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      114,
+      117
+     ],
+     "original": "MU"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 2,
+  "reposts": 0,
+  "likes": 39,
+  "bookmarks": 13,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 09:46:38 +0000 2026",
+  "created_timestamp": 1797587198,
+  "views": 9641,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "FrencHorizon6",
+   "status": "2133855496474169822",
+   "url": "https://x.com/FrencHorizon6/status/2133855496474169822",
+   "profile_url": "https://x.com/FrencHorizon6"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/leo_raym/status/2133845997566521791",
+  "id": "2133845997566521791",
+  "text": "@aleabitoreddit Are there any etfs ?",
+  "raw_text": {
+   "text": "@aleabitoreddit Are there any etfs ?",
+   "display_text_range": [
+    16,
+    36
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "leo_raym",
+   "url": "https://x.com/leo_raym",
+   "id": "1360247930150617090",
+   "followers": 141,
+   "following": 886,
+   "likes": 4717,
+   "media_count": 63,
+   "statuses": 2694,
+   "name": "Leonidas",
+   "description": "#Bitcoin",
+   "raw_description": {
+    "text": "#Bitcoin",
+    "facets": [
+     {
+      "type": "hashtag",
+      "indices": [
+       0,
+       8
+      ],
+      "original": "Bitcoin"
+     }
+    ]
+   },
+   "location": "",
+   "banner_url": "",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1360250540748386310/4L3CuzJt_200x200.jpg",
+   "joined": "Fri Feb 12 15:23:17 +0000 2021",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": false,
+    "verified_at": null,
+    "type": null
+   },
+   "type": "profile"
+  },
+  "replies": 4,
+  "reposts": 0,
+  "likes": 3,
+  "bookmarks": 2,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 08:45:05 +0000 2026",
+  "created_timestamp": 1797583505,
+  "views": 10853,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2133840917153079801",
+   "url": "https://x.com/aleabitoreddit/status/2133840917153079801",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
+  "id": "2133855162427195853",
+  "text": "@leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: \n\n$AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE.",
+  "raw_text": {
+   "text": "@leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: \n\n$AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE.",
+   "display_text_range": [
+    10,
+    253
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      9
+     ],
+     "original": "leo_raym",
+     "id": "1360247930150617090"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      113,
+      118
+     ],
+     "original": "AVGO"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      120,
+      125
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      127,
+      132
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      172,
+      177
+     ],
+     "original": "MTSI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      179,
+      184
+     ],
+     "original": "AAOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      186,
+      190
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      192,
+      197
+     ],
+     "original": "SMTC"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      247,
+      252
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 11,
+  "reposts": 7,
+  "likes": 139,
+  "bookmarks": 140,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 09:21:30 +0000 2026",
+  "created_timestamp": 1797585690,
+  "views": 18461,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "leo_raym",
+   "status": "2133845997566521791",
+   "url": "https://x.com/leo_raym/status/2133845997566521791",
+   "profile_url": "https://x.com/leo_raym"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/insvne_/status/2133842980683591877",
+  "id": "2133842980683591877",
+  "text": "@aleabitoreddit Why no order until now from SIVE which’s weird",
+  "raw_text": {
+   "text": "@aleabitoreddit Why no order until now from SIVE which’s weird",
+   "display_text_range": [
+    16,
+    62
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "insvne_",
+   "url": "https://x.com/insvne_",
+   "id": "310322420",
+   "followers": 1105,
+   "following": 414,
+   "likes": 8726,
+   "media_count": 1306,
+   "statuses": 72935,
+   "name": "Big Dani 💅🏽",
+   "description": "2years trading stocks 7months trading memecoins. I will always choose memecoin over stocks, roundtripped over 180k off memecoins. I will never ask you for money",
+   "raw_description": {
+    "text": "2years trading stocks 7months trading memecoins. I will always choose memecoin over stocks, roundtripped over 180k off memecoins. I will never ask you for money",
+    "facets": []
+   },
+   "location": "Maryland, USA",
+   "banner_url": "https://pbs.twimg.com/profile_banners/310322420/1747685927",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2091318273568579584/uTGcO-rs_200x200.jpg",
+   "joined": "Fri Jun 03 15:12:04 +0000 2011",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 2,
+  "reposts": 0,
+  "likes": 12,
+  "bookmarks": 2,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Fri Dec 18 08:33:06 +0000 2026",
+  "created_timestamp": 1797582786,
+  "views": 9326,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2133840917153079801",
+   "url": "https://x.com/aleabitoreddit/status/2133840917153079801",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2133849267982778691",
+  "id": "2133849267982778691",
+  "text": "Just nuance behind $SIVE background: they were focused on more complex laser types used in the future. \n\nIf I had to dumb it down, Sivers was made futuristic lasers used past 2028, while simpler ones are being commercialized/bottlenecked in 2026. \n\nIn more technical terms: \n\nSivers was doing a bunch of NRE custom 8/16/32 multiwavelength laser arrays for CPO companies like Ayar, Lightmatter, Celestial and others. \n\nThey likely took too long to commercialize, some not going to mass production, many product spec changes (8x 200mW vs 16x 75mW showcased before) over time so the new CEO likely said fk it: \n\nThen just decided to apply the technology and to do mass producible 70mW/100mW/200mW lasers for hyperscalers and optical module players pluggable/NPO programs. \n\nThere's actually imminent 100mW orders, but a lot of larger capacity negotiations are being done now with hyperscalers, and optical module players now. \n\nSivers is definitely one of the more misunderstood laser companies out there, but it's still early on into the curve.",
+  "raw_text": {
+   "text": "Just nuance behind $SIVE background: they were focused on more complex laser types used in the future. \n\nIf I had to dumb it down, Sivers was made futuristic lasers used past 2028, while simpler ones are being commercialized/bottlenecked in 2026. \n\nIn more technical terms: \n\nSivers was doing a bunch of NRE custom 8/16/32 multiwavelength laser arrays for CPO companies like Ayar, Lightmatter, Celestial and others. \n\nThey likely took too long to commercialize, some not going to mass production, many product spec changes (8x 200mW vs 16x 75mW showcased before) over time so the new CEO likely said fk it: \n\nThen just decided to apply the technology and to do mass producible 70mW/100mW/200mW lasers for hyperscalers and optical module players pluggable/NPO programs. \n\nThere's actually imminent 100mW orders, but a lot of larger capacity negotiations are being done now with hyperscalers, and optical module players now. \n\nSivers is definitely one of the more misunderstood laser companies out there, but it's still early on into the curve.",
+   "display_text_range": [
+    0,
+    1042
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      19,
+      24
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "media",
+     "indices": [
+      283,
+      306
+     ],
+     "id": "2133847774185836544",
+     "display": "pic.x.com/2Uo0uvNs69",
+     "original": "https://t.co/2Uo0uvNs69",
+     "replacement": "https://x.com/aleabitoreddit/status/2133849267982778691/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071009,
+   "following": 247,
+   "likes": 18987,
+   "media_count": 2503,
+   "statuses": 8214,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 12,
+  "reposts": 20,
+  "likes": 232,
+  "bookmarks": 50,
+  "quotes": 2,
+  "embed_card": "summary_large_image",
+  "created_at": "Fri Dec 18 08:58:05 +0000 2026",
+  "created_timestamp": 1797584285,
+  "possibly_sensitive": false,
+  "views": 25451,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "insvne_",
+   "status": "2133842980683591877",
+   "url": "https://x.com/insvne_/status/2133842980683591877",
+   "profile_url": "https://x.com/insvne_"
+  },
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2133847774185836544",
+     "url": "https://pbs.twimg.com/media/HZzzPrka0AA6yUo.jpg?name=orig",
+     "width": 2273,
+     "height": 654
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2133847774185836544",
+     "url": "https://pbs.twimg.com/media/HZzzPrka0AA6yUo.jpg?name=orig",
+     "width": 2273,
+     "height": 654
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
