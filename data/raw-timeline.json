@@ -185426,5 +185426,276 @@
   },
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/BillAckman/status/2134729944316211526",
+  "id": "2134729944316211526",
+  "text": ".@elonmusk, why does @X no longer show how many views a post has received alongside reply, repost, and likes? \n\nWho, like me, would like views to come back?",
+  "raw_text": {
+   "text": ".@elonmusk, why does @X no longer show how many views a post has received alongside reply, repost, and likes? \n\nWho, like me, would like views to come back?",
+   "display_text_range": [
+    0,
+    156
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      1,
+      10
+     ],
+     "original": "elonmusk",
+     "id": "44196397"
+    },
+    {
+     "type": "mention",
+     "indices": [
+      21,
+      23
+     ],
+     "original": "X",
+     "id": "783214"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "BillAckman",
+   "url": "https://x.com/BillAckman",
+   "id": "880412538625810432",
+   "followers": 3168418,
+   "following": 1257,
+   "likes": 14571,
+   "media_count": 171,
+   "statuses": 20049,
+   "name": "Bill Ackman",
+   "description": "CEO Pershing Square, Co-trustee @PershingSqFdn",
+   "raw_description": {
+    "text": "CEO Pershing Square, Co-trustee @PershingSqFdn",
+    "facets": [
+     {
+      "type": "mention",
+      "indices": [
+       32,
+       46
+      ],
+      "original": "PershingSqFdn",
+      "id": ""
+     }
+    ]
+   },
+   "location": "New York, NY",
+   "banner_url": "",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1619837521059348481/9UeNLFmD_200x200.jpg",
+   "joined": "Thu Jun 29 13:08:01 +0000 2017",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 720,
+  "reposts": 529,
+  "likes": 13433,
+  "bookmarks": 605,
+  "quotes": 89,
+  "embed_card": "tweet",
+  "created_at": "Sun Dec 20 19:17:34 +0000 2026",
+  "created_timestamp": 1797794254,
+  "views": 2185527,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/elonmusk/status/2134748394442694681",
+  "id": "2134748394442694681",
+  "text": "@BillAckman @X You can still see them when you tap in the post. \n\nIf you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. \n\nBut my prediction is that the reduction in pixel noise in the main feed is worth it.",
+  "raw_text": {
+   "text": "@BillAckman @X You can still see them when you tap in the post. \n\nIf you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. \n\nBut my prediction is that the reduction in pixel noise in the main feed is worth it.",
+   "display_text_range": [
+    15,
+    254
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      11
+     ],
+     "original": "BillAckman",
+     "id": "880412538625810432"
+    },
+    {
+     "type": "mention",
+     "indices": [
+      12,
+      14
+     ],
+     "original": "X",
+     "id": "783214"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "elonmusk",
+   "url": "https://x.com/elonmusk",
+   "id": "44196397",
+   "followers": 239264179,
+   "following": 1431,
+   "likes": 263693,
+   "media_count": 4808,
+   "statuses": 114490,
+   "name": "Elon Musk",
+   "description": "http://Terafab.AI",
+   "raw_description": {
+    "text": "https://t.co/ZdBx5WABYx",
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       0,
+       23
+      ],
+      "original": "https://t.co/ZdBx5WABYx",
+      "replacement": "http://Terafab.AI",
+      "display": "Terafab.AI"
+     }
+    ]
+   },
+   "location": "",
+   "banner_url": "https://pbs.twimg.com/profile_banners/44196397/1774145451",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+   "joined": "Tue Jun 02 20:12:29 +0000 2009",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 4863,
+  "reposts": 1302,
+  "likes": 18590,
+  "bookmarks": 1748,
+  "quotes": 2549,
+  "embed_card": "tweet",
+  "created_at": "Sun Dec 20 20:30:53 +0000 2026",
+  "created_timestamp": 1797798653,
+  "views": 4906338,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "BillAckman",
+   "status": "2134729944316211526",
+   "url": "https://x.com/BillAckman/status/2134729944316211526",
+   "profile_url": "https://x.com/BillAckman"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2134755034089054287",
+  "id": "2134755034089054287",
+  "text": "@elonmusk @BillAckman @X I second Bill Ackman's opinion. It's nice having view counts next to posts, and the change was slightly annoying personally\n\nwhy not poll this one",
+  "raw_text": {
+   "text": "@elonmusk @BillAckman @X I second Bill Ackman's opinion. It's nice having view counts next to posts, and the change was slightly annoying personally\n\nwhy not poll this one",
+   "display_text_range": [
+    25,
+    171
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      9
+     ],
+     "original": "elonmusk",
+     "id": "44196397"
+    },
+    {
+     "type": "mention",
+     "indices": [
+      10,
+      21
+     ],
+     "original": "BillAckman",
+     "id": "880412538625810432"
+    },
+    {
+     "type": "mention",
+     "indices": [
+      22,
+      24
+     ],
+     "original": "X",
+     "id": "783214"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071415,
+   "following": 247,
+   "likes": 18995,
+   "media_count": 2503,
+   "statuses": 8215,
+   "name": "Serenity",
+   "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+   "raw_description": {
+    "text": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 10,
+  "reposts": 8,
+  "likes": 374,
+  "bookmarks": 8,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Sun Dec 20 20:57:16 +0000 2026",
+  "created_timestamp": 1797800236,
+  "views": 34131,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "elonmusk",
+   "status": "2134748394442694681",
+   "url": "https://x.com/elonmusk/status/2134748394442694681",
+   "profile_url": "https://x.com/elonmusk"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
