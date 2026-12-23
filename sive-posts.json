@@ -41304,5 +41304,207 @@
   },
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2135433279415394472",
+  "id": "2135433279415394472",
+  "text": "Idiots like you only start from peak drawdowns than when I first started talking about a name. \n\nCompanies like $SIVE can be up 210%+ YTD,  $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. \n\nBut when a name is down from it's ATH, that it's somehow wrong. \n\nA company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\".",
+  "raw_text": {
+   "text": "Idiots like you only start from peak drawdowns than when I first started talking about a name. \n\nCompanies like $SIVE can be up 210%+ YTD,  $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. \n\nBut when a name is down from it's ATH, that it's somehow wrong. \n\nA company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\".",
+   "display_text_range": [
+    0,
+    429
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      112,
+      117
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      140,
+      144
+     ],
+     "original": "IQE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      156,
+      161
+     ],
+     "original": "AXTI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      279,
+      283
+     ],
+     "original": "SOI"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071891,
+   "following": 242,
+   "likes": 19127,
+   "media_count": 2509,
+   "statuses": 8227,
+   "name": "Serenity",
+   "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 7,
+  "reposts": 2,
+  "likes": 107,
+  "bookmarks": 7,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Tue Dec 22 17:52:22 +0000 2026",
+  "created_timestamp": 1797961942,
+  "views": 10433,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "Jordanbelford88",
+   "status": "2135430283037974772",
+   "url": "https://x.com/Jordanbelford88/status/2135430283037974772",
+   "profile_url": "https://x.com/Jordanbelford88"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2135280826011291827",
+  "id": "2135280826011291827",
+  "text": "WT places an initial $5.8M purchase order for ~1 million 100mW InP lasers from $SIVE (assuming $5–7 ASP)!\n\nThe 100mW lasers are expected to go into multiple optical module manufacturers, and scale in volume over time. \n\nI really don't think markets know what's up and coming yet within this laser bottleneck... as:\n\n> projected demand expands to 4B+ annual units in 2031 (from 133M in 2025, per Trendforce) . \n\n> $SIVE, a ~$450M company, is expanding toward $1.5-$2B laser capacity revenue (~300M units of it/). \n\nand for scale, this order alone is ~85% of Siver's TTM photonics revenue, while .4% of the annual revenue capacity they're building toward. \n\nI think Sivers grows to become one of the largest multi-billion dollar merchant laser suppliers.",
+  "raw_text": {
+   "text": "WT places an initial $5.8M purchase order for ~1 million 100mW InP lasers from $SIVE (assuming $5–7 ASP)!\n\nThe 100mW lasers are expected to go into multiple optical module manufacturers, and scale in volume over time. \n\nI really don't think markets know what's up and coming yet within this laser bottleneck... as:\n\n> projected demand expands to 4B+ annual units in 2031 (from 133M in 2025, per Trendforce) . \n\n> $SIVE, a ~$450M company, is expanding toward $1.5-$2B laser capacity revenue (~300M units of it/). \n\nand for scale, this order alone is ~85% of Siver's TTM photonics revenue, while .4% of the annual revenue capacity they're building toward. \n\nI think Sivers grows to become one of the largest multi-billion dollar merchant laser suppliers.",
+   "display_text_range": [
+    0,
+    752
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      79,
+      84
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "media",
+     "indices": [
+      279,
+      302
+     ],
+     "id": "2135280412125736960",
+     "display": "pic.x.com/gY3RbCOzaP",
+     "original": "https://t.co/gY3RbCOzaP",
+     "replacement": "https://x.com/aleabitoreddit/status/2135280826011291827/photo/1"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      413,
+      418
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1071891,
+   "following": 242,
+   "likes": 19127,
+   "media_count": 2509,
+   "statuses": 8227,
+   "name": "Serenity",
+   "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 91,
+  "reposts": 97,
+  "likes": 1128,
+  "bookmarks": 190,
+  "quotes": 19,
+  "embed_card": "summary_large_image",
+  "created_at": "Tue Dec 22 07:46:35 +0000 2026",
+  "created_timestamp": 1797925595,
+  "possibly_sensitive": false,
+  "views": 182501,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2135280412125736960",
+     "url": "https://pbs.twimg.com/media/HaIKOLyasAA0aWy.jpg?name=orig",
+     "width": 1288,
+     "height": 982
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2135280412125736960",
+     "url": "https://pbs.twimg.com/media/HaIKOLyasAA0aWy.jpg?name=orig",
+     "width": 1288,
+     "height": 982
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
