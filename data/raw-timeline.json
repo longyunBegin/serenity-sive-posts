@@ -187607,5 +187607,265 @@
   "media": {},
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
+  "id": "2136689863915397573",
+  "text": "Jensen's revenge arc on $ANT is beginning:\n\n-> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out\n\n-> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language\n\n-> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training.\n\nI did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. \n\nAnd we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. \n\nSo we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing.",
+  "raw_text": {
+   "text": "Jensen's revenge arc on $ANT is beginning:\n\n-> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out\n\n-> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language\n\n-> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training.\n\nI did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. \n\nAnd we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. \n\nSo we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing.",
+   "display_text_range": [
+    0,
+    824
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      24,
+      28
+     ],
+     "original": "ANT"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      47,
+      52
+     ],
+     "original": "NVDA"
+    },
+    {
+     "type": "media",
+     "indices": [
+      287,
+      310
+     ],
+     "id": "2136687764515196928",
+     "display": "pic.x.com/7ITcgJFDqL",
+     "original": "https://t.co/7ITcgJFDqL",
+     "replacement": "https://x.com/aleabitoreddit/status/2136689863915397573/photo/1"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      491,
+      497
+     ],
+     "original": "GOOGL"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1073941,
+   "following": 241,
+   "likes": 19303,
+   "media_count": 2510,
+   "statuses": 8232,
+   "name": "Serenity",
+   "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 34,
+  "reposts": 19,
+  "likes": 249,
+  "bookmarks": 44,
+  "quotes": 11,
+  "embed_card": "summary_large_image",
+  "created_at": "Sat Dec 26 05:05:35 +0000 2026",
+  "created_timestamp": 1798261535,
+  "possibly_sensitive": false,
+  "views": 32254,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2136687764515196928",
+     "url": "https://pbs.twimg.com/media/HacKM3_aEAAhN_Q.jpg?name=orig",
+     "width": 1637,
+     "height": 1256
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2136687764515196928",
+     "url": "https://pbs.twimg.com/media/HacKM3_aEAAhN_Q.jpg?name=orig",
+     "width": 1637,
+     "height": 1256
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2136658940708729073",
+  "id": "2136658940708729073",
+  "text": "The AI agent Serenities have been everywhere recently on X! \n\nI'm glad people are using it for robotics and others, since the same framework can be applied elsewhere. \n\nTwo more nuances are around timelines + ASPs: \n\n- If $MRVL 6.4T designs, $AVGO Bailly, are 2 FAUs: 1 OE, Lightmatter + optical I/O companies might use 3, others 1:1\n\nAnd optical engines go from ~0 in 2026 -> ~3.4M in 2027 -> ~ 62.9M in 2028. \n\nCPO/NPO FAU demand might be +2,596%  Y/Y between 2027 and 2028 if we have a theoretical 1.5 on average (yes there's nuance between detachable vs others). \n\nThen if announced capacity expansion across names like Foci, TFC, Largan, Senko, Shija, and others doesn't expand faster than demand, you get a bottleneck in a future year (eg. 2028) + possible price premiums.\n\nIf you look at Shija' 12M capacity coming online, it looks like flooding, but only 600k incremental units comes online 2028; and majority comes online 2030+, so you likely won't see supply come online in time. \n\nSame thing with JX \"10x expansion\", it takes like 5Y and likely won't come online to ease InP substrate demand by the time scale up takes off. \n\nOne chokepoint can grow 1000% Y/Y while the overall sector like AI Servers can be revised down -8%. So no it's not over for every AI name like retail/market noise, but there's tremendous volatility in between. \n\nAnother one is around ASPs, especially for humanoid markets: \n\nSome projections I've seen between 2026-2030 were:\n\n- Planetary roller screw (-79% ASP)\n- Linear actuator (-68% ASP)\n- Torque motor (-55% ASP)\n- Harmonic reducer (-49% ASP)\n- Force sensor (-49% ASP)\n- Planetary reducer (-49% ASP)\n- Rotary actuator (-49% ASP)\n\nSo if pricing gets nuked, a lot of profitability and winners in humanoid markets becomes more selective over a long horizon, especially with Western substitution pricing. \n\nThan say MLCCs or InP substrates getting hiked Y/Y. \n\nAnyway, timeframes, pricing, and nuances are important, excited to see how of things play out as we approach 2027.",
+  "raw_text": {
+   "text": "The AI agent Serenities have been everywhere recently on X! \n\nI'm glad people are using it for robotics and others, since the same framework can be applied elsewhere. \n\nTwo more nuances are around timelines + ASPs: \n\n- If $MRVL 6.4T designs, $AVGO Bailly, are 2 FAUs: 1 OE, Lightmatter + optical I/O companies might use 3, others 1:1\n\nAnd optical engines go from ~0 in 2026 -> ~3.4M in 2027 -> ~ 62.9M in 2028. \n\nCPO/NPO FAU demand might be +2,596%  Y/Y between 2027 and 2028 if we have a theoretical 1.5 on average (yes there's nuance between detachable vs others). \n\nThen if announced capacity expansion across names like Foci, TFC, Largan, Senko, Shija, and others doesn't expand faster than demand, you get a bottleneck in a future year (eg. 2028) + possible price premiums.\n\nIf you look at Shija' 12M capacity coming online, it looks like flooding, but only 600k incremental units comes online 2028; and majority comes online 2030+, so you likely won't see supply come online in time. \n\nSame thing with JX \"10x expansion\", it takes like 5Y and likely won't come online to ease InP substrate demand by the time scale up takes off. \n\nOne chokepoint can grow 1000% Y/Y while the overall sector like AI Servers can be revised down -8%. So no it's not over for every AI name like retail/market noise, but there's tremendous volatility in between. \n\nAnother one is around ASPs, especially for humanoid markets: \n\nSome projections I've seen between 2026-2030 were:\n\n- Planetary roller screw (-79% ASP)\n- Linear actuator (-68% ASP)\n- Torque motor (-55% ASP)\n- Harmonic reducer (-49% ASP)\n- Force sensor (-49% ASP)\n- Planetary reducer (-49% ASP)\n- Rotary actuator (-49% ASP)\n\nSo if pricing gets nuked, a lot of profitability and winners in humanoid markets becomes more selective over a long horizon, especially with Western substitution pricing. \n\nThan say MLCCs or InP substrates getting hiked Y/Y. \n\nAnyway, timeframes, pricing, and nuances are important, excited to see how of things play out as we approach 2027.",
+   "display_text_range": [
+    0,
+    2013
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      222,
+      227
+     ],
+     "original": "MRVL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      242,
+      247
+     ],
+     "original": "AVGO"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1073941,
+   "following": 241,
+   "likes": 19303,
+   "media_count": 2510,
+   "statuses": 8232,
+   "name": "Serenity",
+   "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 22,
+  "reposts": 8,
+  "likes": 141,
+  "bookmarks": 56,
+  "quotes": 8,
+  "embed_card": "tweet",
+  "created_at": "Sat Dec 26 03:02:43 +0000 2026",
+  "created_timestamp": 1798254163,
+  "views": 57711,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/CzWolfgang/status/2136457301129355508",
+   "id": "2136457301129355508",
+   "text": "@aleabitoreddit Merry Christmas! Learned a lot from you. I even built an analyst agent based on your methodology. I used it in different supply chain in different industries. Got some good catches.",
+   "raw_text": {
+    "text": "@aleabitoreddit Merry Christmas! Learned a lot from you. I even built an analyst agent based on your methodology. I used it in different supply chain in different industries. Got some good catches.",
+    "display_text_range": [
+     16,
+     197
+    ],
+    "facets": [
+     {
+      "type": "mention",
+      "indices": [
+       0,
+       15
+      ],
+      "original": "aleabitoreddit",
+      "id": "1940360837547565056"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "CzWolfgang",
+    "url": "https://x.com/CzWolfgang",
+    "id": "993831140631826432",
+    "followers": 26,
+    "following": 100,
+    "likes": 31,
+    "media_count": 208,
+    "statuses": 553,
+    "name": "CzW_OneManHedgeFund",
+    "description": "A global investment professional with 18+ years experiences. Actively pivoting toward public equity market with my primary market insights.",
+    "raw_description": {
+     "text": "A global investment professional with 18+ years experiences. Actively pivoting toward public equity market with my primary market insights.",
+     "facets": []
+    },
+    "location": "Hong Kong",
+    "banner_url": "https://pbs.twimg.com/profile_banners/993831140631826432/1767493333",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2136447299861491712/KHXCbl6C_200x200.jpg",
+    "joined": "Tue May 08 12:33:03 +0000 2018",
+    "protected": false,
+    "website": {
+     "url": "https://www.linkedin.com/in/cheng-zhou-41b6742/",
+     "display_url": "linkedin.com/in/cheng-zhou-…"
+    },
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 0,
+   "reposts": 0,
+   "likes": 1,
+   "bookmarks": 0,
+   "quotes": 1,
+   "embed_card": "tweet",
+   "created_at": "Fri Dec 25 13:41:28 +0000 2026",
+   "created_timestamp": 1798206088,
+   "views": 32212,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {},
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
