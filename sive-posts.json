@@ -41506,5 +41506,449 @@
   },
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2136921672200679919",
+  "id": "2136921672200679919",
+  "text": "Cambridge filing on CW lasers this week, for merchant CW laser read through ( $SIVE, Furukawa, and co.): \n\n- \"CW laser chips are currently in short supply, with overall demand exceeding supply.\" \n\n- \"Given the current shortage of laser chips, commercial procurement agreements alone make it difficult to secure stable production capacity over the long term\"\n\n- 3 of its 4 CW laser suppliers had supply limitations.\n\n- Insufficient laser availability could delay deliveries of over 10 million optical module\n\nFor their 4 suppliers: \n\n1. Supplier A: Overseas supplier expanding too slowly, losing share \n2. Supplier B: Deliveries declining since Q3 2026, no guaranteed 2027 supply\n3. Supplier C: Insufficient allocation to cover its entire 2027 requirements\n4. Suzhou Dingxin: Largest supplier, receiving strategic investment to secure priority allocation\n\nI'm guessing Landmark for A, Yuanjie for B, Nanjing Casela for C (this is speculation). Since unofficial investor meeting notes said: \"Our two primary suppliers are Yuanjie Technology and Taiwan's LandMark Optoelectronics.\"\n\nOrders primarily focused on 70mW and 100mW lasers.\n\nIn regards to Chinese laser landscape: \"Only a limited number of domestic manufacturers are capable of consistently delivering CW laser chips in large volumes, and even fewer have passed qualification.\"\n\nAnother disclosure showed CW DFB gross margins reaching around 62% (Suzhou Dingxin's Jan-August margins).\n\nCIG also disclosed: North American cloud customers evaluate module manufacturers based on whether they have secured sufficient laser supply.\n\nHeavily bullish read through on merchant CW laser players, especially if sufficient laser capacity is required to win hyperscalers... \n\nand finding availability is difficult (explaining why they proposed a 20% stake in Suzhou Dingxin to secure allocations). \n\nThere's additional incentives to accelerate the qualification + supply procurement from more merchant laser players. \n\nSource: CIG Shanghai disclosure, Shanghai Stock Exchange",
+  "raw_text": {
+   "text": "Cambridge filing on CW lasers this week, for merchant CW laser read through ( $SIVE, Furukawa, and co.): \n\n- \"CW laser chips are currently in short supply, with overall demand exceeding supply.\" \n\n- \"Given the current shortage of laser chips, commercial procurement agreements alone make it difficult to secure stable production capacity over the long term\"\n\n- 3 of its 4 CW laser suppliers had supply limitations.\n\n- Insufficient laser availability could delay deliveries of over 10 million optical module\n\nFor their 4 suppliers: \n\n1. Supplier A: Overseas supplier expanding too slowly, losing share \n2. Supplier B: Deliveries declining since Q3 2026, no guaranteed 2027 supply\n3. Supplier C: Insufficient allocation to cover its entire 2027 requirements\n4. Suzhou Dingxin: Largest supplier, receiving strategic investment to secure priority allocation\n\nI'm guessing Landmark for A, Yuanjie for B, Nanjing Casela for C (this is speculation). Since unofficial investor meeting notes said: \"Our two primary suppliers are Yuanjie Technology and Taiwan's LandMark Optoelectronics.\"\n\nOrders primarily focused on 70mW and 100mW lasers.\n\nIn regards to Chinese laser landscape: \"Only a limited number of domestic manufacturers are capable of consistently delivering CW laser chips in large volumes, and even fewer have passed qualification.\"\n\nAnother disclosure showed CW DFB gross margins reaching around 62% (Suzhou Dingxin's Jan-August margins).\n\nCIG also disclosed: North American cloud customers evaluate module manufacturers based on whether they have secured sufficient laser supply.\n\nHeavily bullish read through on merchant CW laser players, especially if sufficient laser capacity is required to win hyperscalers... \n\nand finding availability is difficult (explaining why they proposed a 20% stake in Suzhou Dingxin to secure allocations). \n\nThere's additional incentives to accelerate the qualification + supply procurement from more merchant laser players. \n\nSource: CIG Shanghai disclosure, Shanghai Stock Exchange",
+   "display_text_range": [
+    0,
+    2020
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      78,
+      83
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "media",
+     "indices": [
+      277,
+      300
+     ],
+     "id": "2136914793286303744",
+     "display": "pic.x.com/H87PwUomhV",
+     "original": "https://t.co/H87PwUomhV",
+     "replacement": "https://x.com/aleabitoreddit/status/2136921672200679919/photo/1"
+    },
+    {
+     "type": "media",
+     "indices": [
+      277,
+      300
+     ],
+     "id": "2136916471595016193",
+     "display": "pic.x.com/H87PwUomhV",
+     "original": "https://t.co/H87PwUomhV",
+     "replacement": "https://x.com/aleabitoreddit/status/2136921672200679919/photo/2"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074214,
+   "following": 242,
+   "likes": 19340,
+   "media_count": 2518,
+   "statuses": 8240,
+   "name": "Serenity",
+   "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 38,
+  "reposts": 40,
+  "likes": 387,
+  "bookmarks": 143,
+  "quotes": 9,
+  "embed_card": "summary_large_image",
+  "created_at": "Sat Dec 26 20:26:43 +0000 2026",
+  "created_timestamp": 1798316803,
+  "possibly_sensitive": false,
+  "views": 118737,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2136914793286303744",
+     "url": "https://pbs.twimg.com/media/HafYrsEbgAA1tSY.png?name=orig",
+     "width": 1604,
+     "height": 1485
+    },
+    {
+     "type": "photo",
+     "id": "2136916471595016193",
+     "url": "https://pbs.twimg.com/media/HafaNYQaIAEJUau.jpg?name=orig",
+     "width": 1505,
+     "height": 1152
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2136914793286303744",
+     "url": "https://pbs.twimg.com/media/HafYrsEbgAA1tSY.png?name=orig",
+     "width": 1604,
+     "height": 1485
+    },
+    {
+     "type": "photo",
+     "id": "2136916471595016193",
+     "url": "https://pbs.twimg.com/media/HafaNYQaIAEJUau.jpg?name=orig",
+     "width": 1505,
+     "height": 1152
+    }
+   ],
+   "mosaic": {
+    "type": "mosaic_photo",
+    "formats": {
+     "jpeg": "https://mosaic.fxtwitter.com/jpeg/2136921672200679919/HafYrsEbgAA1tSY/HafaNYQaIAEJUau",
+     "webp": "https://mosaic.fxtwitter.com/webp/2136921672200679919/HafYrsEbgAA1tSY/HafaNYQaIAEJUau"
+    }
+   }
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2133840917153079801",
+   "id": "2133840917153079801",
+   "text": "It's actually unholy: CW lasers in photonics has by far one of the most insane demand growth curves I've ever seen.\n\nNot only do you go from 133M lasers -> 4.071B CW laser demand in the span of just 6 years from Trendforce projections..\n\nThe more interesting nuance behind this parabolic growth is:\n\n1. Increasing blended ASPs ($3 -> $5 -> $25 -> $50+), as you go from 70mW -> 100mW -> 200mW -> 400mW+. \n\n2. TAM expansion everywhere you go (ELS = 2.5x revenue content), (EML = more revenue opportunity), (Pluggables = more revenue opportunity). \n\n3. Margin expansion everywhere you go (each time you vertically integrate, whether it's epiwafers, substrates, assembly, components, etc) or improving yields/utilization. \n\nWhile in other industries, like actuators for robotics (very compelling): you might get a similar growth curve, but rapidly declining selling prices in aggregate to get a $5K-$15K mass production humanoid.   \n\nLot of people move to other industries like biotech or cybersecurity when prices drop; but if you look at the series of acquisitions + TAM expansion from $MRVL, $STM, $COHR. \n\nAnd all the new hyperscaler LTAs getting signed left and right just this month alone. \n\nLaser companies become the most absurdly interesting pocket in AI that markets don't fully understand yet.",
+   "raw_text": {
+    "text": "It's actually unholy: CW lasers in photonics has by far one of the most insane demand growth curves I've ever seen.\n\nNot only do you go from 133M lasers -> 4.071B CW laser demand in the span of just 6 years from Trendforce projections..\n\nThe more interesting nuance behind this parabolic growth is:\n\n1. Increasing blended ASPs ($3 -> $5 -> $25 -> $50+), as you go from 70mW -> 100mW -> 200mW -> 400mW+. \n\n2. TAM expansion everywhere you go (ELS = 2.5x revenue content), (EML = more revenue opportunity), (Pluggables = more revenue opportunity). \n\n3. Margin expansion everywhere you go (each time you vertically integrate, whether it's epiwafers, substrates, assembly, components, etc) or improving yields/utilization. \n\nWhile in other industries, like actuators for robotics (very compelling): you might get a similar growth curve, but rapidly declining selling prices in aggregate to get a $5K-$15K mass production humanoid.   \n\nLot of people move to other industries like biotech or cybersecurity when prices drop; but if you look at the series of acquisitions + TAM expansion from $MRVL, $STM, $COHR. \n\nAnd all the new hyperscaler LTAs getting signed left and right just this month alone. \n\nLaser companies become the most absurdly interesting pocket in AI that markets don't fully understand yet.",
+    "display_text_range": [
+     0,
+     1300
+    ],
+    "facets": [
+     {
+      "type": "media",
+      "indices": [
+       281,
+       304
+      ],
+      "id": "2133834931176706048",
+      "display": "pic.x.com/FLMGQGrF0K",
+      "original": "https://t.co/FLMGQGrF0K",
+      "replacement": "https://x.com/aleabitoreddit/status/2133840917153079801/photo/1"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       1084,
+       1089
+      ],
+      "original": "MRVL"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       1091,
+       1095
+      ],
+      "original": "STM"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       1097,
+       1102
+      ],
+      "original": "COHR"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1074214,
+    "following": 242,
+    "likes": 19340,
+    "media_count": 2518,
+    "statuses": 8240,
+    "name": "Serenity",
+    "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "raw_description": {
+     "text": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 117,
+   "reposts": 154,
+   "likes": 1683,
+   "bookmarks": 948,
+   "quotes": 44,
+   "embed_card": "summary_large_image",
+   "created_at": "Fri Dec 18 08:24:54 +0000 2026",
+   "created_timestamp": 1797582294,
+   "possibly_sensitive": false,
+   "views": 465923,
+   "is_note_tweet": true,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2133834931176706048",
+      "url": "https://pbs.twimg.com/media/HZznkHobkAAXF6M.jpg?name=orig",
+      "width": 2160,
+      "height": 994
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2133834931176706048",
+      "url": "https://pbs.twimg.com/media/HZznkHobkAAXF6M.jpg?name=orig",
+      "width": 2160,
+      "height": 994
+     }
+    ]
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/baseBullBear/status/2136922902670762459",
+  "id": "2136922902670762459",
+  "text": "@aleabitoreddit Hey Seren :)\n\nI was just doing my own research and was wondering, is Sivers at risk of running a bit late to the party?\n\nMostly considering the 100W lasers, lesser risk for NPOs but still a worry?\n\nThanks if you do reply!",
+  "raw_text": {
+   "text": "@aleabitoreddit Hey Seren :)\n\nI was just doing my own research and was wondering, is Sivers at risk of running a bit late to the party?\n\nMostly considering the 100W lasers, lesser risk for NPOs but still a worry?\n\nThanks if you do reply!",
+   "display_text_range": [
+    16,
+    237
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "baseBullBear",
+   "url": "https://x.com/baseBullBear",
+   "id": "1814704103815008256",
+   "followers": 725,
+   "following": 11,
+   "likes": 2051,
+   "media_count": 94,
+   "statuses": 495,
+   "name": "BaseBullBear",
+   "description": "AI/semis growth calls: base, bull, bear, not vibes. TA + primary-source fundamentals. NFA. DYOR.\n\nBest Advice: Don't trade the pattern, trade the confirmation",
+   "raw_description": {
+    "text": "AI/semis growth calls: base, bull, bear, not vibes. TA + primary-source fundamentals. NFA. DYOR.\n\nBest Advice: Don't trade the pattern, trade the confirmation",
+    "facets": []
+   },
+   "location": "",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1814704103815008256/1786799870",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2088662185832767488/XobKjjT0_200x200.jpg",
+   "joined": "Sat Jul 20 16:49:23 +0000 2024",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": false,
+    "verified_at": null,
+    "type": null
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 4,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Sat Dec 26 20:31:36 +0000 2026",
+  "created_timestamp": 1798317096,
+  "views": 4980,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2136921672200679919",
+   "url": "https://x.com/aleabitoreddit/status/2136921672200679919",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2136927111269273901",
+  "id": "2136927111269273901",
+  "text": "This was from the president of $STM on Chinese laser competition:\n\n\"When it comes to optical connectivity, I think to be able to secure Western sources is priority one, two, and three combined.\" for Western hyperscalers. \n\n$SIVE is probably one of the most valuable sources for Western laser sourcing (given limited options), and has capacity now (and is in discussions with a hyperscaler for 100mW supply)\n\nAs you mentioned they're focusing on 70mW, 100mW (mirroring the laser demand range above).\n\nBut also have 200mW (sampling), 8/16/32 wavelength laser arrays, likely DFB + SOA for 400mW+ + other ranges, so blended ASPs go up if they do higher ranges. \n\n$COHR in their call said they expect laser constraints to through 2028, despite capacity expansions. \n\n$SIVE also said \"Supply is tight well into 2028 or even beyond.\"\n\nIf I remember some other Chinese laser filings they expected 100mW was going to be tight through 2028 (where they expect prices/supply to ease in 2029 for this specific range)\n\nWhile I'm sure higher ranges might be tight into 2030.   \n\nSo if we look at the overall demand curve, it just goes parabolic into 2030+, so entering volume at H2 2027 is on time still.",
+  "raw_text": {
+   "text": "This was from the president of $STM on Chinese laser competition:\n\n\"When it comes to optical connectivity, I think to be able to secure Western sources is priority one, two, and three combined.\" for Western hyperscalers. \n\n$SIVE is probably one of the most valuable sources for Western laser sourcing (given limited options), and has capacity now (and is in discussions with a hyperscaler for 100mW supply)\n\nAs you mentioned they're focusing on 70mW, 100mW (mirroring the laser demand range above).\n\nBut also have 200mW (sampling), 8/16/32 wavelength laser arrays, likely DFB + SOA for 400mW+ + other ranges, so blended ASPs go up if they do higher ranges. \n\n$COHR in their call said they expect laser constraints to through 2028, despite capacity expansions. \n\n$SIVE also said \"Supply is tight well into 2028 or even beyond.\"\n\nIf I remember some other Chinese laser filings they expected 100mW was going to be tight through 2028 (where they expect prices/supply to ease in 2029 for this specific range)\n\nWhile I'm sure higher ranges might be tight into 2030.   \n\nSo if we look at the overall demand curve, it just goes parabolic into 2030+, so entering volume at H2 2027 is on time still.",
+   "display_text_range": [
+    0,
+    1189
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      31,
+      35
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      223,
+      228
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "media",
+     "indices": [
+      292,
+      315
+     ],
+     "id": "2136924682389696512",
+     "display": "pic.x.com/3yJaDbjPLF",
+     "original": "https://t.co/3yJaDbjPLF",
+     "replacement": "https://x.com/aleabitoreddit/status/2136927111269273901/photo/1"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      659,
+      664
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      762,
+      767
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074214,
+   "following": 242,
+   "likes": 19340,
+   "media_count": 2518,
+   "statuses": 8240,
+   "name": "Serenity",
+   "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 7,
+  "reposts": 8,
+  "likes": 101,
+  "bookmarks": 17,
+  "quotes": 6,
+  "embed_card": "summary_large_image",
+  "created_at": "Sat Dec 26 20:48:20 +0000 2026",
+  "created_timestamp": 1798318100,
+  "possibly_sensitive": false,
+  "views": 14305,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "baseBullBear",
+   "status": "2136922902670762459",
+   "url": "https://x.com/baseBullBear/status/2136922902670762459",
+   "profile_url": "https://x.com/baseBullBear"
+  },
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2136924682389696512",
+     "url": "https://pbs.twimg.com/media/HafhrT2aMAAbNXE.jpg?name=orig",
+     "width": 1908,
+     "height": 762
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2136924682389696512",
+     "url": "https://pbs.twimg.com/media/HafhrT2aMAAbNXE.jpg?name=orig",
+     "width": 1908,
+     "height": 762
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
