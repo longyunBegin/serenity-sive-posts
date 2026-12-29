@@ -15,7 +15,7 @@ Serenity is an independent semiconductor supply-chain researcher on X. Her SIVE 
 ## Coverage
 
 <!-- COVERAGE:START -->
-286 posts, 2026-03-18 → 2026-12-26 (UTC). Last updated 2026-12-28.
+286 posts, 2026-03-18 → 2026-12-26 (UTC). Last updated 2026-12-29.
 
 | Month | Posts |
 |-------|------:|
