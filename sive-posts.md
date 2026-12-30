@@ -1,6 +1,102 @@
 # Serenity (@aleabitoreddit) 关于 SIVE 的帖子
 
-共 286 条（从拉取的 1694 条时间线帖子中筛出），最新在前。
+共 289 条（从拉取的 1705 条时间线帖子中筛出），最新在前。
+
+## Tue Dec 29 16:03:23 +0000 2026 · 回复 @halldj00
+链接：https://x.com/aleabitoreddit/status/2137942568013074784
+点赞 123 · 转发 9 · 回复 8 · 浏览 13387
+
+@halldj00 Probably $SIVE then $COHR then $TSEM as the three. 
+
+Honorable mentions to $AXTI, $SOI, $IQE, Win Semi and the optical supply chains I've posted research on. 
+
+I think markets really misunderestand the parabolic growth curve for photonics relative to AI server shipments.
+
+---
+
+## Tue Dec 29 15:30:26 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2137934273386860871
+点赞 926 · 转发 72 · 回复 86 · 浏览 175820
+
+引用 @investdurr：Had Gemini Neon run 1,000,000 simulations on the 10-year AI optical & photonic market from 2026 to 2036.
+
+The #1 Asymmetric Return Multiple was $SIVE in 31% of paths.
+
+$SIVE and Ayar are my favorite public-private optical pair over a longer timeframe as well. 
+
+I think Western CW DFB laser + optical I/O companies will be a major theme for 2027. 
+
+As for a certain public laser company with a -80% drawdown past 6 months, my thesis involves a:
+
+1. $440m MC laser company
+2. $1.5B-$2B illustrative annual revenue annual revenue (off 100mW lasers blended) from their expansion plan
+3. Internal laser expansion funded by institutions at 57 SEK, price is somehow 13 SEK now after optical/AI selloff.
+4. Multi-year bottleneck visibility (4B+ CW laser demand projections into 2031, Sivers comes online with ~300M)
+5. Going through validation/evaluation/qualification cycle with hyperscaler + their supply chain, T1 optical module player, $JBL, 6-9 optical module players. 
+6. Distribution through WT (massive player); $GFS reference laser design, CPO upside in 2028 from Ayar, O-NET, $POET, Seminex and other players.
+7. Hyperscalers + optical module players are actively trying to secure lower range CW laser capacity left and right (see Amazon, Cambridge recently), with CIG flagging shortages in merchant players. 
+8. $STM flags Western laser sourcing as #1, #2, #3 priority for hyperscalers. 
+9. Now has 100mW laser purchase orders, so start of laser ramp. 
+10. Significant capacity allocation discussions underway (with Hyperscaler and T1 optical module player). 
+
+It's a qualification game, and industry bottlenecks increase those odds immensely. 
+
+So pretty asymmetrical setup to me personally entering 2027, as CW lasers demand go from 133M lasers -> 4.071B CW unit demand into 2031. 
+
+Even at 50% utilization, that translates to ~$750M-$1B in annual laser revenue. 
+
+If they can demonstrate scale toward those volumes, a multibillion-dollar valuation becomes plausible to me, even in a bad macro climate (and we'll see after that). 
+
+NFA but this personally feels like $AAOI in 2025 in terms of the large capability ambitions vs. demand... before whopping revenue guidance in 2026. 
+
+But this time around, without the serial ATM usage weighing down on valuations (Sivers CEO heavily putting in his own capital buying shares).
+
+$SIVE is my favorite optical long for 2027, and excited to see how this plays out.
+
+---
+
+## Mon Dec 28 16:30:32 +0000 2026 · 原创/转发
+链接：https://x.com/aleabitoreddit/status/2137587009795621143
+点赞 1195 · 转发 101 · 回复 95 · 浏览 341693
+
+Soo, while Trump is busy airstriking Cuba... optical demand from $COHR to $LITE continues to look like the early midst of a supercycle, with:
+
+- 800G optical transceiver ASPs hiked: +10%
+- 1.6T ASPs hiked: +25% to 30%
+
+from some module manufactures (source: Shanghai Securities News). 
+
+Those hikes are pretty big... especially when everyone's modeling in transceiver prices dropping over time. 
+
+$MRVL and $AVGO DSPs were cited a current bottlenecks (Marvell 60–70% share, Broadcom 20-30% for high-end DSP markets). 
+
+For DSP shortages, $AAOI  gave some clarity and that DSP bottlenecks would resolve dramatically Q1-Q2 next year. 
+
+Stating "customer willingness to qualify additional suppliers" + that there would be more DSPs suppliers outside of the 2 currently.  
+
+Upstream laser shortages like Furukawa, $SIVE appear to be the most structurally durable multi-year bottleneck here; Cambridge this week cited 3/4 laser vendors insufficient laser availability.
+
+And then the urgent need to take equity state in new laser companies to prevent optical module delivery delays for 2027, 2028, 2029, etc. 
+
+Just educational for 6 major components:
+- DSP
+- Driver
+- TIA 
+- PD (Photodetector)
+- Lasers/modulators (I like lasers the most)
+- MCU/PMIC: Microcontrollers and power management integrated circuits
+
+- "Due to component shortages, manufacturers have had to prioritize deliveries to major customers. This has affected distribution channels, driving up prices for urgent orders.
+
+Additional empahsis on this statement:
+
+"Despite some cloud service providers revising their capital expenditure forecasts downward, demand for optical transceivers continues to grow"
+
+I'm sure EOY tax harvesting dynamics + indiscriminate thematic selloff influences things a bit more 
+
+But I wonder when markets will realize optical demand looks parabolic in the face of overall AI capex projections moderating.
+
+---
 
 ## Sat Dec 26 20:48:20 +0000 2026 · 回复 @baseBullBear
 链接：https://x.com/aleabitoreddit/status/2136927111269273901

@@ -189482,5 +189482,1394 @@
   },
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2137934273386860871",
+  "id": "2137934273386860871",
+  "text": "$SIVE and Ayar are my favorite public-private optical pair over a longer timeframe as well. \n\nI think Western CW DFB laser + optical I/O companies will be a major theme for 2027. \n\nAs for a certain public laser company with a -80% drawdown past 6 months, my thesis involves a:\n\n1. $440m MC laser company\n2. $1.5B-$2B illustrative annual revenue annual revenue (off 100mW lasers blended) from their expansion plan\n3. Internal laser expansion funded by institutions at 57 SEK, price is somehow 13 SEK now after optical/AI selloff.\n4. Multi-year bottleneck visibility (4B+ CW laser demand projections into 2031, Sivers comes online with ~300M)\n5. Going through validation/evaluation/qualification cycle with hyperscaler + their supply chain, T1 optical module player, $JBL, 6-9 optical module players. \n6. Distribution through WT (massive player); $GFS reference laser design, CPO upside in 2028 from Ayar, O-NET, $POET, Seminex and other players.\n7. Hyperscalers + optical module players are actively trying to secure lower range CW laser capacity left and right (see Amazon, Cambridge recently), with CIG flagging shortages in merchant players. \n8. $STM flags Western laser sourcing as #1, #2, #3 priority for hyperscalers. \n9. Now has 100mW laser purchase orders, so start of laser ramp. \n10. Significant capacity allocation discussions underway (with Hyperscaler and T1 optical module player). \n\nIt's a qualification game, and industry bottlenecks increase those odds immensely. \n\nSo pretty asymmetrical setup to me personally entering 2027, as CW lasers demand go from 133M lasers -> 4.071B CW unit demand into 2031. \n\nEven at 50% utilization, that translates to ~$750M-$1B in annual laser revenue. \n\nIf they can demonstrate scale toward those volumes, a multibillion-dollar valuation becomes plausible to me, even in a bad macro climate (and we'll see after that). \n\nNFA but this personally feels like $AAOI in 2025 in terms of the large capability ambitions vs. demand... before whopping revenue guidance in 2026. \n\nBut this time around, without the serial ATM usage weighing down on valuations (Sivers CEO heavily putting in his own capital buying shares).\n\n$SIVE is my favorite optical long for 2027, and excited to see how this plays out.",
+  "raw_text": {
+   "text": "$SIVE and Ayar are my favorite public-private optical pair over a longer timeframe as well. \n\nI think Western CW DFB laser + optical I/O companies will be a major theme for 2027. \n\nAs for a certain public laser company with a -80% drawdown past 6 months, my thesis involves a:\n\n1. $440m MC laser company\n2. $1.5B-$2B illustrative annual revenue annual revenue (off 100mW lasers blended) from their expansion plan\n3. Internal laser expansion funded by institutions at 57 SEK, price is somehow 13 SEK now after optical/AI selloff.\n4. Multi-year bottleneck visibility (4B+ CW laser demand projections into 2031, Sivers comes online with ~300M)\n5. Going through validation/evaluation/qualification cycle with hyperscaler + their supply chain, T1 optical module player, $JBL, 6-9 optical module players. \n6. Distribution through WT (massive player); $GFS reference laser design, CPO upside in 2028 from Ayar, O-NET, $POET, Seminex and other players.\n7. Hyperscalers + optical module players are actively trying to secure lower range CW laser capacity left and right (see Amazon, Cambridge recently), with CIG flagging shortages in merchant players. \n8. $STM flags Western laser sourcing as #1, #2, #3 priority for hyperscalers. \n9. Now has 100mW laser purchase orders, so start of laser ramp. \n10. Significant capacity allocation discussions underway (with Hyperscaler and T1 optical module player). \n\nIt's a qualification game, and industry bottlenecks increase those odds immensely. \n\nSo pretty asymmetrical setup to me personally entering 2027, as CW lasers demand go from 133M lasers -> 4.071B CW unit demand into 2031. \n\nEven at 50% utilization, that translates to ~$750M-$1B in annual laser revenue. \n\nIf they can demonstrate scale toward those volumes, a multibillion-dollar valuation becomes plausible to me, even in a bad macro climate (and we'll see after that). \n\nNFA but this personally feels like $AAOI in 2025 in terms of the large capability ambitions vs. demand... before whopping revenue guidance in 2026. \n\nBut this time around, without the serial ATM usage weighing down on valuations (Sivers CEO heavily putting in his own capital buying shares).\n\n$SIVE is my favorite optical long for 2027, and excited to see how this plays out.",
+   "display_text_range": [
+    0,
+    2245
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      0,
+      5
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "media",
+     "indices": [
+      281,
+      304
+     ],
+     "id": "2137925801257623552",
+     "display": "pic.x.com/YzcxB0lACc",
+     "original": "https://t.co/YzcxB0lACc",
+     "replacement": "https://x.com/aleabitoreddit/status/2137934273386860871/photo/1"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      765,
+      769
+     ],
+     "original": "JBL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      845,
+      849
+     ],
+     "original": "GFS"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      911,
+      916
+     ],
+     "original": "POET"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1148,
+      1152
+     ],
+     "original": "STM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1905,
+      1910
+     ],
+     "original": "AAOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      2163,
+      2168
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074901,
+   "following": 238,
+   "likes": 19377,
+   "media_count": 2522,
+   "statuses": 8249,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 86,
+  "reposts": 72,
+  "likes": 926,
+  "bookmarks": 312,
+  "quotes": 26,
+  "embed_card": "summary_large_image",
+  "created_at": "Tue Dec 29 15:30:26 +0000 2026",
+  "created_timestamp": 1798558226,
+  "possibly_sensitive": false,
+  "views": 175820,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2137925801257623552",
+     "url": "https://pbs.twimg.com/media/HatwMGQaYAAptOv.jpg?name=orig",
+     "width": 1825,
+     "height": 1201
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2137925801257623552",
+     "url": "https://pbs.twimg.com/media/HatwMGQaYAAptOv.jpg?name=orig",
+     "width": 1825,
+     "height": 1201
+    }
+   ]
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/investdurr/status/2137715816485495068",
+   "id": "2137715816485495068",
+   "text": "Had Gemini Neon run 1,000,000 simulations on the 10-year AI optical & photonic market from 2026 to 2036.\n\nThe #1 Asymmetric Return Multiple was $SIVE in 31% of paths.",
+   "raw_text": {
+    "text": "Had Gemini Neon run 1,000,000 simulations on the 10-year AI optical &amp; photonic market from 2026 to 2036.\n\nThe #1 Asymmetric Return Multiple was $SIVE in 31% of paths. https://t.co/LjqAqiJuHq",
+    "display_text_range": [
+     0,
+     170
+    ],
+    "facets": [
+     {
+      "type": "symbol",
+      "indices": [
+       148,
+       153
+      ],
+      "original": "SIVE"
+     },
+     {
+      "type": "media",
+      "indices": [
+       171,
+       194
+      ],
+      "id": "2137715581721731072",
+      "display": "pic.x.com/LjqAqiJuHq",
+      "original": "https://t.co/LjqAqiJuHq",
+      "replacement": "https://x.com/investdurr/status/2137715816485495068/photo/1"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "investdurr",
+    "url": "https://x.com/investdurr",
+    "id": "1721668428711235584",
+    "followers": 697,
+    "following": 482,
+    "likes": 7438,
+    "media_count": 2822,
+    "statuses": 20419,
+    "name": "investdurr",
+    "description": "Investor in Space, Optics/Photonics, and Neocloud Stocks | Daily Research & Market Thoughts. 🛰️\n\n“Dumb money is only dumb when it listens to the smart money.”",
+    "raw_description": {
+     "text": "Investor in Space, Optics/Photonics, and Neocloud Stocks | Daily Research & Market Thoughts. 🛰️\n\n“Dumb money is only dumb when it listens to the smart money.”",
+     "facets": []
+    },
+    "location": "United States",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1721668428711235584/1791401946",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2138103743790878721/6MBpaXrN_200x200.jpg",
+    "joined": "Mon Nov 06 23:18:45 +0000 2023",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 3,
+   "reposts": 13,
+   "likes": 100,
+   "bookmarks": 41,
+   "quotes": 3,
+   "embed_card": "summary_large_image",
+   "created_at": "Tue Dec 29 01:02:22 +0000 2026",
+   "created_timestamp": 1798506142,
+   "possibly_sensitive": false,
+   "views": 115397,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2137715581721731072",
+      "url": "https://pbs.twimg.com/media/Haqw_tdXYAAVBy5.png?name=orig",
+      "width": 738,
+      "height": 550
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2137715581721731072",
+      "url": "https://pbs.twimg.com/media/Haqw_tdXYAAVBy5.png?name=orig",
+      "width": 738,
+      "height": 550
+     }
+    ]
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/halldj00/status/2137940486535184450",
+  "id": "2137940486535184450",
+  "text": "@aleabitoreddit What would currently be your second favourite public optical company Serenity?",
+  "raw_text": {
+   "text": "@aleabitoreddit What would currently be your second favourite public optical company Serenity?",
+   "display_text_range": [
+    16,
+    94
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "halldj00",
+   "url": "https://x.com/halldj00",
+   "id": "314335333",
+   "followers": 52,
+   "following": 52,
+   "likes": 2495,
+   "media_count": 18,
+   "statuses": 1121,
+   "name": "David Hall",
+   "description": "",
+   "raw_description": {
+    "text": "",
+    "facets": []
+   },
+   "location": "",
+   "banner_url": "",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1925762008126746624/ROehlBpj_200x200.jpg",
+   "joined": "Fri Jun 10 02:47:23 +0000 2011",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": false,
+    "verified_at": null,
+    "type": null
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 5,
+  "bookmarks": 0,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Tue Dec 29 15:55:07 +0000 2026",
+  "created_timestamp": 1798559707,
+  "views": 5858,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2137934273386860871",
+   "url": "https://x.com/aleabitoreddit/status/2137934273386860871",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2137942568013074784",
+  "id": "2137942568013074784",
+  "text": "@halldj00 Probably $SIVE then $COHR then $TSEM as the three. \n\nHonorable mentions to $AXTI, $SOI, $IQE, Win Semi and the optical supply chains I've posted research on. \n\nI think markets really misunderestand the parabolic growth curve for photonics relative to AI server shipments.",
+  "raw_text": {
+   "text": "@halldj00 Probably $SIVE then $COHR then $TSEM as the three. \n\nHonorable mentions to $AXTI, $SOI, $IQE, Win Semi and the optical supply chains I've posted research on. \n\nI think markets really misunderestand the parabolic growth curve for photonics relative to AI server shipments.",
+   "display_text_range": [
+    10,
+    281
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      9
+     ],
+     "original": "halldj00",
+     "id": "314335333"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      19,
+      24
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      30,
+      35
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      41,
+      46
+     ],
+     "original": "TSEM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      85,
+      90
+     ],
+     "original": "AXTI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      92,
+      96
+     ],
+     "original": "SOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      98,
+      102
+     ],
+     "original": "IQE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074901,
+   "following": 238,
+   "likes": 19377,
+   "media_count": 2522,
+   "statuses": 8249,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 8,
+  "reposts": 9,
+  "likes": 123,
+  "bookmarks": 46,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Tue Dec 29 16:03:23 +0000 2026",
+  "created_timestamp": 1798560203,
+  "views": 13387,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "halldj00",
+   "status": "2137940486535184450",
+   "url": "https://x.com/halldj00/status/2137940486535184450",
+   "profile_url": "https://x.com/halldj00"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2137888794242396297",
+  "id": "2137888794242396297",
+  "text": "+92.31% in 1 day for Sherritt is kinda wild.\n\nNot sure if ppl remember… but back in January, I shared my Gold Reserve thesis following Venezuela’s regime change.\n\nThat one closed up +92.86% the next day too. So kinda feels very dejavu for Cuba this time.",
+  "raw_text": {
+   "text": "+92.31% in 1 day for Sherritt is kinda wild.\n\nNot sure if ppl remember… but back in January, I shared my Gold Reserve thesis following Venezuela’s regime change.\n\nThat one closed up +92.86% the next day too. So kinda feels very dejavu for Cuba this time. https://t.co/oYWaaJE9AN",
+   "display_text_range": [
+    0,
+    254
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      255,
+      278
+     ],
+     "id": "2137888786516480000",
+     "display": "pic.x.com/oYWaaJE9AN",
+     "original": "https://t.co/oYWaaJE9AN",
+     "replacement": "https://x.com/aleabitoreddit/status/2137888794242396297/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074901,
+   "following": 238,
+   "likes": 19377,
+   "media_count": 2522,
+   "statuses": 8249,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 29,
+  "reposts": 20,
+  "likes": 519,
+  "bookmarks": 115,
+  "quotes": 4,
+  "embed_card": "summary_large_image",
+  "created_at": "Tue Dec 29 12:29:43 +0000 2026",
+  "created_timestamp": 1798547383,
+  "possibly_sensitive": false,
+  "views": 188809,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2137888786516480000",
+     "url": "https://pbs.twimg.com/media/HatOhjmbEAAG-qc.jpg?name=orig",
+     "width": 1191,
+     "height": 1098
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2137888786516480000",
+     "url": "https://pbs.twimg.com/media/HatOhjmbEAAG-qc.jpg?name=orig",
+     "width": 1191,
+     "height": 1098
+    }
+   ]
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2137472994540970371",
+   "id": "2137472994540970371",
+   "text": "So I'm sure everyone's wondering: Who benefits if US forces regime change in Cuba?\n\n1. $S.TO: \"Cuba's largest foreign investor\" with lot of distressed nickel, cobalt and electricity assets.\n2. $SEB (infrastructure serving Cuba) for shipping routes. And a few more... For example: \n\nSherritt owns distressed Cuban exposure through nickel, cobalt and electricity assets. eg: \n\n- 50% of the Moa nickel-cobalt JV (finished cobalt prod was = to ~34% of ~US cobalt consumption in 2025)\n- 1/3 of Energas, 506 MW of installed electricity generation capacity\n\nWith $SEB (infrastructure serving Cuba) for shipping routes, you have: \n\nFrom January–October 2026 they had 99.95% disparity: \n- $1.307B exports to Cuba in 2026\n- $600k back. \n\nNormalizing two-way trade and returning cargo capacity (that was typically embargoed) could unlock revenue for shipping routes. \n\n3. $MTZ: Electrical grid reconstruction\n\nFounded by Cuban exile leader, signed agreements to help the reconstruction of Venezuela's electric system.\n\n Chairman discussing often discussing rebuilding Cuba, so there might be renewed revenue contracts after regime change. \n\n4. $NCLH: Potential reopening of Cuba to American cruise tourism.\n\nEveryone likes cruise ships, and there's a lot of jokes on X already about American tourists visiting. \n\n5. $XOM, $CVX - for potential ~4.1B barrels of offshore oil\n\nI just do this thought exercise for fun, some of these have heavily dilution risk, not advice. \n\nThe biggest things the embargo blocks are American tourism, Cuban cigars, and nickel and cobalt apparently. \n\nI'm sure most people are looking at Cuban cigars for fun now.",
+   "raw_text": {
+    "text": "So I'm sure everyone's wondering: Who benefits if US forces regime change in Cuba?\n\n1. $S.TO: \"Cuba's largest foreign investor\" with lot of distressed nickel, cobalt and electricity assets.\n2. $SEB (infrastructure serving Cuba) for shipping routes. And a few more... For example: \n\nSherritt owns distressed Cuban exposure through nickel, cobalt and electricity assets. eg: \n\n- 50% of the Moa nickel-cobalt JV (finished cobalt prod was = to ~34% of ~US cobalt consumption in 2025)\n- 1/3 of Energas, 506 MW of installed electricity generation capacity\n\nWith $SEB (infrastructure serving Cuba) for shipping routes, you have: \n\nFrom January–October 2026 they had 99.95% disparity: \n- $1.307B exports to Cuba in 2026\n- $600k back. \n\nNormalizing two-way trade and returning cargo capacity (that was typically embargoed) could unlock revenue for shipping routes. \n\n3. $MTZ: Electrical grid reconstruction\n\nFounded by Cuban exile leader, signed agreements to help the reconstruction of Venezuela's electric system.\n\n Chairman discussing often discussing rebuilding Cuba, so there might be renewed revenue contracts after regime change. \n\n4. $NCLH: Potential reopening of Cuba to American cruise tourism.\n\nEveryone likes cruise ships, and there's a lot of jokes on X already about American tourists visiting. \n\n5. $XOM, $CVX - for potential ~4.1B barrels of offshore oil\n\nI just do this thought exercise for fun, some of these have heavily dilution risk, not advice. \n\nThe biggest things the embargo blocks are American tourism, Cuban cigars, and nickel and cobalt apparently. \n\nI'm sure most people are looking at Cuban cigars for fun now.",
+    "display_text_range": [
+     0,
+     1631
+    ],
+    "facets": [
+     {
+      "type": "symbol",
+      "indices": [
+       87,
+       92
+      ],
+      "original": "S.TO"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       193,
+       197
+      ],
+      "original": "SEB"
+     },
+     {
+      "type": "media",
+      "indices": [
+       280,
+       303
+      ],
+      "id": "2137472307920818176",
+      "display": "pic.x.com/PU1WKtzKl1",
+      "original": "https://t.co/PU1WKtzKl1",
+      "replacement": "https://x.com/aleabitoreddit/status/2137472994540970371/photo/1"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       556,
+       560
+      ],
+      "original": "SEB"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       861,
+       865
+      ],
+      "original": "MTZ"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       1133,
+       1138
+      ],
+      "original": "NCLH"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       1305,
+       1309
+      ],
+      "original": "XOM"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       1311,
+       1315
+      ],
+      "original": "CVX"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1074901,
+    "following": 238,
+    "likes": 19377,
+    "media_count": 2522,
+    "statuses": 8249,
+    "name": "Serenity",
+    "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "raw_description": {
+     "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 58,
+   "reposts": 47,
+   "likes": 631,
+   "bookmarks": 336,
+   "quotes": 22,
+   "embed_card": "summary_large_image",
+   "created_at": "Mon Dec 28 08:57:28 +0000 2026",
+   "created_timestamp": 1798448248,
+   "possibly_sensitive": false,
+   "views": 348179,
+   "is_note_tweet": true,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2137472307920818176",
+      "url": "https://pbs.twimg.com/media/HanTvT7a0AAsUa6.jpg?name=orig",
+      "width": 1725,
+      "height": 769
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2137472307920818176",
+      "url": "https://pbs.twimg.com/media/HanTvT7a0AAsUa6.jpg?name=orig",
+      "width": 1725,
+      "height": 769
+     }
+    ]
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/CengA35307/status/2137889058089263157",
+  "id": "2137889058089263157",
+  "text": "@aleabitoreddit 是不是已经涨起来就错过了",
+  "raw_text": {
+   "text": "@aleabitoreddit 是不是已经涨起来就错过了",
+   "display_text_range": [
+    16,
+    28
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "CengA35307",
+   "url": "https://x.com/CengA35307",
+   "id": "2016847061698957315",
+   "followers": 1160,
+   "following": 1093,
+   "likes": 82,
+   "media_count": 9,
+   "statuses": 886,
+   "name": "ZJA",
+   "description": "",
+   "raw_description": {
+    "text": "",
+    "facets": []
+   },
+   "location": "",
+   "banner_url": "",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2078933647533772800/ldS0r-o6_200x200.jpg",
+   "joined": "Thu Jan 29 12:13:18 +0000 2026",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Tue Dec 29 12:30:46 +0000 2026",
+  "created_timestamp": 1798547446,
+  "views": 6239,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "zh",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2137888794242396297",
+   "url": "https://x.com/aleabitoreddit/status/2137888794242396297",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2137890810171691504",
+  "id": "2137890810171691504",
+  "text": "@CengA35307 I can’t give any advice. Personally I have no positions and think it’s high risk. I was just sharing my thoughts on potential beneficiaries off the Cuba escalation.\n\nJust wanted to celebrate a little for sharing the Sheritt idea before it went up 92%",
+  "raw_text": {
+   "text": "@CengA35307 I can’t give any advice. Personally I have no positions and think it’s high risk. I was just sharing my thoughts on potential beneficiaries off the Cuba escalation.\n\nJust wanted to celebrate a little for sharing the Sheritt idea before it went up 92%",
+   "display_text_range": [
+    12,
+    262
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      11
+     ],
+     "original": "CengA35307",
+     "id": "2016847061698957315"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074901,
+   "following": 238,
+   "likes": 19377,
+   "media_count": 2522,
+   "statuses": 8249,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 5,
+  "reposts": 0,
+  "likes": 41,
+  "bookmarks": 4,
+  "quotes": 1,
+  "embed_card": "tweet",
+  "created_at": "Tue Dec 29 12:37:43 +0000 2026",
+  "created_timestamp": 1798547863,
+  "views": 11388,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "CengA35307",
+   "status": "2137889058089263157",
+   "url": "https://x.com/CengA35307/status/2137889058089263157",
+   "profile_url": "https://x.com/CengA35307"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2137587009795621143",
+  "id": "2137587009795621143",
+  "text": "Soo, while Trump is busy airstriking Cuba... optical demand from $COHR to $LITE continues to look like the early midst of a supercycle, with:\n\n- 800G optical transceiver ASPs hiked: +10%\n- 1.6T ASPs hiked: +25% to 30%\n\nfrom some module manufactures (source: Shanghai Securities News). \n\nThose hikes are pretty big... especially when everyone's modeling in transceiver prices dropping over time. \n\n$MRVL and $AVGO DSPs were cited a current bottlenecks (Marvell 60–70% share, Broadcom 20-30% for high-end DSP markets). \n\nFor DSP shortages, $AAOI  gave some clarity and that DSP bottlenecks would resolve dramatically Q1-Q2 next year. \n\nStating \"customer willingness to qualify additional suppliers\" + that there would be more DSPs suppliers outside of the 2 currently.  \n\nUpstream laser shortages like Furukawa, $SIVE appear to be the most structurally durable multi-year bottleneck here; Cambridge this week cited 3/4 laser vendors insufficient laser availability.\n\nAnd then the urgent need to take equity state in new laser companies to prevent optical module delivery delays for 2027, 2028, 2029, etc. \n\nJust educational for 6 major components:\n- DSP\n- Driver\n- TIA \n- PD (Photodetector)\n- Lasers/modulators (I like lasers the most)\n- MCU/PMIC: Microcontrollers and power management integrated circuits\n\n- \"Due to component shortages, manufacturers have had to prioritize deliveries to major customers. This has affected distribution channels, driving up prices for urgent orders.\n\nAdditional empahsis on this statement:\n\n\"Despite some cloud service providers revising their capital expenditure forecasts downward, demand for optical transceivers continues to grow\"\n\nI'm sure EOY tax harvesting dynamics + indiscriminate thematic selloff influences things a bit more \n\nBut I wonder when markets will realize optical demand looks parabolic in the face of overall AI capex projections moderating.",
+  "raw_text": {
+   "text": "Soo, while Trump is busy airstriking Cuba... optical demand from $COHR to $LITE continues to look like the early midst of a supercycle, with:\n\n- 800G optical transceiver ASPs hiked: +10%\n- 1.6T ASPs hiked: +25% to 30%\n\nfrom some module manufactures (source: Shanghai Securities News). \n\nThose hikes are pretty big... especially when everyone's modeling in transceiver prices dropping over time. \n\n$MRVL and $AVGO DSPs were cited a current bottlenecks (Marvell 60–70% share, Broadcom 20-30% for high-end DSP markets). \n\nFor DSP shortages, $AAOI  gave some clarity and that DSP bottlenecks would resolve dramatically Q1-Q2 next year. \n\nStating \"customer willingness to qualify additional suppliers\" + that there would be more DSPs suppliers outside of the 2 currently.  \n\nUpstream laser shortages like Furukawa, $SIVE appear to be the most structurally durable multi-year bottleneck here; Cambridge this week cited 3/4 laser vendors insufficient laser availability.\n\nAnd then the urgent need to take equity state in new laser companies to prevent optical module delivery delays for 2027, 2028, 2029, etc. \n\nJust educational for 6 major components:\n- DSP\n- Driver\n- TIA \n- PD (Photodetector)\n- Lasers/modulators (I like lasers the most)\n- MCU/PMIC: Microcontrollers and power management integrated circuits\n\n- \"Due to component shortages, manufacturers have had to prioritize deliveries to major customers. This has affected distribution channels, driving up prices for urgent orders.\n\nAdditional empahsis on this statement:\n\n\"Despite some cloud service providers revising their capital expenditure forecasts downward, demand for optical transceivers continues to grow\"\n\nI'm sure EOY tax harvesting dynamics + indiscriminate thematic selloff influences things a bit more \n\nBut I wonder when markets will realize optical demand looks parabolic in the face of overall AI capex projections moderating.",
+   "display_text_range": [
+    0,
+    1895
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      65,
+      70
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      74,
+      79
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      397,
+      402
+     ],
+     "original": "MRVL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      407,
+      412
+     ],
+     "original": "AVGO"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      538,
+      543
+     ],
+     "original": "AAOI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      810,
+      815
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074901,
+   "following": 238,
+   "likes": 19377,
+   "media_count": 2522,
+   "statuses": 8249,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 95,
+  "reposts": 101,
+  "likes": 1195,
+  "bookmarks": 440,
+  "quotes": 39,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 28 16:30:32 +0000 2026",
+  "created_timestamp": 1798475432,
+  "views": 341693,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2137472994540970371",
+  "id": "2137472994540970371",
+  "text": "So I'm sure everyone's wondering: Who benefits if US forces regime change in Cuba?\n\n1. $S.TO: \"Cuba's largest foreign investor\" with lot of distressed nickel, cobalt and electricity assets.\n2. $SEB (infrastructure serving Cuba) for shipping routes. And a few more... For example: \n\nSherritt owns distressed Cuban exposure through nickel, cobalt and electricity assets. eg: \n\n- 50% of the Moa nickel-cobalt JV (finished cobalt prod was = to ~34% of ~US cobalt consumption in 2025)\n- 1/3 of Energas, 506 MW of installed electricity generation capacity\n\nWith $SEB (infrastructure serving Cuba) for shipping routes, you have: \n\nFrom January–October 2026 they had 99.95% disparity: \n- $1.307B exports to Cuba in 2026\n- $600k back. \n\nNormalizing two-way trade and returning cargo capacity (that was typically embargoed) could unlock revenue for shipping routes. \n\n3. $MTZ: Electrical grid reconstruction\n\nFounded by Cuban exile leader, signed agreements to help the reconstruction of Venezuela's electric system.\n\n Chairman discussing often discussing rebuilding Cuba, so there might be renewed revenue contracts after regime change. \n\n4. $NCLH: Potential reopening of Cuba to American cruise tourism.\n\nEveryone likes cruise ships, and there's a lot of jokes on X already about American tourists visiting. \n\n5. $XOM, $CVX - for potential ~4.1B barrels of offshore oil\n\nI just do this thought exercise for fun, some of these have heavily dilution risk, not advice. \n\nThe biggest things the embargo blocks are American tourism, Cuban cigars, and nickel and cobalt apparently. \n\nI'm sure most people are looking at Cuban cigars for fun now.",
+  "raw_text": {
+   "text": "So I'm sure everyone's wondering: Who benefits if US forces regime change in Cuba?\n\n1. $S.TO: \"Cuba's largest foreign investor\" with lot of distressed nickel, cobalt and electricity assets.\n2. $SEB (infrastructure serving Cuba) for shipping routes. And a few more... For example: \n\nSherritt owns distressed Cuban exposure through nickel, cobalt and electricity assets. eg: \n\n- 50% of the Moa nickel-cobalt JV (finished cobalt prod was = to ~34% of ~US cobalt consumption in 2025)\n- 1/3 of Energas, 506 MW of installed electricity generation capacity\n\nWith $SEB (infrastructure serving Cuba) for shipping routes, you have: \n\nFrom January–October 2026 they had 99.95% disparity: \n- $1.307B exports to Cuba in 2026\n- $600k back. \n\nNormalizing two-way trade and returning cargo capacity (that was typically embargoed) could unlock revenue for shipping routes. \n\n3. $MTZ: Electrical grid reconstruction\n\nFounded by Cuban exile leader, signed agreements to help the reconstruction of Venezuela's electric system.\n\n Chairman discussing often discussing rebuilding Cuba, so there might be renewed revenue contracts after regime change. \n\n4. $NCLH: Potential reopening of Cuba to American cruise tourism.\n\nEveryone likes cruise ships, and there's a lot of jokes on X already about American tourists visiting. \n\n5. $XOM, $CVX - for potential ~4.1B barrels of offshore oil\n\nI just do this thought exercise for fun, some of these have heavily dilution risk, not advice. \n\nThe biggest things the embargo blocks are American tourism, Cuban cigars, and nickel and cobalt apparently. \n\nI'm sure most people are looking at Cuban cigars for fun now.",
+   "display_text_range": [
+    0,
+    1631
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      87,
+      92
+     ],
+     "original": "S.TO"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      193,
+      197
+     ],
+     "original": "SEB"
+    },
+    {
+     "type": "media",
+     "indices": [
+      280,
+      303
+     ],
+     "id": "2137472307920818176",
+     "display": "pic.x.com/PU1WKtzKl1",
+     "original": "https://t.co/PU1WKtzKl1",
+     "replacement": "https://x.com/aleabitoreddit/status/2137472994540970371/photo/1"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      556,
+      560
+     ],
+     "original": "SEB"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      861,
+      865
+     ],
+     "original": "MTZ"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1133,
+      1138
+     ],
+     "original": "NCLH"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1305,
+      1309
+     ],
+     "original": "XOM"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      1311,
+      1315
+     ],
+     "original": "CVX"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074901,
+   "following": 238,
+   "likes": 19377,
+   "media_count": 2522,
+   "statuses": 8249,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 58,
+  "reposts": 47,
+  "likes": 631,
+  "bookmarks": 336,
+  "quotes": 22,
+  "embed_card": "summary_large_image",
+  "created_at": "Mon Dec 28 08:57:28 +0000 2026",
+  "created_timestamp": 1798448248,
+  "possibly_sensitive": false,
+  "views": 348179,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2137472307920818176",
+     "url": "https://pbs.twimg.com/media/HanTvT7a0AAsUa6.jpg?name=orig",
+     "width": 1725,
+     "height": 769
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2137472307920818176",
+     "url": "https://pbs.twimg.com/media/HanTvT7a0AAsUa6.jpg?name=orig",
+     "width": 1725,
+     "height": 769
+    }
+   ]
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2137452446360457440",
+   "id": "2137452446360457440",
+   "text": "Guess like the US is taking over Cuba now",
+   "raw_text": {
+    "text": "Guess like the US is taking over Cuba now https://t.co/0Q92sg4NHE",
+    "display_text_range": [
+     0,
+     41
+    ],
+    "facets": [
+     {
+      "type": "media",
+      "indices": [
+       42,
+       65
+      ],
+      "id": "2137452438525517825",
+      "display": "pic.x.com/0Q92sg4NHE",
+      "original": "https://t.co/0Q92sg4NHE",
+      "replacement": "https://x.com/aleabitoreddit/status/2137452446360457440/photo/1"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1074901,
+    "following": 238,
+    "likes": 19377,
+    "media_count": 2522,
+    "statuses": 8249,
+    "name": "Serenity",
+    "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "raw_description": {
+     "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 59,
+   "reposts": 24,
+   "likes": 626,
+   "bookmarks": 14,
+   "quotes": 15,
+   "embed_card": "summary_large_image",
+   "created_at": "Mon Dec 28 07:35:49 +0000 2026",
+   "created_timestamp": 1798443349,
+   "possibly_sensitive": false,
+   "views": 328017,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2137452438525517825",
+      "url": "https://pbs.twimg.com/media/HanBqwqbIAEK4OT.jpg?name=orig",
+      "width": 1177,
+      "height": 621
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2137452438525517825",
+      "url": "https://pbs.twimg.com/media/HanBqwqbIAEK4OT.jpg?name=orig",
+      "width": 1177,
+      "height": 621
+     }
+    ]
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2137452446360457440",
+  "id": "2137452446360457440",
+  "text": "Guess like the US is taking over Cuba now",
+  "raw_text": {
+   "text": "Guess like the US is taking over Cuba now https://t.co/0Q92sg4NHE",
+   "display_text_range": [
+    0,
+    41
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      42,
+      65
+     ],
+     "id": "2137452438525517825",
+     "display": "pic.x.com/0Q92sg4NHE",
+     "original": "https://t.co/0Q92sg4NHE",
+     "replacement": "https://x.com/aleabitoreddit/status/2137452446360457440/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074901,
+   "following": 238,
+   "likes": 19377,
+   "media_count": 2522,
+   "statuses": 8249,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 59,
+  "reposts": 24,
+  "likes": 626,
+  "bookmarks": 14,
+  "quotes": 15,
+  "embed_card": "summary_large_image",
+  "created_at": "Mon Dec 28 07:35:49 +0000 2026",
+  "created_timestamp": 1798443349,
+  "possibly_sensitive": false,
+  "views": 328017,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2137452438525517825",
+     "url": "https://pbs.twimg.com/media/HanBqwqbIAEK4OT.jpg?name=orig",
+     "width": 1177,
+     "height": 621
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2137452438525517825",
+     "url": "https://pbs.twimg.com/media/HanBqwqbIAEK4OT.jpg?name=orig",
+     "width": 1177,
+     "height": 621
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/Eris838/status/2137454282328936944",
+  "id": "2137454282328936944",
+  "text": "@aleabitoreddit he's already threatening a much bigger one if Cuba responds",
+  "raw_text": {
+   "text": "@aleabitoreddit he's already threatening a much bigger one if Cuba responds",
+   "display_text_range": [
+    16,
+    75
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "Eris838",
+   "url": "https://x.com/Eris838",
+   "id": "2007110423318061056",
+   "followers": 281,
+   "following": 238,
+   "likes": 79,
+   "media_count": 35,
+   "statuses": 240,
+   "name": "wallstreet.exe",
+   "description": "Nothing excites you more than success.",
+   "raw_description": {
+    "text": "Nothing excites you more than success.",
+    "facets": []
+   },
+   "location": "Kuala Lumpur City",
+   "banner_url": "https://pbs.twimg.com/profile_banners/2007110423318061056/1794558964",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2121642126031396864/bBzMkz9B_200x200.jpg",
+   "joined": "Fri Jan 02 15:23:17 +0000 2026",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 2,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 28 07:43:07 +0000 2026",
+  "created_timestamp": 1798443787,
+  "views": 10057,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2137452446360457440",
+   "url": "https://x.com/aleabitoreddit/status/2137452446360457440",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2137457962541297957",
+  "id": "2137457962541297957",
+  "text": "I think it’s part of a broader strategy to force regime change:\n\nDec 11th: NYT reported Washington was pressuring Cuba’s senior leadership to accept exile in Turkey. \n\nDec 24th: NYT reported Pentagon was developing options for a “warning shot”     intended to force Cuban leaders back into negotiations. \n\nDec 28th: strikes Cuban military infrastructure and Trump declares that its dictatorship should not be allowed to stand. \n\nCNN said no further strikes were planned? Probably different strategy than Venezuela",
+  "raw_text": {
+   "text": "I think it’s part of a broader strategy to force regime change:\n\nDec 11th: NYT reported Washington was pressuring Cuba’s senior leadership to accept exile in Turkey. \n\nDec 24th: NYT reported Pentagon was developing options for a “warning shot”     intended to force Cuban leaders back into negotiations. \n\nDec 28th: strikes Cuban military infrastructure and Trump declares that its dictatorship should not be allowed to stand. \n\nCNN said no further strikes were planned? Probably different strategy than Venezuela",
+   "display_text_range": [
+    0,
+    513
+   ],
+   "facets": []
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074901,
+   "following": 238,
+   "likes": 19377,
+   "media_count": 2522,
+   "statuses": 8249,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 5,
+  "reposts": 0,
+  "likes": 37,
+  "bookmarks": 1,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Mon Dec 28 07:57:44 +0000 2026",
+  "created_timestamp": 1798444664,
+  "views": 15592,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "Eris838",
+   "status": "2137454282328936944",
+   "url": "https://x.com/Eris838/status/2137454282328936944",
+   "profile_url": "https://x.com/Eris838"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
