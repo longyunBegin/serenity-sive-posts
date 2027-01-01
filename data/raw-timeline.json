@@ -192228,5 +192228,1490 @@
   "media": {},
   "provider": "twitter",
   "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2138853315530420652",
+  "id": "2138853315530420652",
+  "text": "是我的错觉吗? 照整个行业现在这势头, 靠体力吃饭的是不是快凉了?\n\n( $TSLA Optimus 3 演示 )",
+  "raw_text": {
+   "text": "是我的错觉吗? 照整个行业现在这势头, 靠体力吃饭的是不是快凉了?\n\n( $TSLA Optimus 3 演示 ) https://t.co/AiwMde2HhQ",
+   "display_text_range": [
+    0,
+    57
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      37,
+      42
+     ],
+     "original": "TSLA"
+    },
+    {
+     "type": "media",
+     "indices": [
+      58,
+      81
+     ],
+     "id": "2138851940985626624",
+     "display": "pic.x.com/AiwMde2HhQ",
+     "original": "https://t.co/AiwMde2HhQ",
+     "replacement": "https://x.com/aleabitoreddit/status/2138853315530420652/video/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074888,
+   "following": 240,
+   "likes": 19425,
+   "media_count": 2528,
+   "statuses": 8261,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 80,
+  "reposts": 15,
+  "likes": 351,
+  "bookmarks": 33,
+  "quotes": 7,
+  "embed_card": "player",
+  "created_at": "Fri Jan 01 04:22:23 +0000 2027",
+  "created_timestamp": 1798777343,
+  "possibly_sensitive": false,
+  "views": 54820,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "zh",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "id": "2138851940985626624",
+     "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/3840x2160/JyyICzvrAQBcy6zR.mp4?tag=29",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138851940985626624/img/8te_IcGrVPreUC2X.jpg",
+     "duration": 13.15,
+     "width": 3840,
+     "height": 2160,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/pl/rAC2GWA9HDcfItCZ.m3u8?tag=29&v=be4&tp=1",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/480x270/nIIbNvGZGxJLn3Zi.mp4?tag=29",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/640x360/HRCUefE0TqDWyLeP.mp4?tag=29",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/1280x720/o_LGyAnAeaP3IaFc.mp4?tag=29",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/1920x1080/oOOlRDPBLkxy9tpy.mp4?tag=29",
+       "bitrate": 10368000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/3840x2160/JyyICzvrAQBcy6zR.mp4?tag=29",
+       "bitrate": 25128000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": null
+    }
+   ],
+   "videos": [
+    {
+     "id": "2138851940985626624",
+     "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/3840x2160/JyyICzvrAQBcy6zR.mp4?tag=29",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138851940985626624/img/8te_IcGrVPreUC2X.jpg",
+     "duration": 13.15,
+     "width": 3840,
+     "height": 2160,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/pl/rAC2GWA9HDcfItCZ.m3u8?tag=29&v=be4&tp=1",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/480x270/nIIbNvGZGxJLn3Zi.mp4?tag=29",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/640x360/HRCUefE0TqDWyLeP.mp4?tag=29",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/1280x720/o_LGyAnAeaP3IaFc.mp4?tag=29",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/1920x1080/oOOlRDPBLkxy9tpy.mp4?tag=29",
+       "bitrate": 10368000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138851940985626624/vid/avc1/3840x2160/JyyICzvrAQBcy6zR.mp4?tag=29",
+       "bitrate": 25128000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": null
+    }
+   ]
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2138758863335891380",
+   "id": "2138758863335891380",
+   "text": "Woahh let's goo $TSLA and Elon Musk! \n\nSuper cool to see US humanoids playing soccer. ",
+   "raw_text": {
+    "text": "Woahh let's goo $TSLA and Elon Musk! \n\nSuper cool to see US humanoids playing soccer.  https://t.co/IvxOH65HiW",
+    "display_text_range": [
+     0,
+     110
+    ],
+    "facets": [
+     {
+      "type": "symbol",
+      "indices": [
+       16,
+       21
+      ],
+      "original": "TSLA"
+     },
+     {
+      "type": "media",
+      "indices": [
+       87,
+       110
+      ],
+      "id": "2138682827625390080",
+      "display": "pic.x.com/IvxOH65HiW",
+      "original": "https://t.co/IvxOH65HiW",
+      "replacement": "https://x.com/Tesla/status/2138683271575994818/video/1?t=17,31"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1074888,
+    "following": 240,
+    "likes": 19425,
+    "media_count": 2528,
+    "statuses": 8261,
+    "name": "Serenity",
+    "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "raw_description": {
+     "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 58,
+   "reposts": 26,
+   "likes": 680,
+   "bookmarks": 40,
+   "quotes": 10,
+   "embed_card": "player",
+   "created_at": "Thu Dec 31 22:07:03 +0000 2026",
+   "created_timestamp": 1798754823,
+   "possibly_sensitive": false,
+   "views": 137571,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "id": "2138682827625390080",
+      "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138682827625390080/img/ngdBnypYl9cepTI1.jpg",
+      "duration": 184.213,
+      "width": 3840,
+      "height": 2026,
+      "format": "video/mp4",
+      "type": "video",
+      "formats": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/pl/Hp_LycwuE4C-obgY.m3u8?tag=29&v=cfc&tp=1",
+        "container": "m3u8"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/510x270/SX1J66YxNRzUEdts.mp4?tag=29",
+        "bitrate": 256000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/682x360/fTTRE_FJg0xkOQl9.mp4?tag=29",
+        "bitrate": 832000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/1364x720/2cKj1uqEFLeOwSyf.mp4?tag=29",
+        "bitrate": 2176000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/2046x1080/-kvRUcv_pBtGs9uX.mp4?tag=29",
+        "bitrate": 10368000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+        "bitrate": 25128000,
+        "container": "mp4",
+        "codec": "h264"
+       }
+      ],
+      "publisher": {
+       "screen_name": "Tesla",
+       "url": "https://x.com/Tesla",
+       "id": "13298072",
+       "followers": 24912929,
+       "following": 56,
+       "likes": 8493,
+       "media_count": 2098,
+       "statuses": 10835,
+       "name": "Tesla",
+       "description": "Electric vehicles, giant batteries & solar, SI & robotics",
+       "raw_description": {
+        "text": "Electric vehicles, giant batteries & solar, SI & robotics",
+        "facets": []
+       },
+       "location": "",
+       "banner_url": "https://pbs.twimg.com/profile_banners/13298072/1793835883",
+       "avatar_url": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_normal.png",
+       "joined": "Sun Feb 10 01:12:32 +0000 2008",
+       "protected": false,
+       "website": {
+        "url": "https://www.tesla.com",
+        "display_url": "tesla.com"
+       },
+       "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "organization"
+       },
+       "type": "profile"
+      }
+     }
+    ],
+    "videos": [
+     {
+      "id": "2138682827625390080",
+      "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138682827625390080/img/ngdBnypYl9cepTI1.jpg",
+      "duration": 184.213,
+      "width": 3840,
+      "height": 2026,
+      "format": "video/mp4",
+      "type": "video",
+      "formats": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/pl/Hp_LycwuE4C-obgY.m3u8?tag=29&v=cfc&tp=1",
+        "container": "m3u8"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/510x270/SX1J66YxNRzUEdts.mp4?tag=29",
+        "bitrate": 256000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/682x360/fTTRE_FJg0xkOQl9.mp4?tag=29",
+        "bitrate": 832000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/1364x720/2cKj1uqEFLeOwSyf.mp4?tag=29",
+        "bitrate": 2176000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/2046x1080/-kvRUcv_pBtGs9uX.mp4?tag=29",
+        "bitrate": 10368000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+        "bitrate": 25128000,
+        "container": "mp4",
+        "codec": "h264"
+       }
+      ],
+      "publisher": {
+       "screen_name": "Tesla",
+       "url": "https://x.com/Tesla",
+       "id": "13298072",
+       "followers": 24912929,
+       "following": 56,
+       "likes": 8493,
+       "media_count": 2098,
+       "statuses": 10835,
+       "name": "Tesla",
+       "description": "Electric vehicles, giant batteries & solar, SI & robotics",
+       "raw_description": {
+        "text": "Electric vehicles, giant batteries & solar, SI & robotics",
+        "facets": []
+       },
+       "location": "",
+       "banner_url": "https://pbs.twimg.com/profile_banners/13298072/1793835883",
+       "avatar_url": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_normal.png",
+       "joined": "Sun Feb 10 01:12:32 +0000 2008",
+       "protected": false,
+       "website": {
+        "url": "https://www.tesla.com",
+        "display_url": "tesla.com"
+       },
+       "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "organization"
+       },
+       "type": "profile"
+      }
+     }
+    ]
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/9Leod/status/2138419938469748841",
+  "id": "2138419938469748841",
+  "text": "Talked to a buddy in sales who works for a competitor in the photonics space. Hung up the phone and bought $SIVE",
+  "raw_text": {
+   "text": "Talked to a buddy in sales who works for a competitor in the photonics space. Hung up the phone and bought $SIVE",
+   "display_text_range": [
+    0,
+    112
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      107,
+      112
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "9Leod",
+   "url": "https://x.com/9Leod",
+   "id": "431885140",
+   "followers": 389,
+   "following": 506,
+   "likes": 515,
+   "media_count": 78,
+   "statuses": 1341,
+   "name": "TradeUp",
+   "description": "Trade ideas long/short. General market commentary.",
+   "raw_description": {
+    "text": "Trade ideas long/short. General market commentary.",
+    "facets": []
+   },
+   "location": "Ohio, USA",
+   "banner_url": "https://pbs.twimg.com/profile_banners/431885140/1628859236",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1422976880064569345/ESKajS71_200x200.jpg",
+   "joined": "Thu Dec 08 20:03:46 +0000 2011",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 6,
+  "reposts": 3,
+  "likes": 101,
+  "bookmarks": 23,
+  "quotes": 3,
+  "embed_card": "tweet",
+  "created_at": "Wed Dec 30 23:40:17 +0000 2026",
+  "created_timestamp": 1798674017,
+  "views": 24226,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2138784682837991439",
+  "id": "2138784682837991439",
+  "text": "@9Leod Always fun to see personal anecdotes about $SIVE \n\nThey’re probably engaged with majority of the leading optical module companies now, so I’d expect to hear stuff like this! \n\nshould be a fun 2027",
+  "raw_text": {
+   "text": "@9Leod Always fun to see personal anecdotes about $SIVE \n\nThey’re probably engaged with majority of the leading optical module companies now, so I’d expect to hear stuff like this! \n\nshould be a fun 2027",
+   "display_text_range": [
+    7,
+    203
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      6
+     ],
+     "original": "9Leod",
+     "id": "431885140"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      50,
+      55
+     ],
+     "original": "SIVE"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074888,
+   "following": 240,
+   "likes": 19425,
+   "media_count": 2528,
+   "statuses": 8261,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 2,
+  "reposts": 6,
+  "likes": 94,
+  "bookmarks": 12,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Thu Dec 31 23:49:39 +0000 2026",
+  "created_timestamp": 1798760979,
+  "views": 11553,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "9Leod",
+   "status": "2138419938469748841",
+   "url": "https://x.com/9Leod/status/2138419938469748841",
+   "profile_url": "https://x.com/9Leod"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2138758863335891380",
+  "id": "2138758863335891380",
+  "text": "Woahh let's goo $TSLA and Elon Musk! \n\nSuper cool to see US humanoids playing soccer. ",
+  "raw_text": {
+   "text": "Woahh let's goo $TSLA and Elon Musk! \n\nSuper cool to see US humanoids playing soccer.  https://t.co/IvxOH65HiW",
+   "display_text_range": [
+    0,
+    110
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      16,
+      21
+     ],
+     "original": "TSLA"
+    },
+    {
+     "type": "media",
+     "indices": [
+      87,
+      110
+     ],
+     "id": "2138682827625390080",
+     "display": "pic.x.com/IvxOH65HiW",
+     "original": "https://t.co/IvxOH65HiW",
+     "replacement": "https://x.com/Tesla/status/2138683271575994818/video/1?t=17,31"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074888,
+   "following": 240,
+   "likes": 19425,
+   "media_count": 2528,
+   "statuses": 8261,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 58,
+  "reposts": 26,
+  "likes": 680,
+  "bookmarks": 40,
+  "quotes": 10,
+  "embed_card": "player",
+  "created_at": "Thu Dec 31 22:07:03 +0000 2026",
+  "created_timestamp": 1798754823,
+  "possibly_sensitive": false,
+  "views": 137571,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "id": "2138682827625390080",
+     "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138682827625390080/img/ngdBnypYl9cepTI1.jpg",
+     "duration": 184.213,
+     "width": 3840,
+     "height": 2026,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/pl/Hp_LycwuE4C-obgY.m3u8?tag=29&v=cfc&tp=1",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/510x270/SX1J66YxNRzUEdts.mp4?tag=29",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/682x360/fTTRE_FJg0xkOQl9.mp4?tag=29",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/1364x720/2cKj1uqEFLeOwSyf.mp4?tag=29",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/2046x1080/-kvRUcv_pBtGs9uX.mp4?tag=29",
+       "bitrate": 10368000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+       "bitrate": 25128000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": {
+      "screen_name": "Tesla",
+      "url": "https://x.com/Tesla",
+      "id": "13298072",
+      "followers": 24912929,
+      "following": 56,
+      "likes": 8493,
+      "media_count": 2098,
+      "statuses": 10835,
+      "name": "Tesla",
+      "description": "Electric vehicles, giant batteries & solar, SI & robotics",
+      "raw_description": {
+       "text": "Electric vehicles, giant batteries & solar, SI & robotics",
+       "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/13298072/1793835883",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_normal.png",
+      "joined": "Sun Feb 10 01:12:32 +0000 2008",
+      "protected": false,
+      "website": {
+       "url": "https://www.tesla.com",
+       "display_url": "tesla.com"
+      },
+      "verification": {
+       "verified": true,
+       "verified_at": null,
+       "type": "organization"
+      },
+      "type": "profile"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "id": "2138682827625390080",
+     "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138682827625390080/img/ngdBnypYl9cepTI1.jpg",
+     "duration": 184.213,
+     "width": 3840,
+     "height": 2026,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/pl/Hp_LycwuE4C-obgY.m3u8?tag=29&v=cfc&tp=1",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/510x270/SX1J66YxNRzUEdts.mp4?tag=29",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/682x360/fTTRE_FJg0xkOQl9.mp4?tag=29",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/1364x720/2cKj1uqEFLeOwSyf.mp4?tag=29",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/2046x1080/-kvRUcv_pBtGs9uX.mp4?tag=29",
+       "bitrate": 10368000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+       "bitrate": 25128000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": {
+      "screen_name": "Tesla",
+      "url": "https://x.com/Tesla",
+      "id": "13298072",
+      "followers": 24912929,
+      "following": 56,
+      "likes": 8493,
+      "media_count": 2098,
+      "statuses": 10835,
+      "name": "Tesla",
+      "description": "Electric vehicles, giant batteries & solar, SI & robotics",
+      "raw_description": {
+       "text": "Electric vehicles, giant batteries & solar, SI & robotics",
+       "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/13298072/1793835883",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_normal.png",
+      "joined": "Sun Feb 10 01:12:32 +0000 2008",
+      "protected": false,
+      "website": {
+       "url": "https://www.tesla.com",
+       "display_url": "tesla.com"
+      },
+      "verification": {
+       "verified": true,
+       "verified_at": null,
+       "type": "organization"
+      },
+      "type": "profile"
+     }
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/heavenlystocks/status/2138759980396478535",
+  "id": "2138759980396478535",
+  "text": "@aleabitoreddit This might be the coolest thing I have seen in all of 2026",
+  "raw_text": {
+   "text": "@aleabitoreddit This might be the coolest thing I have seen in all of 2026",
+   "display_text_range": [
+    16,
+    74
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "aleabitoreddit",
+     "id": "1940360837547565056"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "heavenlystocks",
+   "url": "https://x.com/heavenlystocks",
+   "id": "1012709373901189121",
+   "followers": 573,
+   "following": 296,
+   "likes": 2061,
+   "media_count": 471,
+   "statuses": 2739,
+   "name": "Heavenly Stocks",
+   "description": "Stock deep dives, independent market research and technical analysis.",
+   "raw_description": {
+    "text": "Stock deep dives, independent market research and technical analysis.",
+    "facets": []
+   },
+   "location": "Wall St",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1012709373901189121/1796487576",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2129078791691542528/qMLLkQsZ_200x200.jpg",
+   "joined": "Fri Jun 29 14:48:24 +0000 2018",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 0,
+  "likes": 7,
+  "bookmarks": 0,
+  "quotes": 0,
+  "embed_card": "tweet",
+  "created_at": "Thu Dec 31 22:11:30 +0000 2026",
+  "created_timestamp": 1798755090,
+  "views": 3259,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "aleabitoreddit",
+   "status": "2138758863335891380",
+   "url": "https://x.com/aleabitoreddit/status/2138758863335891380",
+   "profile_url": "https://x.com/aleabitoreddit"
+  },
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2138762533586784424",
+  "id": "2138762533586784424",
+  "text": "@heavenlystocks I think for me that's still a Chinese humanoid doing 3 backflips!\n\nUS humanoid programs still have some ways to go for movement and mass production supply chains. But we're getting there, which is exciting. Never doubt Elon Musk \n\nhttps://x.com/aleabitoreddit/status/2134096226656370855",
+  "raw_text": {
+   "text": "@heavenlystocks I think for me that's still a Chinese humanoid doing 3 backflips!\n\nUS humanoid programs still have some ways to go for movement and mass production supply chains. But we're getting there, which is exciting. Never doubt Elon Musk \n\nhttps://t.co/ncumBTctRt",
+   "display_text_range": [
+    16,
+    270
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      0,
+      15
+     ],
+     "original": "heavenlystocks",
+     "id": "1012709373901189121"
+    },
+    {
+     "type": "url",
+     "indices": [
+      247,
+      270
+     ],
+     "original": "https://t.co/ncumBTctRt",
+     "replacement": "https://x.com/aleabitoreddit/status/2134096226656370855",
+     "display": "x.com/aleabitoreddit…"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074888,
+   "following": 240,
+   "likes": 19425,
+   "media_count": 2528,
+   "statuses": 8261,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 3,
+  "reposts": 0,
+  "likes": 20,
+  "bookmarks": 2,
+  "quotes": 0,
+  "embed_card": "player",
+  "created_at": "Thu Dec 31 22:21:38 +0000 2026",
+  "created_timestamp": 1798755698,
+  "possibly_sensitive": false,
+  "views": 6927,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": {
+   "screen_name": "heavenlystocks",
+   "status": "2138759980396478535",
+   "url": "https://x.com/heavenlystocks/status/2138759980396478535",
+   "profile_url": "https://x.com/heavenlystocks"
+  },
+  "media": {},
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2134096226656370855",
+   "id": "2134096226656370855",
+   "text": "物理 AI 时代真的来了\n\n中国的人形机器人居然能后空翻三周了, 这到底是怎么做到的???",
+   "raw_text": {
+    "text": "物理 AI 时代真的来了\n\n中国的人形机器人居然能后空翻三周了, 这到底是怎么做到的??? https://t.co/AQgBH5f60x",
+    "display_text_range": [
+     0,
+     45
+    ],
+    "facets": [
+     {
+      "type": "media",
+      "indices": [
+       46,
+       69
+      ],
+      "id": "2134096113766682624",
+      "display": "pic.x.com/AQgBH5f60x",
+      "original": "https://t.co/AQgBH5f60x",
+      "replacement": "https://x.com/aleabitoreddit/status/2134096226656370855/video/1"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1074888,
+    "following": 240,
+    "likes": 19425,
+    "media_count": 2528,
+    "statuses": 8261,
+    "name": "Serenity",
+    "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "raw_description": {
+     "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 277,
+   "reposts": 116,
+   "likes": 1801,
+   "bookmarks": 206,
+   "quotes": 69,
+   "embed_card": "player",
+   "created_at": "Sat Dec 19 01:19:24 +0000 2026",
+   "created_timestamp": 1797643164,
+   "possibly_sensitive": false,
+   "views": 505591,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "zh",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "id": "2134096113766682624",
+      "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134096113766682624/img/GUMcDMm8j7JFxPSu.jpg",
+      "duration": 8.424,
+      "width": 854,
+      "height": 480,
+      "format": "video/mp4",
+      "type": "video",
+      "formats": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2134096113766682624/pl/LPkat284VigkDOLY.m3u8?tag=29&tp=1",
+        "container": "m3u8"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/480x270/9UjNLIf8gj8hTqj1.mp4?tag=29",
+        "bitrate": 256000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/640x360/IXfY5Ur-gdte1L8D.mp4?tag=29",
+        "bitrate": 832000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+        "bitrate": 2176000,
+        "container": "mp4",
+        "codec": "h264"
+       }
+      ],
+      "publisher": null
+     }
+    ],
+    "videos": [
+     {
+      "id": "2134096113766682624",
+      "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134096113766682624/img/GUMcDMm8j7JFxPSu.jpg",
+      "duration": 8.424,
+      "width": 854,
+      "height": 480,
+      "format": "video/mp4",
+      "type": "video",
+      "formats": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2134096113766682624/pl/LPkat284VigkDOLY.m3u8?tag=29&tp=1",
+        "container": "m3u8"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/480x270/9UjNLIf8gj8hTqj1.mp4?tag=29",
+        "bitrate": 256000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/640x360/IXfY5Ur-gdte1L8D.mp4?tag=29",
+        "bitrate": 832000,
+        "container": "mp4",
+        "codec": "h264"
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+        "bitrate": 2176000,
+        "container": "mp4",
+        "codec": "h264"
+       }
+      ],
+      "publisher": null
+     }
+    ]
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2138609011805016134",
+  "id": "2138609011805016134",
+  "text": "New optical shortage summary: \n\n- Mid-range lasers of 100mW or more face greater technological barriers and relatively limited supply ($SIVE read through) \n\n- $AVGO and $LITE  have hiked laser ASP by 8-9% for mid range, with 100mW now being priced at ~$4.4-$5 (also positive for merchant laser players). \n\n- 400mW price increases have reportedly exceeded 10% ($COHR + $LITE)\n\n- About 2/3 of optical InP substrate demand remains unmet. Equating to roughly a 66.7% shortfall ($AXTI read through). \n\n- 3in InP substrates increased 256% Y/Y. \n\n- Spot quotations for 800G and 1.6T product prices increasing by 10% and 25-30%, respectively from urgent optical transceiver orders in China. However, hyperscaler LTAs are limiting their ability to raise contract prices significantly (less positive for AOI, Innolight, and others). \n\n- DSP shortages between $AVGO and $MRVL have been tight, and $MXL is expected to enter the supply chain in 2027. Lead times have extended to 1 year, reaching 2 years for some customers. \n\nSource: Trendforce\n\nI think markets underestimate how bullish upstream optical supply chains are.",
+  "raw_text": {
+   "text": "New optical shortage summary: \n\n- Mid-range lasers of 100mW or more face greater technological barriers and relatively limited supply ($SIVE read through) \n\n- $AVGO and $LITE  have hiked laser ASP by 8-9% for mid range, with 100mW now being priced at ~$4.4-$5 (also positive for merchant laser players). \n\n- 400mW price increases have reportedly exceeded 10% ($COHR + $LITE)\n\n- About 2/3 of optical InP substrate demand remains unmet. Equating to roughly a 66.7% shortfall ($AXTI read through). \n\n- 3in InP substrates increased 256% Y/Y. \n\n- Spot quotations for 800G and 1.6T product prices increasing by 10% and 25-30%, respectively from urgent optical transceiver orders in China. However, hyperscaler LTAs are limiting their ability to raise contract prices significantly (less positive for AOI, Innolight, and others). \n\n- DSP shortages between $AVGO and $MRVL have been tight, and $MXL is expected to enter the supply chain in 2027. Lead times have extended to 1 year, reaching 2 years for some customers. \n\nSource: Trendforce\n\nI think markets underestimate how bullish upstream optical supply chains are.",
+   "display_text_range": [
+    0,
+    1110
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      135,
+      140
+     ],
+     "original": "SIVE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      159,
+      164
+     ],
+     "original": "AVGO"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      169,
+      174
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "media",
+     "indices": [
+      279,
+      302
+     ],
+     "id": "2138607179401957376",
+     "display": "pic.x.com/cJPqHogWXw",
+     "original": "https://t.co/cJPqHogWXw",
+     "replacement": "https://x.com/aleabitoreddit/status/2138609011805016134/photo/1"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      360,
+      365
+     ],
+     "original": "COHR"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      368,
+      373
+     ],
+     "original": "LITE"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      474,
+      479
+     ],
+     "original": "AXTI"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      849,
+      854
+     ],
+     "original": "AVGO"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      859,
+      864
+     ],
+     "original": "MRVL"
+    },
+    {
+     "type": "symbol",
+     "indices": [
+      886,
+      890
+     ],
+     "original": "MXL"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074888,
+   "following": 240,
+   "likes": 19425,
+   "media_count": 2528,
+   "statuses": 8261,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 73,
+  "reposts": 45,
+  "likes": 658,
+  "bookmarks": 213,
+  "quotes": 20,
+  "embed_card": "summary_large_image",
+  "created_at": "Thu Dec 31 12:11:36 +0000 2026",
+  "created_timestamp": 1798719096,
+  "possibly_sensitive": false,
+  "views": 165458,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2138607179401957376",
+     "url": "https://pbs.twimg.com/media/Ha3b5hpakAA8b7S.jpg?name=orig",
+     "width": 2036,
+     "height": 1509
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2138607179401957376",
+     "url": "https://pbs.twimg.com/media/Ha3b5hpakAA8b7S.jpg?name=orig",
+     "width": 2036,
+     "height": 1509
+    }
+   ]
+  },
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/aleabitoreddit/status/2138599913999237257",
+   "id": "2138599913999237257",
+   "text": "Happy new year, but FYI, InP substrate expansion plans take like 5 years to fully ramp from my discussions with JX engineers. \n\nI don't see oversupply risk anytime soon, and see $AXTI maintaining tremendous economic leverage (as seen with 4in substrate price quotes raised 52.8% in a week on SMM). \n\nThere's talks about \"oversupply\" but even with companies like JX announcing \"10x\" supply, that's like 2030...\n\nTheir demand quotes already through FY2029 already exceeds output from expansions plans. \n\nWhenever someone has plans to \"expand capacity\", that doesn't mean oversupply.\n\nAlso, very little confidence in Yunnan Germanium 1M plan (that still needs approvals)... reaches the market materially by the time it's needed for scale up in 2028-2029 window. \n\nYou have a 30 month construction schedule, then it takes longer to reach full output. \n\nTheir 15-month expansion is only a small fraction of the total plan by the time for incremental capacity. \n\nVital's construction window for capacity expansion was like August 2029 too. \n\nIF EML CAGR goes up 42% Y/Y, CW DFB goes up 77% from 2025-2031 and lasers go higher power over time as we approach NPO/CPO scale up.\n\nSubstrate requirements increases a ton and concurrent capacity expansion across Vital, Sumitomo, JX, AXT, Yunaan, likely won't fufill demand requirements, especially in the 2028-2029 window. \n\nAXT quoted 100x demand for scale up (probably less, but still a lot), and currently 2/3rd's of demand is unmet per Trendforce... Which is a whopping reported shortfall and large buffer room. \n\nSo I think Nomura and others are completely wrong if they flag InP substrate oversupply risk anytime soon. \n\nAnd even in these dynamics, there might be bottlenecks in mass producing InP substrates next. \n\nLike with upstream precursors with Red Phosphorous (NCI, Rasa, 80% of high purity market) in Japan before China fully scales up domestic substitution. (some might claim self sufficiency, but in reality probably still dependent on Japan imports); so maybe NCI 60% capacity increase in 2027 + incremental Chinese capacity won't be enough. \n\nI'd maintain that InP substrates will be the main bottleneck over photonics, especially entering 2028 and early 2029.",
+   "raw_text": {
+    "text": "Happy new year, but FYI, InP substrate expansion plans take like 5 years to fully ramp from my discussions with JX engineers. \n\nI don't see oversupply risk anytime soon, and see $AXTI maintaining tremendous economic leverage (as seen with 4in substrate price quotes raised 52.8% in a week on SMM). \n\nThere's talks about \"oversupply\" but even with companies like JX announcing \"10x\" supply, that's like 2030...\n\nTheir demand quotes already through FY2029 already exceeds output from expansions plans. \n\nWhenever someone has plans to \"expand capacity\", that doesn't mean oversupply.\n\nAlso, very little confidence in Yunnan Germanium 1M plan (that still needs approvals)... reaches the market materially by the time it's needed for scale up in 2028-2029 window. \n\nYou have a 30 month construction schedule, then it takes longer to reach full output. \n\nTheir 15-month expansion is only a small fraction of the total plan by the time for incremental capacity. \n\nVital's construction window for capacity expansion was like August 2029 too. \n\nIF EML CAGR goes up 42% Y/Y, CW DFB goes up 77% from 2025-2031 and lasers go higher power over time as we approach NPO/CPO scale up.\n\nSubstrate requirements increases a ton and concurrent capacity expansion across Vital, Sumitomo, JX, AXT, Yunaan, likely won't fufill demand requirements, especially in the 2028-2029 window. \n\nAXT quoted 100x demand for scale up (probably less, but still a lot), and currently 2/3rd's of demand is unmet per Trendforce... Which is a whopping reported shortfall and large buffer room. \n\nSo I think Nomura and others are completely wrong if they flag InP substrate oversupply risk anytime soon. \n\nAnd even in these dynamics, there might be bottlenecks in mass producing InP substrates next. \n\nLike with upstream precursors with Red Phosphorous (NCI, Rasa, 80% of high purity market) in Japan before China fully scales up domestic substitution. (some might claim self sufficiency, but in reality probably still dependent on Japan imports); so maybe NCI 60% capacity increase in 2027 + incremental Chinese capacity won't be enough. \n\nI'd maintain that InP substrates will be the main bottleneck over photonics, especially entering 2028 and early 2029.",
+    "display_text_range": [
+     0,
+     2217
+    ],
+    "facets": [
+     {
+      "type": "symbol",
+      "indices": [
+       178,
+       183
+      ],
+      "original": "AXTI"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "aleabitoreddit",
+    "url": "https://x.com/aleabitoreddit",
+    "id": "1940360837547565056",
+    "followers": 1074888,
+    "following": 240,
+    "likes": 19425,
+    "media_count": 2528,
+    "statuses": 8261,
+    "name": "Serenity",
+    "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "raw_description": {
+     "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+     "facets": []
+    },
+    "location": "Not Financial Advice",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+    "joined": "Wed Jul 02 10:44:15 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 62,
+   "reposts": 32,
+   "likes": 490,
+   "bookmarks": 141,
+   "quotes": 9,
+   "embed_card": "tweet",
+   "created_at": "Thu Dec 31 11:35:27 +0000 2026",
+   "created_timestamp": 1798716927,
+   "views": 167408,
+   "is_note_tweet": true,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {},
+   "quote": {
+    "type": "tombstone",
+    "provider": "twitter",
+    "reason": "unavailable",
+    "message": "This post is unavailable",
+    "id": "2137650029137363447",
+    "url": "https://x.com/i/status/2137650029137363447"
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ {
+  "type": "status",
+  "url": "https://x.com/aleabitoreddit/status/2138599913999237257",
+  "id": "2138599913999237257",
+  "text": "Happy new year, but FYI, InP substrate expansion plans take like 5 years to fully ramp from my discussions with JX engineers. \n\nI don't see oversupply risk anytime soon, and see $AXTI maintaining tremendous economic leverage (as seen with 4in substrate price quotes raised 52.8% in a week on SMM). \n\nThere's talks about \"oversupply\" but even with companies like JX announcing \"10x\" supply, that's like 2030...\n\nTheir demand quotes already through FY2029 already exceeds output from expansions plans. \n\nWhenever someone has plans to \"expand capacity\", that doesn't mean oversupply.\n\nAlso, very little confidence in Yunnan Germanium 1M plan (that still needs approvals)... reaches the market materially by the time it's needed for scale up in 2028-2029 window. \n\nYou have a 30 month construction schedule, then it takes longer to reach full output. \n\nTheir 15-month expansion is only a small fraction of the total plan by the time for incremental capacity. \n\nVital's construction window for capacity expansion was like August 2029 too. \n\nIF EML CAGR goes up 42% Y/Y, CW DFB goes up 77% from 2025-2031 and lasers go higher power over time as we approach NPO/CPO scale up.\n\nSubstrate requirements increases a ton and concurrent capacity expansion across Vital, Sumitomo, JX, AXT, Yunaan, likely won't fufill demand requirements, especially in the 2028-2029 window. \n\nAXT quoted 100x demand for scale up (probably less, but still a lot), and currently 2/3rd's of demand is unmet per Trendforce... Which is a whopping reported shortfall and large buffer room. \n\nSo I think Nomura and others are completely wrong if they flag InP substrate oversupply risk anytime soon. \n\nAnd even in these dynamics, there might be bottlenecks in mass producing InP substrates next. \n\nLike with upstream precursors with Red Phosphorous (NCI, Rasa, 80% of high purity market) in Japan before China fully scales up domestic substitution. (some might claim self sufficiency, but in reality probably still dependent on Japan imports); so maybe NCI 60% capacity increase in 2027 + incremental Chinese capacity won't be enough. \n\nI'd maintain that InP substrates will be the main bottleneck over photonics, especially entering 2028 and early 2029.",
+  "raw_text": {
+   "text": "Happy new year, but FYI, InP substrate expansion plans take like 5 years to fully ramp from my discussions with JX engineers. \n\nI don't see oversupply risk anytime soon, and see $AXTI maintaining tremendous economic leverage (as seen with 4in substrate price quotes raised 52.8% in a week on SMM). \n\nThere's talks about \"oversupply\" but even with companies like JX announcing \"10x\" supply, that's like 2030...\n\nTheir demand quotes already through FY2029 already exceeds output from expansions plans. \n\nWhenever someone has plans to \"expand capacity\", that doesn't mean oversupply.\n\nAlso, very little confidence in Yunnan Germanium 1M plan (that still needs approvals)... reaches the market materially by the time it's needed for scale up in 2028-2029 window. \n\nYou have a 30 month construction schedule, then it takes longer to reach full output. \n\nTheir 15-month expansion is only a small fraction of the total plan by the time for incremental capacity. \n\nVital's construction window for capacity expansion was like August 2029 too. \n\nIF EML CAGR goes up 42% Y/Y, CW DFB goes up 77% from 2025-2031 and lasers go higher power over time as we approach NPO/CPO scale up.\n\nSubstrate requirements increases a ton and concurrent capacity expansion across Vital, Sumitomo, JX, AXT, Yunaan, likely won't fufill demand requirements, especially in the 2028-2029 window. \n\nAXT quoted 100x demand for scale up (probably less, but still a lot), and currently 2/3rd's of demand is unmet per Trendforce... Which is a whopping reported shortfall and large buffer room. \n\nSo I think Nomura and others are completely wrong if they flag InP substrate oversupply risk anytime soon. \n\nAnd even in these dynamics, there might be bottlenecks in mass producing InP substrates next. \n\nLike with upstream precursors with Red Phosphorous (NCI, Rasa, 80% of high purity market) in Japan before China fully scales up domestic substitution. (some might claim self sufficiency, but in reality probably still dependent on Japan imports); so maybe NCI 60% capacity increase in 2027 + incremental Chinese capacity won't be enough. \n\nI'd maintain that InP substrates will be the main bottleneck over photonics, especially entering 2028 and early 2029.",
+   "display_text_range": [
+    0,
+    2217
+   ],
+   "facets": [
+    {
+     "type": "symbol",
+     "indices": [
+      178,
+      183
+     ],
+     "original": "AXTI"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "aleabitoreddit",
+   "url": "https://x.com/aleabitoreddit",
+   "id": "1940360837547565056",
+   "followers": 1074888,
+   "following": 240,
+   "likes": 19425,
+   "media_count": 2528,
+   "statuses": 8261,
+   "name": "Serenity",
+   "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+   "raw_description": {
+    "text": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "facets": []
+   },
+   "location": "Not Financial Advice",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1940360837547565056/1788271605",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1996176688414367744/LXfA_lIx_200x200.jpg",
+   "joined": "Wed Jul 02 10:44:15 +0000 2025",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 62,
+  "reposts": 32,
+  "likes": 490,
+  "bookmarks": 141,
+  "quotes": 9,
+  "embed_card": "tweet",
+  "created_at": "Thu Dec 31 11:35:27 +0000 2026",
+  "created_timestamp": 1798716927,
+  "views": 167408,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "quote": {
+   "type": "status",
+   "url": "https://x.com/AndrewZero8/status/2137650029137363447",
+   "id": "2137650029137363447",
+   "text": "@aleabitoreddit Thoughts on Wells Fargo speaking of over supply of indium phosphide, regarding $AXTI?",
+   "raw_text": {
+    "text": "@aleabitoreddit Thoughts on Wells Fargo speaking of over supply of indium phosphide, regarding $AXTI?",
+    "display_text_range": [
+     16,
+     101
+    ],
+    "facets": [
+     {
+      "type": "mention",
+      "indices": [
+       0,
+       15
+      ],
+      "original": "aleabitoreddit",
+      "id": "1940360837547565056"
+     },
+     {
+      "type": "symbol",
+      "indices": [
+       95,
+       100
+      ],
+      "original": "AXTI"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "AndrewZero8",
+    "url": "https://x.com/AndrewZero8",
+    "id": "1272762916085927936",
+    "followers": 65,
+    "following": 466,
+    "likes": 17395,
+    "media_count": 15,
+    "statuses": 689,
+    "name": "AndrewZero",
+    "description": "",
+    "raw_description": {
+     "text": "",
+     "facets": []
+    },
+    "location": "",
+    "banner_url": "",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2082192321546690560/_iS5XvJS_200x200.jpg",
+    "joined": "Tue Jun 16 05:28:55 +0000 2020",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": false,
+     "verified_at": null,
+     "type": null
+    },
+    "type": "profile"
+   },
+   "replies": 0,
+   "reposts": 0,
+   "likes": 1,
+   "bookmarks": 0,
+   "quotes": 2,
+   "embed_card": "tweet",
+   "created_at": "Mon Dec 28 20:40:57 +0000 2026",
+   "created_timestamp": 1798490457,
+   "views": 84262,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "en",
+   "replying_to": null,
+   "media": {},
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  "provider": "twitter",
+  "reposted_by": null
  }
 ]
